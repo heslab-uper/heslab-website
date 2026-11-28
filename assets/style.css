@@ -327,6 +327,12 @@ table.data td.angka { text-align: right; white-space: nowrap; font-variant-numer
   .table-wrap table.data thead tr > :first-child { background: var(--river-100); }
 }
 .note { font-size: 0.82rem; color: var(--muted); margin-top: 8px; }
+/* Catatan gangguan sumber data di halaman Data (cfg.DATA_NOTICE, pemilik 2026-11-28, J1);
+   warna sama dengan pita gangguan di HESLab Portal. */
+.data-notice {
+  color: #7a3410; background: #fbeee4; border-left: 3px solid #c2410c;
+  padding: 10px 14px; margin: 8px 0 16px; font-size: 0.9rem; line-height: 1.55;
+}
 
 /* Unduh per bulan: tahun dibuka untuk menampilkan bulannya */
 .year-list {
