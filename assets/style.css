@@ -53,6 +53,10 @@ body {
 .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 20px; }
 
 a { color: var(--river-700); text-decoration: none; }
+/* build_site.add_image_sizes memberi <img> width/height asli (K1, 2026-11-29);
+   height:auto agar tinggi mengikuti lebar tampil dan aspect-ratio kelas, bukan
+   piksel asli. Kelas bertinggi tetap (.brand-logo, .avatar) tetap menang. */
+img { height: auto; }
 a:hover { text-decoration: underline; color: var(--river-600); }
 a:focus-visible { outline: 2px solid var(--river-500); outline-offset: 2px; }
 
