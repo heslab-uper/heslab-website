@@ -12,6 +12,9 @@
      --river-700 / putih 4,77:1; putih / --river-900 7,42:1;
      #E6F1F8 / --river-900 6,46:1 (teks kepala halaman);
      #F2F2F2 / #231F20 14,56:1 (teks footer).
+     Tautan dan label biru di atas latar halaman --paper #F2F2F2 (2026-11-29,
+     L3): --river-700 hanya 4,26:1 (gagal), jadi memakai --river-800 #005990
+     6,6:1 (putih 7,4:1). --river-700 tetap untuk tombol, garis, dan aksen.
    ================================================================== */
 
 :root {
@@ -52,7 +55,7 @@ body {
 
 .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 20px; }
 
-a { color: var(--river-700); text-decoration: none; }
+a { color: var(--river-800); text-decoration: none; }   /* L3: kontras di latar abu */
 /* build_site.add_image_sizes memberi <img> width/height asli (K1, 2026-11-29);
    height:auto agar tinggi mengikuti lebar tampil dan aspect-ratio kelas, bukan
    piksel asli. Kelas bertinggi tetap (.brand-logo, .avatar) tetap menang. */
@@ -141,7 +144,7 @@ h2 { font-size: 1.4rem; margin: 2.2em 0 0.6em; }
 .eyebrow {
   font-family: var(--font-mono); font-size: 0.72rem;
   letter-spacing: 0.12em; text-transform: uppercase;
-  color: var(--river-700); margin-bottom: 4px;
+  color: var(--river-800); margin-bottom: 4px;
 }
 .lead { color: var(--ink-500); max-width: 66ch; margin-top: 0; }
 
@@ -233,7 +236,7 @@ details.member-group .card-grid { margin-top: 8px; }
 .saring-tombol[aria-pressed="true"] {
   background: var(--river-700); border-color: var(--river-700); color: #fff;
 }
-.saring-tombol[aria-pressed="true"] .count { color: var(--river-100); }
+.saring-tombol[aria-pressed="true"] .count { color: #fff; }   /* 4,77:1 (L3) */
 .artikel-bulan { margin-top: 28px; }
 .artikel-bulan-judul {
   font-size: 1.15rem; margin: 0; padding-bottom: 6px; border-bottom: 1px solid var(--line);
@@ -469,7 +472,7 @@ details.member-group .pub-list { margin-top: 8px; }
   font-size: 1.25rem; font-weight: 600;
   color: var(--river-800); letter-spacing: 0.01em;
 }
-.motto-sep { color: var(--river-700); font-weight: 400; }
+.motto-sep { color: var(--river-800); font-weight: 400; }
 @media (max-width: 480px) {
   .motto { font-size: 1.05rem; gap: 8px; }
 }
@@ -483,7 +486,7 @@ details.member-group .pub-list { margin-top: 8px; }
 .section-nav a {
   font-family: var(--font-mono); font-size: 0.8rem;
   padding: 5px 12px; border: 1px solid var(--river-200);
-  border-radius: var(--radius); color: var(--river-700);
+  border-radius: var(--radius); color: var(--river-800);
 }
 .section-nav a:hover {
   background: var(--river-100); text-decoration: none;
