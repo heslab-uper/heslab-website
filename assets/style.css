@@ -336,6 +336,11 @@ table.data td.angka { text-align: right; white-space: nowrap; font-variant-numer
 .note { font-size: 0.82rem; color: var(--muted); margin-top: 8px; }
 /* Catatan gangguan sumber data di halaman Data (cfg.DATA_NOTICE, pemilik 2026-11-28, J1);
    warna sama dengan pita gangguan di HESLab Portal. */
+/* Ketentuan penggunaan data (N1, 2026-11-29): netral, bukan peringatan */
+.data-terms {
+  color: var(--ink-500); background: var(--surface); border-left: 3px solid var(--river-200);
+  padding: 10px 14px; margin: 8px 0 16px; font-size: 0.88rem; line-height: 1.55;
+}
 .data-notice {
   color: #7a3410; background: #fbeee4; border-left: 3px solid #c2410c;
   padding: 10px 14px; margin: 8px 0 16px; font-size: 0.9rem; line-height: 1.55;
