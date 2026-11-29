@@ -237,6 +237,17 @@ details.member-group .card-grid { margin-top: 8px; }
   background: var(--river-700); border-color: var(--river-700); color: #fff;
 }
 .saring-tombol[aria-pressed="true"] .count { color: #fff; }   /* 4,77:1 (L3) */
+/* Tombol "Tampilkan semua artikel (N)" di /artikel/ (pemilik 2026-11-29, ARTICLE_LIST_INITIAL): sama dengan
+   tombol saring, lebar penuh di ponsel agar mudah disentuh. */
+.artikel-lainnya-baris { margin: 24px 0 0; text-align: center; }
+.artikel-lainnya {
+  font-family: var(--font-body); font-size: 0.95rem; cursor: pointer; min-height: 44px;
+  padding: 8px 18px; border: 1px solid var(--river-700); border-radius: var(--radius);
+  background: var(--surface); color: var(--river-800);
+}
+.artikel-lainnya:hover { background: var(--river-700); color: #fff; }
+.artikel-lainnya:focus-visible { outline: 2px solid var(--river-500); outline-offset: 2px; }
+@media (max-width: 600px) { .artikel-lainnya { width: 100%; } }
 .artikel-bulan { margin-top: 28px; }
 .artikel-bulan-judul {
   font-size: 1.15rem; margin: 0; padding-bottom: 6px; border-bottom: 1px solid var(--line);

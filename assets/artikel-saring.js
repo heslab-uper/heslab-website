@@ -48,6 +48,11 @@
   var years = Array.prototype.slice.call(document.querySelectorAll("details.artikel-tahun"));
   var empty = document.querySelector(".artikel-kosong");
   var emptyTopik = empty ? empty.textContent : "";
+  // Batas awal (pemilik 2026-11-29, ARTICLE_LIST_INITIAL): tanpa topik/kata kunci hanya `awal` kartu terbaru
+  // (urutan halaman = terbaru dulu) sampai tombol .artikel-lainnya ditekan.
+  var lainnya = document.querySelector(".artikel-lainnya");
+  var awal = lainnya ? parseInt(lainnya.getAttribute("data-awal"), 10) || 0 : 0;
+  var semua = !lainnya || awal <= 0 || cards.length <= awal;
 
   function normal(s) {
     s = String(s || "").toLowerCase();
@@ -66,11 +71,16 @@
     buttons.forEach(function (b) {
       b.setAttribute("aria-pressed", b.getAttribute("data-topik") === topikNow ? "true" : "false");
     });
+    var batasi = !semua && topikNow === "" && !kataNow.length;
+    var tampil = 0;
     cards.forEach(function (c, i) {
       var okTopik = topikNow === "" || c.getAttribute("data-topik") === topikNow;
       var okKata = kataNow.every(function (k) { return teks[i].indexOf(k) >= 0; });
-      c.hidden = !(okTopik && okKata);
+      var ok = okTopik && okKata && (!batasi || tampil < awal);
+      if (ok) tampil += 1;
+      c.hidden = !ok;
     });
+    if (lainnya) lainnya.hidden = !batasi;
     months.forEach(function (s) { s.hidden = visibleCards(s) === 0; });
     years.forEach(function (d) {
       var n = visibleCards(d);
@@ -102,6 +112,9 @@
     });
   });
   window.addEventListener("hashchange", function () { topikNow = fromHash(); apply(); });
+  if (lainnya) {
+    lainnya.addEventListener("click", function () { semua = true; apply(); });
+  }
 
   if (cariInput) {
     cariInput.addEventListener("input", function () {
