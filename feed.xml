@@ -6,7 +6,15 @@
     <description>Tulisan HESLab tentang data hujan satelit, pemodelan hidrologi, dan pengolahan data.</description>
     <language>id</language>
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Sun, 22 Nov 2026 00:00:00 +0700</pubDate>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 +0700</pubDate>
+    <item>
+      <title>Kekeringan 2026 dari dua sisi: hujan dan kelembapan tanah dari satelit AMSR2</title>
+      <link>https://heslab-uper.com/artikel/kekeringan-2026-hujan-dan-kelembapan-tanah/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/kekeringan-2026-hujan-dan-kelembapan-tanah/</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0700</pubDate>
+      <description>Oktober 2026, hujan di bawah normal di 433 dari 516 kabupaten/kota. Kelembapan tanah satelit AMSR2 ikut turun di 218 dari 395 wilayah yang terukur. Antartahun keduanya bergerak bersama, tetapi dalam satu bulan bisa berbeda. Ini cara membacanya.</description>
+      <category>Iklim &amp; ENSO</category>
+    </item>
     <item>
       <title>Satu kabupaten, lima angka hujan: mengapa produk satelit GSMaP bisa berbeda</title>
       <link>https://heslab-uper.com/artikel/satu-kabupaten-lima-angka-hujan/</link>
@@ -157,14 +165,6 @@
       <guid isPermaLink="true">https://heslab-uper.com/artikel/napak-tilas-banjir-maret-2025/</guid>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0700</pubDate>
       <description>Banjir 3-4 Maret 2025 ditelusuri ulang dengan berita, catatan BMKG dan BPBD, serta simulasi HESLab: Bekasi dan Ciliwung mencatat hujan dan debit model tertinggi dalam 2015-2025.</description>
-      <category>Kejadian banjir</category>
-    </item>
-    <item>
-      <title>Banjir 2020 dan 2025: wilayah mana yang lebih parah</title>
-      <link>https://heslab-uper.com/artikel/banjir-2020-dan-2025-dibandingkan/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-2020-dan-2025-dibandingkan/</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0700</pubDate>
-      <description>Hujan 2020 lebih luas, hujan 2025 lebih deras di hulu. Perbandingan hujan, hidrograf, dan lama di atas awas untuk Ciliwung, Bekasi, Angke, dan Cisadane.</description>
       <category>Kejadian banjir</category>
     </item>
   </channel>
