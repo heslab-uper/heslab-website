@@ -6,7 +6,15 @@
     <description>Tulisan HESLab tentang data hujan satelit, pemodelan hidrologi, dan pengolahan data.</description>
     <language>id</language>
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Sun, 29 Nov 2026 00:00:00 +0700</pubDate>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0700</pubDate>
+    <item>
+      <title>El Niño, La Niña, IOD, dan hujan Sumatera Utara 2015–2026</title>
+      <link>https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-sumatera-utara/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-sumatera-utara/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0700</pubDate>
+      <description>Hujan satelit GSMaP di Sumatera Utara selama 142 bulan dibandingkan dengan fase El Niño, La Niña, dan IOD: pesisir timur lebih kering saat El Niño, pantai barat dan Nias justru lebih basah.</description>
+      <category>Iklim &amp; ENSO</category>
+    </item>
     <item>
       <title>Kekeringan 2026 dari dua sisi: hujan dan kelembapan tanah dari satelit AMSR2</title>
       <link>https://heslab-uper.com/artikel/kekeringan-2026-hujan-dan-kelembapan-tanah/</link>
@@ -158,14 +166,6 @@
       <pubDate>Sat, 14 Nov 2026 00:00:00 +0700</pubDate>
       <description>Setelah November yang sangat kering, semua ruas sungai WS Ciliwung-Cisadane Bawah Normal pada Nov II. Menurut 51 jejak SEAS5, lebih dari 80 % ruas berbalik Atas Normal mulai Des II; Cisadane paling lambat pulih.</description>
       <category>Prakiraan debit</category>
-    </item>
-    <item>
-      <title>Napak tilas banjir Tahun Baru 2020 di Ciliwung, Bekasi, dan Angke</title>
-      <link>https://heslab-uper.com/artikel/napak-tilas-banjir-tahun-baru-2020/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/napak-tilas-banjir-tahun-baru-2020/</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0700</pubDate>
-      <description>Banjir 1 Januari 2020 ditelusuri ulang dengan berita, catatan pintu air, dan simulasi hujan-debit per jam HESLab untuk WS Ciliwung-Cisadane: Angke paling merata terdampak, Ciliwung hulu tetap di bawah awas.</description>
-      <category>Kejadian banjir</category>
     </item>
   </channel>
 </rss>
