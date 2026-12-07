@@ -6,7 +6,15 @@
     <description>Tulisan HESLab tentang data hujan satelit, pemodelan hidrologi, dan pengolahan data.</description>
     <language>id</language>
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0700</pubDate>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0700</pubDate>
+    <item>
+      <title>El Niño, La Niña, IOD, dan hujan Bengkulu 2015–2026</title>
+      <link>https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-bengkulu/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-bengkulu/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Hujan satelit GSMaP di Bengkulu selama 142 bulan dibandingkan dengan fase El Niño, La Niña, dan IOD: El Niño membuat Juni–November jauh lebih kering tetapi Desember–Februari lebih basah, dan IOD menentukan kekeringan September–November.</description>
+      <category>Iklim &amp; ENSO</category>
+    </item>
     <item>
       <title>El Niño, La Niña, IOD, dan hujan Riau 2015–2026</title>
       <link>https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-riau/</link>
@@ -157,14 +165,6 @@
       <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-medan-oktober-november-2026/</guid>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0700</pubDate>
       <description>Hujan pagi 5 November, sekitar 70 sampai 90 mm sehari di Kota Medan, tercatat jelas oleh GSMaP NOW, NRT v8, dan NRT v9. Hujan penyebab banjir 28 Oktober yang merendam 2.200 rumah hampir tidak terlihat satelit.</description>
-      <category>Kejadian banjir</category>
-    </item>
-    <item>
-      <title>Banjir dan longsor Tasikmalaya 14 November 2026: hujan semalam di selatan menurut satelit</title>
-      <link>https://heslab-uper.com/artikel/banjir-longsor-tasikmalaya-november-2026/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-longsor-tasikmalaya-november-2026/</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0700</pubDate>
-      <description>Hujan lebat turun sejak lewat tengah malam sampai pagi 14 November, sekitar 65 sampai 100 mm di Kabupaten Tasikmalaya menurut GSMaP NRT dan Standard, dan lebih dari 150 mm di beberapa piksel di selatan. GSMaP NOW mencatatnya beberapa jam lebih lambat.</description>
       <category>Kejadian banjir</category>
     </item>
   </channel>
