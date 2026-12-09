@@ -6,7 +6,15 @@
     <description>Tulisan HESLab tentang data hujan satelit, pemodelan hidrologi, dan pengolahan data.</description>
     <language>id</language>
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0700</pubDate>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0700</pubDate>
+    <item>
+      <title>El Niño, La Niña, IOD, dan hujan Jambi 2015–2026</title>
+      <link>https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-jambi/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-jambi/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Hujan satelit GSMaP di Jambi selama 142 bulan dibandingkan dengan fase El Niño, La Niña, dan IOD: El Niño membuat Juni–November jauh lebih kering dan memicu kabut asap, sedangkan banjir besar datang dari hulu Batanghari.</description>
+      <category>Iklim &amp; ENSO</category>
+    </item>
     <item>
       <title>El Niño, La Niña, IOD, dan hujan Bengkulu 2015–2026</title>
       <link>https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-bengkulu/</link>
@@ -157,14 +165,6 @@
       <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-siang-tangerang-jabodetabek-17-november-2026/</guid>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0700</pubDate>
       <description>Selasa siang 17 November Jalan MH Thamrin di Kota Tangerang tergenang dan pohon tumbang di sejumlah titik. Menurut GSMaP NRT, hujan turun serentak pukul 13.00 sampai 14.00 WIB di Tangerang dan Jakarta bagian barat, sekitar 8 mm dalam jam itu di Kota Tangerang. NRT v9 mencatat inti hujan sangat deras di Kabupaten Tangerang yang tidak terlihat di NRT v8.</description>
-      <category>Kejadian banjir</category>
-    </item>
-    <item>
-      <title>Napak tilas banjir WS Ciliwung-Cisadane 2015–2026: model dan berita</title>
-      <link>https://heslab-uper.com/artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0700</pubDate>
-      <description>Dari 36 kejadian banjir terbesar menurut simulasi ulang debit 2015–2026, 16 cocok dengan berita, 8 sebagian, dan 12 tidak ditemukan beritanya. Kejadian terbesar: Maret 2025 dan 6 Juli 2024 di musim kemarau.</description>
       <category>Kejadian banjir</category>
     </item>
   </channel>
