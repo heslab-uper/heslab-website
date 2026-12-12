@@ -6,7 +6,15 @@
     <description>Tulisan HESLab tentang data hujan satelit, pemodelan hidrologi, dan pengolahan data.</description>
     <language>id</language>
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0700</pubDate>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0700</pubDate>
+    <item>
+      <title>Hujan harian Indonesia, 12 Desember 2026: hujan es di Kota Bandung, hujan lebat di Palopo dan Palangkaraya</title>
+      <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-12/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-harian-2026-12-12/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Hujan 11–12 Desember 2026 di 516 kabupaten/kota menurut satelit GSMaP: hujan lebat di Sulawesi Selatan dan Kalimantan Tengah, beberapa hari setelah banjir Palangka Raya meluas ke 10 kelurahan, serta hujan es di Kota Bandung yang hampir tak terlihat satelit.</description>
+      <category>Hujan harian</category>
+    </item>
     <item>
       <title>El Niño, La Niña, IOD, dan hujan Jambi 2015–2026</title>
       <link>https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-jambi/</link>
@@ -157,14 +165,6 @@
       <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-kerinci-sungai-penuh-november-2026/</guid>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0700</pubDate>
       <description>Tanggul Batang Merao jebol pada 16 November. Menurut GSMaP NRT, hujan turun hampir tanpa henti dari Senin malam sampai Selasa subuh, sekitar 50 sampai 60 mm sehari di Kerinci dan Sungai Penuh. Tidak luar biasa untuk ukuran setahun, tetapi lebih besar daripada hujan menjelang tiga banjir Batang Merao sebelumnya.</description>
-      <category>Kejadian banjir</category>
-    </item>
-    <item>
-      <title>Hujan siang 17 November 2026 di Tangerang: genangan dan pohon tumbang menurut berita dan satelit</title>
-      <link>https://heslab-uper.com/artikel/hujan-siang-tangerang-jabodetabek-17-november-2026/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-siang-tangerang-jabodetabek-17-november-2026/</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0700</pubDate>
-      <description>Selasa siang 17 November Jalan MH Thamrin di Kota Tangerang tergenang dan pohon tumbang di sejumlah titik. Menurut GSMaP NRT, hujan turun serentak pukul 13.00 sampai 14.00 WIB di Tangerang dan Jakarta bagian barat, sekitar 8 mm dalam jam itu di Kota Tangerang. NRT v9 mencatat inti hujan sangat deras di Kabupaten Tangerang yang tidak terlihat di NRT v8.</description>
       <category>Kejadian banjir</category>
     </item>
   </channel>
