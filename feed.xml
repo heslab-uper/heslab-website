@@ -8,35 +8,11 @@
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
     <pubDate>Sun, 13 Dec 2026 00:00:00 +0700</pubDate>
     <item>
-      <title>Data hujan satelit GSMaP sempat terputus tiga minggu: apa yang hilang dan apa dampaknya</title>
-      <link>https://heslab-uper.com/artikel/gangguan-data-gsmap-jaxa-november-2026/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/gangguan-data-gsmap-jaxa-november-2026/</guid>
+      <title>Banjir Jakarta Selatan 13 Desember 2026: hujan Jabodetabek menurut GSMaP NRT dan NOW</title>
+      <link>https://heslab-uper.com/artikel/banjir-jakarta-selatan-2026-12-13/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-jakarta-selatan-2026-12-13/</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Unduhan GSMaP dari JAXA terhenti 20 November sampai 11 Desember 2026. GSMaP NRT hilang 20 hari dan tidak akan kembali; GSMaP Standard 17–28 November masih mungkin terbit. Ini dampaknya bagi HESLab Portal, FEWS, dan data unduhan.</description>
-      <category>Hujan harian</category>
-    </item>
-    <item>
-      <title>Hujan lebat di Grobogan 10 Desember 2026 menurut satelit GSMaP</title>
-      <link>https://heslab-uper.com/artikel/hujan-lebat-grobogan-2026-12-10/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-lebat-grobogan-2026-12-10/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Kamis malam 10 Desember 2026, hujan deras tiga jam turun di Kota Purwodadi menurut GSMaP NRT, sementara GSMaP NOW hampir tidak mencatatnya.</description>
-      <category>Kejadian banjir</category>
-    </item>
-    <item>
-      <title>Banjir Parungpanjang 10 Desember 2026: apa kata satelit</title>
-      <link>https://heslab-uper.com/artikel/banjir-parungpanjang-desember-2026/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-parungpanjang-desember-2026/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Kali Cibunar meluap dua kali dalam empat hari. Satelit mencatat hujan sedang pada 10 Desember, tetapi hujan satu jam terbesar sejak 1998 pada 7 Desember.</description>
-      <category>Kejadian banjir</category>
-    </item>
-    <item>
-      <title>Hujan sangat lebat di Kendal 11 Desember 2026 menurut satelit GSMaP</title>
-      <link>https://heslab-uper.com/artikel/hujan-lebat-kendal-2026-12-11/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-lebat-kendal-2026-12-11/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Jumat sore 11 Desember 2026, Kendal mendapat hujan terbesar di Indonesia menurut GSMaP NOW, tetapi produk GSMaP berbeda sampai tiga kali lipat.</description>
+      <description>Hujan deras Minggu siang merendam 32 RT di Jakarta Selatan. Pada jam yang sama GSMaP NOW mencatat jauh lebih kecil dari NRT, dan FEWS baru menangkap kejadian setelah NRT terbit.</description>
       <category>Kejadian banjir</category>
     </item>
     <item>
@@ -48,12 +24,36 @@
       <category>Hujan harian</category>
     </item>
     <item>
-      <title>Banjir Jakarta Selatan 13 Desember 2026: hujan Jabodetabek menurut GSMaP NRT dan NOW</title>
-      <link>https://heslab-uper.com/artikel/banjir-jakarta-selatan-2026-12-13/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-jakarta-selatan-2026-12-13/</guid>
+      <title>Hujan sangat lebat di Kendal 11 Desember 2026 menurut satelit GSMaP</title>
+      <link>https://heslab-uper.com/artikel/hujan-lebat-kendal-2026-12-11/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-lebat-kendal-2026-12-11/</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Hujan deras Minggu siang merendam 32 RT di Jakarta Selatan. Pada jam yang sama GSMaP NOW mencatat jauh lebih kecil dari NRT, dan FEWS baru menangkap kejadian setelah NRT terbit.</description>
+      <description>Jumat sore 11 Desember 2026, Kendal mendapat hujan terbesar di Indonesia menurut GSMaP NOW, tetapi produk GSMaP berbeda sampai tiga kali lipat.</description>
       <category>Kejadian banjir</category>
+    </item>
+    <item>
+      <title>Banjir Parungpanjang 10 Desember 2026: apa kata satelit</title>
+      <link>https://heslab-uper.com/artikel/banjir-parungpanjang-desember-2026/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-parungpanjang-desember-2026/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Kali Cibunar meluap dua kali dalam empat hari. Satelit mencatat hujan sedang pada 10 Desember, tetapi hujan satu jam terbesar sejak 1998 pada 7 Desember.</description>
+      <category>Kejadian banjir</category>
+    </item>
+    <item>
+      <title>Hujan lebat di Grobogan 10 Desember 2026 menurut satelit GSMaP</title>
+      <link>https://heslab-uper.com/artikel/hujan-lebat-grobogan-2026-12-10/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-lebat-grobogan-2026-12-10/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Kamis malam 10 Desember 2026, hujan deras tiga jam turun di Kota Purwodadi menurut GSMaP NRT, sementara GSMaP NOW hampir tidak mencatatnya.</description>
+      <category>Kejadian banjir</category>
+    </item>
+    <item>
+      <title>Data hujan satelit GSMaP sempat terputus tiga minggu: apa yang hilang dan apa dampaknya</title>
+      <link>https://heslab-uper.com/artikel/gangguan-data-gsmap-jaxa-november-2026/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/gangguan-data-gsmap-jaxa-november-2026/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Unduhan GSMaP dari JAXA terhenti 20 November sampai 11 Desember 2026. GSMaP NRT hilang 20 hari dan tidak akan kembali; GSMaP Standard 17–28 November masih mungkin terbit. Ini dampaknya bagi HESLab Portal, FEWS, dan data unduhan.</description>
+      <category>Hujan harian</category>
     </item>
     <item>
       <title>Hujan harian Indonesia, 12 Desember 2026: hujan es di Kota Bandung, hujan lebat di Palopo dan Palangkaraya</title>
@@ -72,19 +72,19 @@
       <category>Iklim &amp; ENSO</category>
     </item>
     <item>
-      <title>El Niño, La Niña, IOD, dan hujan Bengkulu 2015–2026</title>
-      <link>https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-bengkulu/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-bengkulu/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Hujan satelit GSMaP di Bengkulu selama 142 bulan dibandingkan dengan fase El Niño, La Niña, dan IOD: El Niño membuat Juni–November jauh lebih kering tetapi Desember–Februari lebih basah, dan IOD menentukan kekeringan September–November.</description>
-      <category>Iklim &amp; ENSO</category>
-    </item>
-    <item>
       <title>El Niño melewati rekor 2015/16, IOD netral: Jawa masih kering, Kalimantan selatan berbalik basah</title>
       <link>https://heslab-uper.com/artikel/el-nino-iod-desember-2026/</link>
       <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-iod-desember-2026/</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0700</pubDate>
       <description>Kajian HESLab atas ECMWF SEAS5 run Desember 2026: Niño3.4, DMI, dan anomali suhu muka laut sampai Mei 2027, dibaca bersama ONI September–November yang tertinggi sejak 1950 dan hujan satelit GSMaP dasarian I November.</description>
+      <category>Iklim &amp; ENSO</category>
+    </item>
+    <item>
+      <title>El Niño, La Niña, IOD, dan hujan Bengkulu 2015–2026</title>
+      <link>https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-bengkulu/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-bengkulu/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Hujan satelit GSMaP di Bengkulu selama 142 bulan dibandingkan dengan fase El Niño, La Niña, dan IOD: El Niño membuat Juni–November jauh lebih kering tetapi Desember–Februari lebih basah, dan IOD menentukan kekeringan September–November.</description>
       <category>Iklim &amp; ENSO</category>
     </item>
     <item>
@@ -112,14 +112,6 @@
       <category>Iklim &amp; ENSO</category>
     </item>
     <item>
-      <title>Kekeringan 2026 dari dua sisi: hujan dan kelembapan tanah dari satelit AMSR2</title>
-      <link>https://heslab-uper.com/artikel/kekeringan-2026-hujan-dan-kelembapan-tanah/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/kekeringan-2026-hujan-dan-kelembapan-tanah/</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0700</pubDate>
-      <description>Oktober 2026, hujan di bawah normal di 433 dari 516 kabupaten/kota. Kelembapan tanah satelit AMSR2 ikut turun di 218 dari 395 wilayah yang terukur. Antartahun keduanya bergerak bersama, tetapi dalam satu bulan bisa berbeda. Ini cara membacanya.</description>
-      <category>Iklim &amp; ENSO</category>
-    </item>
-    <item>
       <title>El Niño, La Niña, IOD, dan hujan Aceh 2015–2026</title>
       <link>https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-aceh/</link>
       <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-aceh/</guid>
@@ -128,19 +120,11 @@
       <category>Iklim &amp; ENSO</category>
     </item>
     <item>
-      <title>Satu kabupaten, lima angka hujan: mengapa produk satelit GSMaP bisa berbeda</title>
-      <link>https://heslab-uper.com/artikel/satu-kabupaten-lima-angka-hujan/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/satu-kabupaten-lima-angka-hujan/</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0700</pubDate>
-      <description>Pada 17 November 2026 di Kota Banjarmasin, GSMaP NOW mencatat 2,3 mm sementara GSMaP NRT v8 mencatat 153 mm. Dari 516 kabupaten/kota selama lima hari, kelas hujan dari tiga produk GSMaP hanya sama pada sekitar separuh kasus. Ini cara membaca perbedaannya.</description>
-      <category>Metode &amp; data</category>
-    </item>
-    <item>
-      <title>Membaca prakiraan musiman: apa arti peluang 70% hujan bawah normal</title>
-      <link>https://heslab-uper.com/artikel/membaca-prakiraan-musiman-peluang-hujan/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/membaca-prakiraan-musiman-peluang-hujan/</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0700</pubDate>
-      <description>Prakiraan musiman SEAS5 untuk Januari 2027 menyebut peluang hujan bawah normal di Kota Samarinda 100% dan atas normal di Kota Pontianak 90%. Angka itu adalah bagian dari 51 member model, dibandingkan dengan 33% bila tidak ada petunjuk. Ini cara membacanya, dan apa yang tidak dikatakannya.</description>
+      <title>Kekeringan 2026 dari dua sisi: hujan dan kelembapan tanah dari satelit AMSR2</title>
+      <link>https://heslab-uper.com/artikel/kekeringan-2026-hujan-dan-kelembapan-tanah/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/kekeringan-2026-hujan-dan-kelembapan-tanah/</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0700</pubDate>
+      <description>Oktober 2026, hujan di bawah normal di 433 dari 516 kabupaten/kota. Kelembapan tanah satelit AMSR2 ikut turun di 218 dari 395 wilayah yang terukur. Antartahun keduanya bergerak bersama, tetapi dalam satu bulan bisa berbeda. Ini cara membacanya.</description>
       <category>Iklim &amp; ENSO</category>
     </item>
     <item>
@@ -152,6 +136,22 @@
       <category>Metode &amp; data</category>
     </item>
     <item>
+      <title>Membaca prakiraan musiman: apa arti peluang 70% hujan bawah normal</title>
+      <link>https://heslab-uper.com/artikel/membaca-prakiraan-musiman-peluang-hujan/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/membaca-prakiraan-musiman-peluang-hujan/</guid>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0700</pubDate>
+      <description>Prakiraan musiman SEAS5 untuk Januari 2027 menyebut peluang hujan bawah normal di Kota Samarinda 100% dan atas normal di Kota Pontianak 90%. Angka itu adalah bagian dari 51 member model, dibandingkan dengan 33% bila tidak ada petunjuk. Ini cara membacanya, dan apa yang tidak dikatakannya.</description>
+      <category>Iklim &amp; ENSO</category>
+    </item>
+    <item>
+      <title>Satu kabupaten, lima angka hujan: mengapa produk satelit GSMaP bisa berbeda</title>
+      <link>https://heslab-uper.com/artikel/satu-kabupaten-lima-angka-hujan/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/satu-kabupaten-lima-angka-hujan/</guid>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0700</pubDate>
+      <description>Pada 17 November 2026 di Kota Banjarmasin, GSMaP NOW mencatat 2,3 mm sementara GSMaP NRT v8 mencatat 153 mm. Dari 516 kabupaten/kota selama lima hari, kelas hujan dari tiga produk GSMaP hanya sama pada sekitar separuh kasus. Ini cara membaca perbedaannya.</description>
+      <category>Metode &amp; data</category>
+    </item>
+    <item>
       <title>Survei hidrometri Sungai Angke dan Sungai Bekasi, 15 November 2026: debit terukur dan perkiraan kapasitas tanggul</title>
       <link>https://heslab-uper.com/artikel/survei-hidrometri-angke-bekasi-november-2026/</link>
       <guid isPermaLink="true">https://heslab-uper.com/artikel/survei-hidrometri-angke-bekasi-november-2026/</guid>
@@ -160,12 +160,12 @@
       <category>Metode &amp; data</category>
     </item>
     <item>
-      <title>Banjir Kota Bengkulu, 17 November 2026: hujan semalam suntuk, bukan satu hujan ekstrem</title>
-      <link>https://heslab-uper.com/artikel/banjir-kota-bengkulu-november-2026/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-kota-bengkulu-november-2026/</guid>
+      <title>Hujan harian Indonesia, 19 November 2026: hujan lebat dini hari di Sumatera bagian tengah, nilai produk satelit berbeda</title>
+      <link>https://heslab-uper.com/artikel/hujan-harian-2026-11-19/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-harian-2026-11-19/</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0700</pubDate>
-      <description>Banjir merendam enam kecamatan Kota Bengkulu pada Selasa 17 November 2026. Menurut GSMaP, hujan Senin malam sampai Selasa siang berjumlah 40 sampai 78 mm, turun tanpa jeda lebih dari 15 jam dan ditutup hujan deras pada pagi hari. Hujan terlebat malam itu jatuh di pedalaman utara, di perbatasan Lebong dan Bengkulu Utara.</description>
-      <category>Kejadian banjir</category>
+      <description>Menurut GSMaP NRT, 14 kabupaten/kota di Sumatera Utara, Jambi, dan Riau mendapat hujan lebih dari 50 mm pada malam 18–19 November 2026, hampir seluruhnya dalam tiga jam dini hari. GSMaP NOW hampir tidak mencatat hujan itu. Kota Jambi diguyur hujan lebat sejak dini hari, tetapi titik langganan banjir di Kenali tetap kering.</description>
+      <category>Hujan harian</category>
     </item>
   </channel>
 </rss>
