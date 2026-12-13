@@ -6,7 +6,15 @@
     <description>Tulisan HESLab tentang data hujan satelit, pemodelan hidrologi, dan pengolahan data.</description>
     <language>id</language>
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0700</pubDate>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0700</pubDate>
+    <item>
+      <title>Data hujan satelit GSMaP sempat terputus tiga minggu: apa yang hilang dan apa dampaknya</title>
+      <link>https://heslab-uper.com/artikel/gangguan-data-gsmap-jaxa-november-2026/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/gangguan-data-gsmap-jaxa-november-2026/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Unduhan GSMaP dari JAXA terhenti 20 November sampai 11 Desember 2026. GSMaP NRT hilang 20 hari dan tidak akan kembali; GSMaP Standard 17–28 November masih mungkin terbit. Ini dampaknya bagi HESLab Portal, FEWS, dan data unduhan.</description>
+      <category>Hujan harian</category>
+    </item>
     <item>
       <title>Hujan harian Indonesia, 12 Desember 2026: hujan es di Kota Bandung, hujan lebat di Palopo dan Palangkaraya</title>
       <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-12/</link>
@@ -157,14 +165,6 @@
       <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-bandung-cipaganti-november-2026/</guid>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0700</pubDate>
       <description>Senin sore 16 November tanggul Sungai Cikalintu di Cipaganti, Bandung, jebol lagi. Menurut GSMaP NOW, NRT v8, dan NRT v9, hujan sore itu di piksel Cipaganti hanya sekitar 2 sampai 10 mm, sedangkan hujan lebat jatuh di Kabupaten Bandung bagian selatan.</description>
-      <category>Kejadian banjir</category>
-    </item>
-    <item>
-      <title>Banjir Kerinci dan Sungai Penuh 16-17 November 2026: hujan panjang semalam menurut satelit</title>
-      <link>https://heslab-uper.com/artikel/banjir-kerinci-sungai-penuh-november-2026/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-kerinci-sungai-penuh-november-2026/</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0700</pubDate>
-      <description>Tanggul Batang Merao jebol pada 16 November. Menurut GSMaP NRT, hujan turun hampir tanpa henti dari Senin malam sampai Selasa subuh, sekitar 50 sampai 60 mm sehari di Kerinci dan Sungai Penuh. Tidak luar biasa untuk ukuran setahun, tetapi lebih besar daripada hujan menjelang tiga banjir Batang Merao sebelumnya.</description>
       <category>Kejadian banjir</category>
     </item>
   </channel>
