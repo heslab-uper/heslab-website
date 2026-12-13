@@ -6,7 +6,15 @@
     <description>Tulisan HESLab tentang data hujan satelit, pemodelan hidrologi, dan pengolahan data.</description>
     <language>id</language>
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 +0700</pubDate>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0700</pubDate>
+    <item>
+      <title>El Niño, La Niña, IOD, dan hujan Sumatera Selatan 2015–2026</title>
+      <link>https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-sumatera-selatan/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-sumatera-selatan/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Hujan satelit GSMaP di Sumatera Selatan selama 142 bulan dibandingkan dengan fase El Niño, La Niña, dan IOD: El Niño dan IOD+ membuat Juni–November hanya sekitar sepertiga normal dan memicu kebakaran rawa gambut serta kabut asap.</description>
+      <category>Iklim &amp; ENSO</category>
+    </item>
     <item>
       <title>Banjir Jakarta Selatan 13 Desember 2026: hujan Jabodetabek menurut GSMaP NRT dan NOW</title>
       <link>https://heslab-uper.com/artikel/banjir-jakarta-selatan-2026-12-13/</link>
@@ -158,14 +166,6 @@
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0700</pubDate>
       <description>Tim HESLab mengukur debit Sungai Angke (3,9 m³/dt) dan Sungai Bekasi (16,8 m³/dt) pada 15 November 2026. Dari pengukuran ini disusun perkiraan awal kapasitas penuh tanggul: sekitar 100 m³/dt di Angke dan 900–1.000 m³/dt di Bekasi.</description>
       <category>Metode &amp; data</category>
-    </item>
-    <item>
-      <title>Hujan harian Indonesia, 19 November 2026: hujan lebat dini hari di Sumatera bagian tengah, nilai produk satelit berbeda</title>
-      <link>https://heslab-uper.com/artikel/hujan-harian-2026-11-19/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-harian-2026-11-19/</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0700</pubDate>
-      <description>Menurut GSMaP NRT, 14 kabupaten/kota di Sumatera Utara, Jambi, dan Riau mendapat hujan lebih dari 50 mm pada malam 18–19 November 2026, hampir seluruhnya dalam tiga jam dini hari. GSMaP NOW hampir tidak mencatat hujan itu. Kota Jambi diguyur hujan lebat sejak dini hari, tetapi titik langganan banjir di Kenali tetap kering.</description>
-      <category>Hujan harian</category>
     </item>
   </channel>
 </rss>
