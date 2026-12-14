@@ -6,7 +6,15 @@
     <description>Tulisan HESLab tentang data hujan satelit, pemodelan hidrologi, dan pengolahan data.</description>
     <language>id</language>
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0700</pubDate>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0700</pubDate>
+    <item>
+      <title>Banjir Cikeruh dan Citarum hulu akhir November 2021: hujan satelit dan debit model historis</title>
+      <link>https://heslab-uper.com/artikel/banjir-cikeruh-citarum-hulu-november-2021/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-cikeruh-citarum-hulu-november-2021/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Cikeruh meluap Kamis malam 25 November dan Sabtu sore 27 November 2021. Model historis HESLab menangkap waktu luapan pertama, tetapi terlambat beberapa jam pada yang kedua karena GSMaP mencatat hujan sore itu kecil.</description>
+      <category>Kejadian banjir</category>
+    </item>
     <item>
       <title>Hujan harian 14 Desember 2026: banjir Jakarta Selatan dan Jambe, Tangerang</title>
       <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-14/</link>
@@ -158,14 +166,6 @@
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0700</pubDate>
       <description>Prakiraan musiman SEAS5 untuk Januari 2027 menyebut peluang hujan bawah normal di Kota Samarinda 100% dan atas normal di Kota Pontianak 90%. Angka itu adalah bagian dari 51 member model, dibandingkan dengan 33% bila tidak ada petunjuk. Ini cara membacanya, dan apa yang tidak dikatakannya.</description>
       <category>Iklim &amp; ENSO</category>
-    </item>
-    <item>
-      <title>Satu kabupaten, lima angka hujan: mengapa produk satelit GSMaP bisa berbeda</title>
-      <link>https://heslab-uper.com/artikel/satu-kabupaten-lima-angka-hujan/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/satu-kabupaten-lima-angka-hujan/</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0700</pubDate>
-      <description>Pada 17 November 2026 di Kota Banjarmasin, GSMaP NOW mencatat 2,3 mm sementara GSMaP NRT v8 mencatat 153 mm. Dari 516 kabupaten/kota selama lima hari, kelas hujan dari tiga produk GSMaP hanya sama pada sekitar separuh kasus. Ini cara membaca perbedaannya.</description>
-      <category>Metode &amp; data</category>
     </item>
   </channel>
 </rss>
