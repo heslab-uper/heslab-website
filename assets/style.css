@@ -720,6 +720,15 @@ html.lightbox-buka { overflow: hidden; }
 .ke-atas:hover, .ke-atas:focus-visible { background: var(--river-800); color: #fff; }
 .ke-atas[hidden] { display: none; }
 
+/* Ajakan lapor banjir di akhir artikel banjir/hujan (build_page_artikel._flood_report_html, 2026-12-14) */
+.lapor-ajakan {
+  max-width: 72ch; margin-top: 2em; padding: 14px 18px;
+  background: var(--river-100); border-left: 4px solid var(--river-500);
+  border-radius: var(--radius);
+}
+.lapor-ajakan p { margin: 0 0 10px; }
+.lapor-ajakan p:last-child { margin-bottom: 0; }
+
 /* A3: baris Bagikan di akhir artikel (build_page_artikel._share_html, assets/artikel.js) */
 .bagikan {
   display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
