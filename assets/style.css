@@ -592,6 +592,11 @@ h3.sub {
 .artikel-meta { font-family: var(--font-mono); font-size: 0.82rem; color: var(--muted); margin: -4px 0 14px; }
 /* Label topik di halaman artikel: tautan ke /artikel/#topik=<kunci> */
 .artikel-topik-baris { margin: -6px 0 14px; }
+/* Lokasi artikel (halaman /artikel/lokasi/, 2026-12-14) */
+.artikel-lokasi { margin: 1.8em 0 0; font-size: 0.9rem; color: var(--muted); }
+.artikel-lokasi a.badge { margin-left: 4px; }
+.artikel-lokasi-tautan { margin: 0 0 14px; }
+.artikel-lokasi-daftar { line-height: 2; }
 a.badge { text-decoration: none; }
 a.badge:hover, a.badge:focus-visible { background: var(--river-800); color: #fff; }
 /* Artikel terkait di akhir artikel; kartu tanpa ringkasan agar ringkas */
