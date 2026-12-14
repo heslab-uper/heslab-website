@@ -406,6 +406,51 @@ table.data td.angka { text-align: right; white-space: nowrap; font-variant-numer
 }
 .download-form button.btn-cta { cursor: pointer; font-family: inherit; }
 
+/* Form laporan banjir /lapor-banjir/ (flood-report.js; pemilik 2026-12-14) */
+.flood-warning { border-left: 3px solid #C0392B; padding: 8px 12px; background: var(--surface); }
+.flood-form { max-width: 760px; }
+.flood-form fieldset {
+  margin: 18px 0; padding: 14px 18px 18px; background: var(--surface);
+  border: 1px solid var(--line); border-top: 3px solid var(--river-700); border-radius: var(--radius);
+}
+.flood-form legend { padding: 0 6px; font-family: var(--font-display); font-weight: 600; font-size: 1.1rem; }
+.flood-form label { display: block; margin-top: 12px; font-weight: 600; font-size: 0.9rem; }
+.flood-form .field-label { margin: 14px 0 4px; font-weight: 600; font-size: 0.9rem; }
+.flood-form input[type="text"], .flood-form input[type="date"], .flood-form input[type="time"],
+.flood-form input[type="number"], .flood-form select, .flood-form textarea {
+  display: block; width: 100%; box-sizing: border-box; margin-top: 4px;
+  padding: 8px 10px; font: inherit; font-weight: 400; border: 1px solid var(--line);
+  border-radius: var(--radius); background: #fff;
+}
+.flood-form input:focus, .flood-form select:focus, .flood-form textarea:focus {
+  outline: 2px solid var(--river-500); outline-offset: 0;
+}
+.flood-form .row { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; }
+.flood-form .row > label { flex: 1 1 180px; }
+.flood-form .row > .btn-plain { margin-top: 12px; }
+.flood-form .choices { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 2px 14px; }
+.flood-form .choices.inline { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.flood-form label.choice { margin-top: 4px; font-weight: 400; }
+.flood-form .consent { display: flex; gap: 8px; align-items: flex-start; font-weight: 400; font-size: 0.88rem; }
+.flood-form .consent input { margin-top: 3px; }
+.flood-form .req { color: #C0392B; }
+.flood-form .hp { position: absolute; left: -9999px; }
+.flood-form .btn-plain {
+  background: none; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 8px 14px; font: inherit; font-size: 0.88rem; cursor: pointer; color: var(--ink-900);
+}
+.flood-form button.btn-cta { cursor: pointer; font-family: inherit; font-size: 1rem; }
+.flood-form button:disabled { opacity: 0.6; cursor: wait; }
+.flood-form .actions { margin-top: 16px; }
+.flood-form .cf-turnstile { margin-top: 14px; }
+.flood-map { height: 320px; margin: 10px 0 4px; border: 1px solid var(--line); border-radius: var(--radius); }
+.flood-thumbs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+.flood-thumbs img { width: 96px; height: 72px; object-fit: cover; border-radius: var(--radius); border: 1px solid var(--line); }
+.flood-status { min-height: 1.4em; font-weight: 600; }
+.flood-status.ok { color: #1E7B34; }
+.flood-status.error { color: #C0392B; }
+.flood-status.warn { color: var(--ink-500); }
+
 /* ---------------- Footer ---------------- */
 .site-footer {
   background: var(--ink-900); color: #F2F2F2;
