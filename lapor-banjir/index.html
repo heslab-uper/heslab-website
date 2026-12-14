@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lapor Banjir · HESLab</title>
+<meta name="description" content="Laporkan kejadian banjir di sekitar Anda: lokasi, waktu, tinggi air, dampak, dan foto. Dipakai HESLab untuk artikel kejadian banjir dan riset model banjir.">
+<link rel="canonical" href="https://heslab-uper.com/lapor-banjir/">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HESLab · Hydro-Environmental System Lab">
+<meta property="og:title" content="Lapor Banjir · HESLab">
+<meta property="og:description" content="Laporkan kejadian banjir di sekitar Anda: lokasi, waktu, tinggi air, dampak, dan foto. Dipakai HESLab untuk artikel kejadian banjir dan riset model banjir.">
+<meta property="og:url" content="https://heslab-uper.com/lapor-banjir/">
+<meta property="og:image" content="https://heslab-uper.com/assets/img/uper-lambang.png">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=2026-12-14">
+<link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/img/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Artikel HESLab" href="https://heslab-uper.com/feed.xml">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8857637749916805" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z0TXGDFW5L"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-Z0TXGDFW5L');
+</script>
+</head>
+<body>
+<a class="skip-link" href="#konten">Langsung ke konten</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../">
+      <img class="brand-logo" src="../assets/img/uper-lambang.png" alt="Lambang Universitas Pertamina" width="389" height="400">
+      <span class="brand-text">
+        <span class="brand-name">HESLab</span>
+        <span class="brand-sub">Hydro-Environmental System Lab</span>
+      </span>
+    </a>
+    <button class="nav-tombol" type="button" aria-expanded="false" aria-controls="menu-utama" aria-label="Buka menu" hidden>☰</button>
+    <nav class="site-nav" id="menu-utama" aria-label="Navigasi utama">
+      <a href="../tentang/">Tentang</a>
+      <a href="../riset/">Riset</a>
+      <a href="../artikel/">Artikel</a>
+      <a href="../publikasi/">Publikasi</a>
+      <a href="../data/">Data</a>
+      <a href="../kegiatan/">Kegiatan</a>
+      <a href="../kontak/">Kontak</a>
+      <a class="portal-link" href="https://portal.heslab-uper.com/" target="_blank" rel="noopener">HESLab Portal ↗</a>
+    </nav>
+  </div>
+  <!-- Garis hidrograf: motif air, satu keluarga dengan motif ombak portal -->
+  <svg class="hydrograph" viewBox="0 0 1200 26" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,22 L120,22 L180,20 L260,8 L310,3 L360,10 L430,18 L560,21 L640,14 L700,6 L760,12 L860,20 L1000,22 L1200,22"
+          fill="none" stroke="var(--river-700)" stroke-width="2.5"/>
+  </svg>
+</header>
+
+<main class="wrap" id="konten" tabindex="-1">
+<div class="eyebrow">Partisipasi</div>
+<h1>Lapor Banjir</h1>
+<p class="lead">Laporkan banjir yang Anda lihat atau alami. Laporan dipakai HESLab
+untuk menulis artikel kejadian banjir dan untuk memeriksa serta mengembangkan
+model prakiraan banjir dan data hujan satelit.</p>
+<p class="note flood-warning"><strong>Bukan layanan darurat.</strong> Laporan
+ini tidak diteruskan ke petugas. Dalam keadaan darurat hubungi 112 atau BPBD
+setempat.</p>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<form class="flood-form" id="flood-form" novalidate
+  data-endpoint="https://script.google.com/macros/s/AKfycbzBKZpntrfouLJ7XiQjsgiEIqvP8BYvSEafQYO6sTMHmUnd6aJEjTPX3KCbEC7CChu4-Q/exec" data-max-photos="3" data-max-px="1600">
+
+<fieldset>
+<legend>1. Kapan</legend>
+<div class="row">
+<label>Tanggal kejadian <span class="req">*</span>
+<input type="date" name="event_date" required min="2000-01-01"></label>
+<label>Jam (perkiraan)
+<input type="time" name="event_time"></label>
+<label>Zona waktu
+<select name="time_zone"><option value="WIB" selected>WIB</option><option value="WITA">WITA</option><option value="WIT">WIT</option></select></label>
+</div>
+<p class="field-label">Saat melapor, apakah masih tergenang?</p>
+<div class="choices inline">
+<label class="choice"><input type="radio" name="still_flooding" value="yes"> Ya</label>
+<label class="choice"><input type="radio" name="still_flooding" value="no"> Sudah surut</label>
+<label class="choice"><input type="radio" name="still_flooding" value="unknown" checked> Tidak tahu</label>
+</div>
+</fieldset>
+
+<fieldset>
+<legend>2. Di mana</legend>
+<p class="note">Klik peta di titik banjir, atau tekan tombol lokasi bila Anda
+sedang berada di sana. Bila tidak bisa, cukup tulis alamat atau nama tempat.</p>
+<div class="flood-map" id="flood-map" role="application"
+  aria-label="Peta untuk memilih titik banjir"></div>
+<div class="row">
+<button type="button" class="btn-plain" id="flood-gps">Pakai lokasi saya sekarang</button>
+<span class="note" id="flood-gps-status" aria-live="polite"></span>
+</div>
+<div class="row">
+<label>Lintang (latitude)
+<input type="text" name="lat" inputmode="decimal" placeholder="mis. -6.2615"></label>
+<label>Bujur (longitude)
+<input type="text" name="lon" inputmode="decimal" placeholder="mis. 106.8106"></label>
+</div>
+<input type="hidden" name="location_source" value="">
+<label>Alamat atau nama tempat <span class="req" id="address-req">*</span>
+<input type="text" name="address" maxlength="300"
+  placeholder="mis. Jl. Kemang Raya dekat jembatan, Bangka, Mampang Prapatan, Jakarta Selatan"></label>
+</fieldset>
+
+<fieldset>
+<legend>3. Seberapa parah</legend>
+<p class="field-label">Tinggi air paling dalam yang Anda lihat <span class="req">*</span></p>
+<div class="choices"><label class="choice"><input type="radio" name="depth_level" value="ankle" required> Semata kaki (±10 cm)</label><label class="choice"><input type="radio" name="depth_level" value="calf" required> Sebetis (±30 cm)</label><label class="choice"><input type="radio" name="depth_level" value="knee" required> Selutut (±50 cm)</label><label class="choice"><input type="radio" name="depth_level" value="thigh" required> Sepaha (±75 cm)</label><label class="choice"><input type="radio" name="depth_level" value="waist" required> Sepinggang (±100 cm)</label><label class="choice"><input type="radio" name="depth_level" value="chest" required> Sedada (±130 cm)</label><label class="choice"><input type="radio" name="depth_level" value="above_head" required> Di atas kepala / atap (&gt;170 cm)</label></div>
+<div class="row">
+<label>Tinggi air bila tahu (cm)
+<input type="number" name="water_depth_cm" min="0" max="1000" step="1"></label>
+<label>Lama tergenang (jam)
+<input type="number" name="duration_hours" min="0" max="720" step="0.5"></label>
+</div>
+<label>Apakah hujan di lokasi sebelum banjir?
+<select name="local_rain"><option value="unknown" selected>Tidak tahu</option><option value="heavy">Ya, hujan deras</option><option value="light">Ya, hujan ringan</option><option value="none">Tidak hujan (banjir kiriman)</option></select></label>
+<p class="field-label">Dampak (boleh lebih dari satu)</p>
+<div class="choices"><label class="choice"><input type="checkbox" name="impacts" value="house"> Rumah terendam</label><label class="choice"><input type="checkbox" name="impacts" value="road"> Jalan tidak bisa dilewati</label><label class="choice"><input type="checkbox" name="impacts" value="evacuation"> Warga mengungsi</label><label class="choice"><input type="checkbox" name="impacts" value="power"> Listrik padam</label><label class="choice"><input type="checkbox" name="impacts" value="casualty"> Ada korban luka atau jiwa</label><label class="choice"><input type="checkbox" name="impacts" value="farm"> Sawah, kebun, atau tambak terendam</label><label class="choice"><input type="checkbox" name="impacts" value="public_facility"> Sekolah atau fasilitas umum terendam</label><label class="choice"><input type="checkbox" name="impacts" value="other"> Lainnya (tulis di keterangan)</label></div>
+<label>Keterangan
+<textarea name="description" rows="4" maxlength="2000"
+  placeholder="Apa yang terjadi, dari mana air datang, kapan mulai naik dan surut, dsb."></textarea></label>
+</fieldset>
+
+<fieldset>
+<legend>4. Foto (bila ada)</legend>
+<p class="note">Paling banyak 3 foto. Foto genangan dengan patokan
+(pagar, mobil, tiang, pintu) paling berguna. Hindari memotret wajah orang dari
+dekat. Foto diperkecil di perangkat Anda dan data lokasi/perangkat di dalam
+berkas foto dibuang sebelum dikirim.</p>
+<input type="file" name="photos" accept="image/*" multiple>
+<div class="flood-thumbs" id="flood-thumbs"></div>
+<label class="consent"><input type="checkbox" name="consent_photo_publish" value="yes">
+<span>Foto boleh ditampilkan di artikel HESLab (wajah dan pelat nomor dikaburkan).</span></label>
+</fieldset>
+
+<fieldset>
+<legend>5. Pelapor (boleh dikosongkan)</legend>
+<div class="row">
+<label>Nama
+<input type="text" name="reporter_name" maxlength="120" autocomplete="name"></label>
+<label>WhatsApp atau email
+<input type="text" name="contact" maxlength="160"
+  placeholder="hanya untuk menanyakan detail laporan"></label>
+</div>
+<label class="consent"><input type="checkbox" name="credit" value="yes">
+<span>Tulis nama saya sebagai kredit foto (tanpa centang: anonim).</span></label>
+<p class="note">Kontak tidak pernah ditampilkan di situs.</p>
+</fieldset>
+
+<label class="hp" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+<label class="consent"><input type="checkbox" name="consent_research" value="yes" required>
+<span>Saya setuju laporan ini disimpan dan dipakai HESLab untuk artikel dan riset,
+sesuai <a href="../kebijakan-privasi/" target="_blank" rel="noopener">Kebijakan Privasi</a>.
+<span class="req">*</span></span></label>
+
+<div class="actions">
+<button type="submit" class="btn-cta" id="flood-submit">Kirim laporan</button>
+</div>
+<p class="flood-status" id="flood-status" role="status" aria-live="polite"></p>
+</form>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+
+<script src="../assets/flood-report.js" defer></script>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <div class="footer-title">HESLab · Hydro-Environmental System Lab</div>
+      <div class="footer-line">Program Studi Teknik Sipil · Universitas Pertamina</div>
+      <div class="footer-line">Universitas Pertamina, Jl. Teuku Nyak Arief, Simprug, Kebayoran Lama, Jakarta Selatan, Indonesia</div>
+      <div class="footer-line"><a href="mailto:heslab.uper@gmail.com">heslab.uper@gmail.com</a></div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-links">
+        <a href="../tentang/">Tentang</a>
+        <a href="../kontak/">Kontak</a>
+        <a href="../lapor-banjir/">Lapor Banjir</a>
+        <a href="../glosarium/">Glosarium</a>
+        <a href="../kebijakan-privasi/">Kebijakan Privasi</a>
+      </div>
+      <a href="https://portal.heslab-uper.com/" target="_blank" rel="noopener">HESLab Portal</a>
+      <div class="footer-line">Diperbarui 2026-12-14</div>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="ke-atas" aria-label="Kembali ke atas" title="Kembali ke atas" hidden>↑</a>
+
+<script>
+/* Menu lipat di ponsel (pemilik 2026-11-19); tanpa JavaScript menu tetap terbuka. */
+(function () {
+  var header = document.querySelector('.site-header');
+  var tombol = document.querySelector('.nav-tombol');
+  if (!header || !tombol) return;
+  header.classList.add('nav-lipat');
+  tombol.hidden = false;
+  tombol.addEventListener('click', function () {
+    var buka = header.classList.toggle('terbuka');
+    tombol.setAttribute('aria-expanded', buka ? 'true' : 'false');
+    tombol.textContent = buka ? '✕' : '☰';
+    tombol.setAttribute('aria-label', buka ? 'Tutup menu' : 'Buka menu');
+  });
+})();
+/* Tombol kembali ke atas (pemilik 2026-11-22, A2): muncul setelah halaman
+   digulir lebih dari dua tinggi layar; tanpa JavaScript tidak tampil. */
+(function () {
+  var atas = document.querySelector('.ke-atas');
+  if (!atas) return;
+  var tampil = function () { atas.hidden = window.scrollY < 2 * window.innerHeight; };
+  window.addEventListener('scroll', tampil, { passive: true });
+  tampil();
+  atas.addEventListener('click', function (e) {
+    e.preventDefault();
+    var halus = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: halus ? 'smooth' : 'auto' });
+  });
+})();
+/* Gambar diperbesar sebagai pop-up di atas halaman (pemilik 2026-11-22):
+   klik gambar (a.perbesar dari markdown_utils) -> <dialog> berisi gambar dan
+   keterangannya; klik di mana pun selain gambar, tombol ✕, atau Esc menutupnya
+   dan halaman tetap di tempatnya. Tanpa JavaScript atau tanpa dukungan
+   <dialog>, tautan tetap membuka gambar di tab baru. */
+(function () {
+  var links = document.querySelectorAll('a.perbesar');
+  if (!links.length || typeof HTMLDialogElement !== 'function') return;
+  var dlg = document.createElement('dialog');
+  dlg.className = 'lightbox';
+  dlg.setAttribute('aria-label', 'Gambar diperbesar');
+  dlg.innerHTML = '<button type="button" class="lightbox-tutup" aria-label="Tutup gambar">✕</button>' +
+                  '<figure><img alt=""><figcaption></figcaption></figure>';
+  document.body.appendChild(dlg);
+  var img = dlg.querySelector('img');
+  var cap = dlg.querySelector('figcaption');
+  Array.prototype.forEach.call(links, function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var kecil = a.querySelector('img');
+      var fig = a.closest('figure');
+      var teks = fig && fig.querySelector('figcaption') ? fig.querySelector('figcaption').textContent : '';
+      img.src = a.getAttribute('href');
+      img.alt = kecil ? kecil.alt : '';
+      cap.textContent = teks;
+      cap.hidden = !teks;
+      document.documentElement.classList.add('lightbox-buka');   // halaman di belakang tidak ikut bergulir
+      dlg.showModal();
+    });
+  });
+  // Kunci gulir dilepas langsung di sini, tidak hanya lewat event 'close'
+  // (event itu tidak selalu terpicu: teruji di pratinjau 2026-11-22, halaman
+  // tetap tidak bisa digulir setelah pop-up ditutup).
+  function tutup() {
+    if (dlg.open) dlg.close();
+    document.documentElement.classList.remove('lightbox-buka');
+    img.removeAttribute('src');
+  }
+  dlg.addEventListener('click', function (e) { if (e.target !== img) tutup(); });
+  dlg.addEventListener('cancel', function (e) { e.preventDefault(); tutup(); });   // Esc
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && dlg.open) tutup(); });
+  dlg.addEventListener('close', tutup);
+})();
+</script>
+</body>
+</html>
