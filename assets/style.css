@@ -102,6 +102,13 @@ main:focus { outline: none; }
   color: #E6F1F8; border: 1px solid rgba(255, 255, 255, .35); padding: 6px 10px;
 }
 .site-nav .portal-link:hover { border-color: var(--river-500); color: #fff; }
+/* Lebar menengah (tablet mendatar, laptop kecil): menu dirapatkan agar sembilan
+   tautan tetap satu baris mulai 1000 px (diukur 2026-12-14 setelah "Lapor
+   Banjir" masuk menu). Di bawah 761 px berlaku menu lipat. */
+@media (min-width: 761px) and (max-width: 1120px) {
+  .site-nav a { padding: 7px 6px; }
+  .site-nav .portal-link { margin-left: 6px; }
+}
 
 /* Menu lipat di ponsel (pemilik 2026-11-19): tombol "Menu" hanya muncul bila
    JavaScript jalan (base.html.j2 menghapus atribut hidden dan memberi kelas
