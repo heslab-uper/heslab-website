@@ -451,6 +451,29 @@ table.data td.angka { text-align: right; white-space: nowrap; font-variant-numer
 .flood-form .actions { margin-top: 16px; }
 .flood-form .cf-turnstile { margin-top: 14px; }
 .flood-map { height: 320px; margin: 10px 0 4px; border: 1px solid var(--line); border-radius: var(--radius); }
+/* Kemudahan di ponsel (2026-12-14): huruf isian 16 px agar iPhone tidak
+   memperbesar halaman saat kolom diketuk; area sentuh pilihan dan tombol
+   minimal 44 px (pedoman Apple/Google); tombol Kirim selebar layar di ponsel. */
+.flood-form input[type="text"], .flood-form input[type="date"], .flood-form input[type="time"],
+.flood-form input[type="number"], .flood-form select, .flood-form textarea { font-size: 16px; min-height: 44px; }
+.flood-form label.choice { display: flex; align-items: center; gap: 10px; min-height: 44px; margin-top: 0; }
+.flood-form label.choice input, .flood-form .consent input { width: 20px; height: 20px; flex: 0 0 auto; margin: 0; }
+.flood-form .consent { align-items: center; min-height: 44px; }
+.flood-form .btn-plain { min-height: 44px; font-size: 0.95rem; }
+.flood-form input[type="file"] {
+  display: block; width: 100%; box-sizing: border-box; margin-top: 6px; padding: 10px;
+  border: 1px dashed var(--line); border-radius: var(--radius); background: #fff; font-size: 0.95rem;
+}
+.flood-form input[type="file"]::file-selector-button {
+  min-height: 40px; margin-right: 10px; padding: 0 14px; font: inherit; cursor: pointer;
+  border: 1px solid var(--river-700); border-radius: var(--radius); background: var(--river-100); color: var(--ink-900);
+}
+.flood-form button.btn-cta { min-height: 48px; padding-left: 28px; padding-right: 28px; }
+@media (max-width: 640px) {
+  .flood-form fieldset { padding: 12px 12px 14px; }
+  .flood-form button.btn-cta { width: 100%; }
+  .flood-map { height: 280px; }
+}
 .flood-thumbs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
 .flood-thumbs img { width: 96px; height: 72px; object-fit: cover; border-radius: var(--radius); border: 1px solid var(--line); }
 .flood-status { min-height: 1.4em; font-weight: 600; }

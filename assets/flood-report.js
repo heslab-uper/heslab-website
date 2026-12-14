@@ -46,7 +46,12 @@
   }
   function pad(n) { return (n < 10 ? "0" : "") + n; }
   var now = new Date();
-  form.elements.event_date.max = now.getFullYear() + "-" + pad(now.getMonth() + 1) + "-" + pad(now.getDate());
+  var today = now.getFullYear() + "-" + pad(now.getMonth() + 1) + "-" + pad(now.getDate());
+  form.elements.event_date.max = today;
+  // Kebanyakan laporan dikirim pada hari kejadian: tanggal terisi hari ini,
+  // tetap bisa diubah (2026-12-14, kemudahan di ponsel).
+  function fillToday() { if (!form.elements.event_date.value) form.elements.event_date.value = today; }
+  fillToday();
 
   // ---- Peta ----------------------------------------------------------
   var map = null, marker = null;
@@ -211,6 +216,7 @@
     }).then(function (res) {
       if (res && res.ok) {
         form.reset();
+        fillToday();
         thumbs.textContent = "";
         if (marker && map) { map.removeLayer(marker); marker = null; }
         setStatus("Terima kasih, laporan terkirim. Nomor laporan: " + res.report_id + ".", "ok");

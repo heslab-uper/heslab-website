@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css?v=b06dee36">
+<link rel="stylesheet" href="../assets/style.css?v=840c7794">
 <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/img/icon-192.png">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -124,9 +124,9 @@ sedang berada di sana. Bila tidak bisa, cukup tulis alamat atau nama tempat.</p>
 <div class="choices"><label class="choice"><input type="radio" name="depth_level" value="ankle" required> Semata kaki (±10 cm)</label><label class="choice"><input type="radio" name="depth_level" value="calf" required> Sebetis (±30 cm)</label><label class="choice"><input type="radio" name="depth_level" value="knee" required> Selutut (±50 cm)</label><label class="choice"><input type="radio" name="depth_level" value="thigh" required> Sepaha (±75 cm)</label><label class="choice"><input type="radio" name="depth_level" value="waist" required> Sepinggang (±100 cm)</label><label class="choice"><input type="radio" name="depth_level" value="chest" required> Sedada (±130 cm)</label><label class="choice"><input type="radio" name="depth_level" value="above_head" required> Di atas kepala / atap (&gt;170 cm)</label></div>
 <div class="row">
 <label>Tinggi air bila tahu (cm)
-<input type="number" name="water_depth_cm" min="0" max="1000" step="1"></label>
+<input type="number" name="water_depth_cm" min="0" max="1000" step="1" inputmode="numeric"></label>
 <label>Lama tergenang (jam)
-<input type="number" name="duration_hours" min="0" max="720" step="0.5"></label>
+<input type="number" name="duration_hours" min="0" max="720" step="0.5" inputmode="decimal"></label>
 </div>
 <label>Apakah hujan di lokasi sebelum banjir?
 <select name="local_rain"><option value="unknown" selected>Tidak tahu</option><option value="heavy">Ya, hujan deras</option><option value="light">Ya, hujan ringan</option><option value="none">Tidak hujan (banjir kiriman)</option></select></label>
@@ -176,7 +176,7 @@ sesuai <a href="../kebijakan-privasi/" target="_blank" rel="noopener">Kebijakan 
 </form>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-<script src="../assets/flood-report.js" defer></script>
+<script src="../assets/flood-report.js?v=994250be" defer></script>
 
 </main>
 
