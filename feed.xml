@@ -8,6 +8,14 @@
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0700</pubDate>
     <item>
+      <title>Banjir Cimahi dan Cileunyi 14 Desember 2026: hujan sore di Cekungan Bandung menurut GSMaP dan FEWS</title>
+      <link>https://heslab-uper.com/artikel/banjir-cimahi-cileunyi-2026-12-14/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-cimahi-cileunyi-2026-12-14/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Hujan sedang sampai lebat Senin sore merata di Cekungan Bandung. Banjir di Padasuka dan Jalan Anggaraja, Cimahi, lebih terkait saluran tersumbat dan tanggul jebol; debit model FEWS di sana jauh di bawah waspada.</description>
+      <category>Kejadian banjir</category>
+    </item>
+    <item>
       <title>Banjir Cikeruh dan Citarum hulu akhir November 2021: hujan satelit dan debit model historis</title>
       <link>https://heslab-uper.com/artikel/banjir-cikeruh-citarum-hulu-november-2021/</link>
       <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-cikeruh-citarum-hulu-november-2021/</guid>
@@ -158,14 +166,6 @@
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0700</pubDate>
       <description>Pada 1–10 November 2026, Asahan menerima 110 mm hujan tetapi tercatat bawah normal, sedangkan Nagekeo hanya 17 mm tetapi atas normal. Sifat hujan membandingkan hujan dengan normal di tempat dan waktu yang sama. Ini cara HESLab menghitungnya dan cara membacanya.</description>
       <category>Metode &amp; data</category>
-    </item>
-    <item>
-      <title>Membaca prakiraan musiman: apa arti peluang 70% hujan bawah normal</title>
-      <link>https://heslab-uper.com/artikel/membaca-prakiraan-musiman-peluang-hujan/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/membaca-prakiraan-musiman-peluang-hujan/</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0700</pubDate>
-      <description>Prakiraan musiman SEAS5 untuk Januari 2027 menyebut peluang hujan bawah normal di Kota Samarinda 100% dan atas normal di Kota Pontianak 90%. Angka itu adalah bagian dari 51 member model, dibandingkan dengan 33% bila tidak ada petunjuk. Ini cara membacanya, dan apa yang tidak dikatakannya.</description>
-      <category>Iklim &amp; ENSO</category>
     </item>
   </channel>
 </rss>
