@@ -752,6 +752,24 @@ html.lightbox-buka { overflow: hidden; }
 .lapor-ajakan p { margin: 0 0 10px; }
 .lapor-ajakan p:last-child { margin-bottom: 0; }
 
+/* Jenis artikel dan kotak Pembaruan (build_page_artikel, pemilik 2026-12-15) */
+.artikel-jenis { margin: 1.8em 0 0; font-size: 0.9rem; color: var(--muted); }
+.artikel-jenis + .artikel-lokasi { margin-top: 0.6em; }
+.artikel-jenis a.badge { margin-left: 4px; }
+.artikel-jenis-tautan { margin: 0 0 14px; }
+.artikel-jenis-daftar { line-height: 1.6; }
+.artikel-jenis-daftar li { margin-bottom: 0.8em; }
+.pembaruan {
+  max-width: 72ch; margin: 0.6em 0 1.4em; padding: 10px 14px;
+  background: var(--river-100); border-left: 3px solid var(--river-600);
+  border-radius: 0 6px 6px 0; font-size: 0.92rem;
+}
+.pembaruan-judul { font-family: var(--font-mono); font-size: 0.78rem; text-transform: uppercase;
+  letter-spacing: 0.06em; color: var(--muted); margin: 0 0 4px; }
+.pembaruan p { margin: 0 0 6px; }
+.pembaruan p:last-child { margin-bottom: 0; }
+.pembaruan ul { margin: 0; padding-left: 1.2em; }
+
 /* A3: baris Bagikan di akhir artikel (build_page_artikel._share_html, assets/artikel.js) */
 .bagikan {
   display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
