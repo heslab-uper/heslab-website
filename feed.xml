@@ -6,7 +6,15 @@
     <description>Tulisan HESLab tentang data hujan satelit, pemodelan hidrologi, dan pengolahan data.</description>
     <language>id</language>
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0700</pubDate>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0700</pubDate>
+    <item>
+      <title>Hujan harian 16 Desember 2026: banjir bandang Jeneponto dan hujan lebat di Palangka Raya</title>
+      <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-16/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-harian-2026-12-16/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Banjir bandang menerjang Turatea, Jeneponto, dan hujan lebat turun lima jam di Palangka Raya yang masih kebanjiran. Nilai hujan antarproduk satelit jauh berbeda di kedua tempat.</description>
+      <category>Hujan harian</category>
+    </item>
     <item>
       <title>Banjir Cimahi dan Cileunyi 14 Desember 2026: hujan sore di Cekungan Bandung menurut GSMaP dan FEWS</title>
       <link>https://heslab-uper.com/artikel/banjir-cimahi-cileunyi-2026-12-14/</link>
@@ -158,14 +166,6 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0700</pubDate>
       <description>Oktober 2026, hujan di bawah normal di 433 dari 516 kabupaten/kota. Kelembapan tanah satelit AMSR2 ikut turun di 218 dari 395 wilayah yang terukur. Antartahun keduanya bergerak bersama, tetapi dalam satu bulan bisa berbeda. Ini cara membacanya.</description>
       <category>Iklim &amp; ENSO</category>
-    </item>
-    <item>
-      <title>Dasarian dan sifat hujan: mengapa 110 mm bisa bawah normal dan 17 mm atas normal</title>
-      <link>https://heslab-uper.com/artikel/dasarian-dan-sifat-hujan/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/dasarian-dan-sifat-hujan/</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0700</pubDate>
-      <description>Pada 1–10 November 2026, Asahan menerima 110 mm hujan tetapi tercatat bawah normal, sedangkan Nagekeo hanya 17 mm tetapi atas normal. Sifat hujan membandingkan hujan dengan normal di tempat dan waktu yang sama. Ini cara HESLab menghitungnya dan cara membacanya.</description>
-      <category>Metode &amp; data</category>
     </item>
   </channel>
 </rss>
