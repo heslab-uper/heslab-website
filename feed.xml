@@ -6,7 +6,15 @@
     <description>Tulisan HESLab tentang data hujan satelit, pemodelan hidrologi, dan pengolahan data.</description>
     <language>id</language>
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0700</pubDate>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0700</pubDate>
+    <item>
+      <title>El Niño, La Niña, IOD, dan hujan Lampung 2015–2026</title>
+      <link>https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-lampung/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-lampung/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Hujan satelit GSMaP di Lampung selama 142 bulan dibandingkan dengan fase El Niño, La Niña, dan IOD: El Niño menentukan hujan Juni–Agustus dan IOD menentukan September–November; bulan-bulan terkeringnya hanya 1–2% normal.</description>
+      <category>Iklim &amp; ENSO</category>
+    </item>
     <item>
       <title>Hujan harian 16 Desember 2026: banjir bandang Jeneponto dan hujan lebat di Palangka Raya</title>
       <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-16/</link>
@@ -157,14 +165,6 @@
       <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-aceh/</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0700</pubDate>
       <description>Hujan satelit GSMaP di Aceh selama 142 bulan dibandingkan dengan fase El Niño, La Niña, dan IOD: pengaruhnya lemah dan bergantung musim, dan banjir terbesar terjadi saat ENSO netral.</description>
-      <category>Iklim &amp; ENSO</category>
-    </item>
-    <item>
-      <title>Kekeringan 2026 dari dua sisi: hujan dan kelembapan tanah dari satelit AMSR2</title>
-      <link>https://heslab-uper.com/artikel/kekeringan-2026-hujan-dan-kelembapan-tanah/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/kekeringan-2026-hujan-dan-kelembapan-tanah/</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0700</pubDate>
-      <description>Oktober 2026, hujan di bawah normal di 433 dari 516 kabupaten/kota. Kelembapan tanah satelit AMSR2 ikut turun di 218 dari 395 wilayah yang terukur. Antartahun keduanya bergerak bersama, tetapi dalam satu bulan bisa berbeda. Ini cara membacanya.</description>
       <category>Iklim &amp; ENSO</category>
     </item>
   </channel>
