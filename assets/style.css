@@ -770,6 +770,29 @@ html.lightbox-buka { overflow: hidden; }
 .pembaruan p:last-child { margin-bottom: 0; }
 .pembaruan ul { margin: 0; padding-left: 1.2em; }
 
+/* Video artikel (kolom video_id, build_page_artikel._video_html): sebaris tombol; sesudah
+   diklik assets/artikel-video.js menggantinya dengan pemutar tegak 9:16. */
+.artikel-video { max-width: 72ch; margin: 0.6em 0 1.4em; }
+.artikel-video-putar {
+  display: flex; align-items: center; gap: 14px; padding: 12px 16px;
+  color: #fff; background: #0b2a47; border-radius: var(--radius); text-decoration: none;
+}
+.artikel-video-putar:hover, .artikel-video-putar:focus-visible { background: #15385a; color: #fff; }
+.artikel-video-putar strong, .artikel-video-putar small { display: block; }
+.artikel-video-putar small { color: #b9cddf; font-size: 0.82rem; }
+.artikel-video-tanda {
+  flex: none; width: 44px; height: 44px; border-radius: 50%; background: #fff; position: relative;
+}
+.artikel-video-tanda::after {
+  content: ""; position: absolute; left: 17px; top: 13px;
+  border-left: 15px solid #0b2a47; border-top: 9px solid transparent; border-bottom: 9px solid transparent;
+}
+.artikel-video-pemutar {
+  display: block; width: 100%; max-width: 360px; aspect-ratio: 9 / 16; margin: 0 auto;
+  border: 0; border-radius: var(--radius); background: #0b2a47;
+}
+@media print { .artikel-video { display: none; } }
+
 /* A3: baris Bagikan di akhir artikel (build_page_artikel._share_html, assets/artikel.js) */
 .bagikan {
   display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
