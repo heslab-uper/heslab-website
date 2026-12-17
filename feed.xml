@@ -8,6 +8,14 @@
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0700</pubDate>
     <item>
+      <title>Banjir Jakarta dan Bekasi 16–17 Desember 2026: sungai meluap, satelit hanya mencatat sedikit hujan</title>
+      <link>https://heslab-uper.com/artikel/banjir-jakarta-bekasi-2026-12-17/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-jakarta-bekasi-2026-12-17/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Sebanyak 79 RT di Jakarta tergenang dan Kali Bekasi mencapai 690 cm. GSMaP NRT hanya mencatat sekitar 1 mm di Jakarta Selatan dan 16–19 mm di Bogor, sehingga FEWS HESLab tidak memberi peringatan.</description>
+      <category>Kejadian banjir</category>
+    </item>
+    <item>
       <title>El Niño, La Niña, IOD, dan hujan Lampung 2015–2026</title>
       <link>https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-lampung/</link>
       <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-lampung/</guid>
@@ -157,14 +165,6 @@
       <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-sumatera-utara/</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0700</pubDate>
       <description>Hujan satelit GSMaP di Sumatera Utara selama 142 bulan dibandingkan dengan fase El Niño, La Niña, dan IOD: pesisir timur lebih kering saat El Niño, pantai barat dan Nias justru lebih basah.</description>
-      <category>Iklim &amp; ENSO</category>
-    </item>
-    <item>
-      <title>El Niño, La Niña, IOD, dan hujan Aceh 2015–2026</title>
-      <link>https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-aceh/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-aceh/</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0700</pubDate>
-      <description>Hujan satelit GSMaP di Aceh selama 142 bulan dibandingkan dengan fase El Niño, La Niña, dan IOD: pengaruhnya lemah dan bergantung musim, dan banjir terbesar terjadi saat ENSO netral.</description>
       <category>Iklim &amp; ENSO</category>
     </item>
   </channel>
