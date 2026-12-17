@@ -123,7 +123,7 @@ gtag('config', 'G-Z0TXGDFW5L');
 <p class="backlink"><a href="../">← Artikel</a></p>
 <div class="eyebrow">Artikel</div>
 <h1>Banjir Jakarta dan Bekasi 16–17 Desember 2026: sungai meluap, satelit hanya mencatat sedikit hujan</h1>
-<div class="artikel-meta"><time datetime="2026-12-17">17 Desember 2026</time> · Nurul Fajar Januriyadi · 9 menit baca</div>
+<div class="artikel-meta"><time datetime="2026-12-17">17 Desember 2026</time> · Nurul Fajar Januriyadi · 10 menit baca</div>
 <p class="artikel-topik-baris"><a class="badge artikel-topik" href="../#topik=banjir">Kejadian banjir</a></p>
 <aside class="pembaruan" aria-labelledby="pembaruan-judul">
 <p class="pembaruan-judul" id="pembaruan-judul">Pembaruan</p>
@@ -421,19 +421,27 @@ gtag('config', 'G-Z0TXGDFW5L');
 <p>Pos Depok mencapai Siaga 3 pada 14 maupun 16 Desember, tetapi debit puncak model di sana sangat berbeda: 676 m³/s dan 146 m³/s. Selisih sebesar ini mengarah pada hujan masukan sebagai sumber kesalahan utama, yang bisa terlalu besar pada satu hari dan terlalu kecil pada hari lain. Mengubah ambang saja tidak akan menyelesaikannya.</p>
 <p>Tidak ditemukannya laporan bukan bukti bahwa banjir tidak terjadi. Pemeriksaan ini memakai berita, bukan data lengkap tinggi muka air.</p>
 <h2 id="mengapa-berbeda">Mengapa berbeda</h2>
-<p>Ada tiga kemungkinan, dan ketiganya bisa terjadi bersamaan:</p>
+<p>Ada empat kemungkinan, dan semuanya bisa terjadi bersamaan:</p>
 <ol>
 <li><strong>Satelit kurang mencatat hujan.</strong> Ini paling kuat di Jakarta Selatan. Pos Krukut Hulu melaporkan hujan pada pukul 18.00 (<a href="https://www.metrotvnews.com/read/kELCy1l4-5-pintu-air-berstatus-siaga-3-usai-hujan-guyur-jakarta" rel="noopener" target="_blank">Metro TV</a>) dan Kali Krukut meluap, sedangkan NRT mencatat sekitar 1 mm. Hujan lebat di daerah sempit mudah tersamar dalam sel satelit berukuran sekitar 11 km.</li>
 <li><strong>Tanah sudah jenuh</strong> setelah hujan 13–15 Desember, dan model belum cukup menangkap pengaruhnya.</li>
 <li><strong>Ambang FEWS belum dikalibrasi</strong> dengan tinggi muka air pengamatan. Banjir di bantaran dapat mulai di bawah ambang waspada model.</li>
+<li><strong>Parameter model belum dikalibrasi</strong> untuk Ciliwung, Krukut, dan Kali Bekasi. Model masih memakai nilai awal dari DAS lain. Parameter ini menentukan berapa banyak hujan yang meresap, tersimpan di tanah, atau langsung mengalir ke sungai.</li>
 </ol>
+<p>Parameter saja tidak cukup untuk menjelaskan banjir 16 Desember. Kami menghitung kasar debit yang muncul seandainya seluruh hujan NRT v9 pada tiga jam terlebat langsung mengalir ke sungai:</p>
+<ul>
+<li><strong>Krukut:</strong> sekitar 13 m³/s, jauh di bawah ambang waspada 43 m³/s. Hujan masukannya memang terlalu kecil, apa pun parameternya.</li>
+<li><strong>Kali Bekasi:</strong> sekitar 270 m³/s, masih di bawah ambang waspada 295 m³/s. Dengan NRT v8 hasilnya sekitar 300 m³/s. Hujan masukan kemungkinan besar juga terlalu kecil.</li>
+<li><strong>Ciliwung di Kampung Melayu:</strong> sekitar 350 m³/s, di atas ambang waspada 255 m³/s. Di sini parameter bisa ikut menentukan.</li>
+</ul>
 <p>Data penakar hujan dapat menunjukkan mana yang paling berperan. Sampai artikel ini disusun, kami belum menemukan angka hujan terukur untuk 16 Desember di Jakarta, Bogor, atau Bekasi.</p>
 <p><strong>Yang perlu diingat:</strong> status normal di FEWS HESLab tidak berarti aman. Untuk keselamatan, ikuti informasi BPBD dan tinggi muka air di pos pengamatan.</p>
 <h2 id="masukan-untuk-pengembangan-fews">Masukan untuk pengembangan FEWS</h2>
-<p>Ketidaksesuaian pada kejadian ini menjadi masukan untuk mengembangkan model FEWS HESLab. Ada empat hal yang perlu diperiksa:</p>
+<p>Ketidaksesuaian pada kejadian ini menjadi masukan untuk mengembangkan model FEWS HESLab. Ada lima hal yang perlu diperiksa:</p>
 <ul>
 <li><strong>Hujan masukan:</strong> membandingkan GSMaP NRT dan NOW dengan data penakar hujan, terutama untuk hujan sore di daerah sempit. Ini yang paling mendesak.</li>
 <li><strong>Kondisi tanah:</strong> memeriksa apakah model sudah cukup memperhitungkan tanah yang basah setelah hujan beberapa hari berturut-turut.</li>
+<li><strong>Parameter model:</strong> mengalibrasi parameter dengan debit atau tinggi muka air pengamatan dari banyak kejadian. Ini dilakukan setelah hujan masukan diperiksa, agar parameter tidak sekadar menutupi kesalahan hujan.</li>
 <li><strong>Ambang peringatan:</strong> menyesuaikan ambang waspada, siaga, dan awas dengan tinggi muka air dan kejadian banjir yang tercatat.</li>
 <li><strong>Waktu puncak:</strong> memeriksa waktu perjalanan air di Kali Bekasi, karena puncak debit model datang beberapa jam setelah sungai mencapai 690 cm.</li>
 </ul>
