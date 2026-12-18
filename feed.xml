@@ -6,7 +6,15 @@
     <description>Tulisan HESLab tentang data hujan satelit, pemodelan hidrologi, dan pengolahan data.</description>
     <language>id</language>
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 +0700</pubDate>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0700</pubDate>
+    <item>
+      <title>Hujan harian 18 Desember 2026: banjir Sumatera Barat dan hujan lebat di Teluk Wondama</title>
+      <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-18/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-harian-2026-12-18/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Banjir dan longsor melanda Padang, Pesisir Selatan, Agam, dan Pasaman Barat, meski hujan satelit di Sumatera Barat kecil. Hujan terbesar turun di Teluk Wondama, 152 mm menurut GSMaP NRT v9 dan 109 mm menurut GSMaP NRT v8.</description>
+      <category>Hujan harian</category>
+    </item>
     <item>
       <title>Hujan harian 17 Desember 2026: longsor Parungkuda dan hujan ekstrem di Lubuk Linggau</title>
       <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-17/</link>
@@ -157,14 +165,6 @@
       <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-riau/</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0700</pubDate>
       <description>Hujan satelit GSMaP di Riau selama 142 bulan dibandingkan dengan fase El Niño, La Niña, dan IOD: El Niño jelas membuat Riau lebih kering dan memicu kabut asap, tetapi banjir besar juga terjadi saat El Niño.</description>
-      <category>Iklim &amp; ENSO</category>
-    </item>
-    <item>
-      <title>El Niño, La Niña, IOD, dan hujan Sumatera Barat 2015–2026</title>
-      <link>https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-sumatera-barat/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-sumatera-barat/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Hujan satelit GSMaP di Sumatera Barat selama 142 bulan dibandingkan dengan fase El Niño, La Niña, dan IOD: September–November lebih kering saat IOD+ dan El Niño, tetapi banjir besar terjadi pada fase apa saja.</description>
       <category>Iklim &amp; ENSO</category>
     </item>
   </channel>
