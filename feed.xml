@@ -6,7 +6,15 @@
     <description>Tulisan HESLab tentang data hujan satelit, pemodelan hidrologi, dan pengolahan data.</description>
     <language>id</language>
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0700</pubDate>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0700</pubDate>
+    <item>
+      <title>Banjir Palangka Raya Desember 2026: hujan di atas normal yang berulang menurut GSMaP</title>
+      <link>https://heslab-uper.com/artikel/banjir-palangka-raya-2026-12-05/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-palangka-raya-2026-12-05/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Banjir luapan Kahayan dan Rungan sejak 5 Desember merendam 13 kelurahan. Menurut GSMaP, hujan 1–10 Desember sekitar 1,5–2 kali normal dan turun berulang, tetapi tidak ekstrem dibanding hujan terbesar tiap tahun sejak 1998.</description>
+      <category>Kejadian banjir</category>
+    </item>
     <item>
       <title>Hujan harian 18 Desember 2026: banjir Sumatera Barat dan hujan lebat di Teluk Wondama</title>
       <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-18/</link>
@@ -157,14 +165,6 @@
       <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-bengkulu/</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0700</pubDate>
       <description>Hujan satelit GSMaP di Bengkulu selama 142 bulan dibandingkan dengan fase El Niño, La Niña, dan IOD: El Niño membuat Juni–November jauh lebih kering tetapi Desember–Februari lebih basah, dan IOD menentukan kekeringan September–November.</description>
-      <category>Iklim &amp; ENSO</category>
-    </item>
-    <item>
-      <title>El Niño, La Niña, IOD, dan hujan Riau 2015–2026</title>
-      <link>https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-riau/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-riau/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Hujan satelit GSMaP di Riau selama 142 bulan dibandingkan dengan fase El Niño, La Niña, dan IOD: El Niño jelas membuat Riau lebih kering dan memicu kabut asap, tetapi banjir besar juga terjadi saat El Niño.</description>
       <category>Iklim &amp; ENSO</category>
     </item>
   </channel>
