@@ -6,7 +6,15 @@
     <description>Tulisan HESLab tentang data hujan satelit, pemodelan hidrologi, dan pengolahan data.</description>
     <language>id</language>
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 +0700</pubDate>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0700</pubDate>
+    <item>
+      <title>Hujan harian 21 Desember 2026: banjir Purwakarta, Dayeuhkolot, dan Jakarta Timur</title>
+      <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-21/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-harian-2026-12-21/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Sungai Cikao meluap di Purwakarta; banjir juga merendam Dayeuhkolot, Jakarta Timur, dan Pandeglang. Hujan terbesar turun di Purwakarta, 334 mm menurut GSMaP NRT v9 dan 247 mm menurut GSMaP NRT v8.</description>
+      <category>Hujan harian</category>
+    </item>
     <item>
       <title>Banjir Palangka Raya Desember 2026: hujan di atas normal yang berulang menurut GSMaP</title>
       <link>https://heslab-uper.com/artikel/banjir-palangka-raya-2026-12-05/</link>
@@ -157,14 +165,6 @@
       <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-iod-desember-2026/</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0700</pubDate>
       <description>Kajian HESLab atas ECMWF SEAS5 run Desember 2026: Niño3.4, DMI, dan anomali suhu muka laut sampai Mei 2027, dibaca bersama ONI September–November yang tertinggi sejak 1950 dan hujan satelit GSMaP dasarian I November.</description>
-      <category>Iklim &amp; ENSO</category>
-    </item>
-    <item>
-      <title>El Niño, La Niña, IOD, dan hujan Bengkulu 2015–2026</title>
-      <link>https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-bengkulu/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-bengkulu/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Hujan satelit GSMaP di Bengkulu selama 142 bulan dibandingkan dengan fase El Niño, La Niña, dan IOD: El Niño membuat Juni–November jauh lebih kering tetapi Desember–Februari lebih basah, dan IOD menentukan kekeringan September–November.</description>
       <category>Iklim &amp; ENSO</category>
     </item>
   </channel>
