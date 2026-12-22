@@ -1,3 +1,28 @@
+/* Tanda geser (pemilik 2026-12-22): tabel yang lebih lebar dari layar diberi
+   tulisan "Geser tabel ke samping" di atasnya. Lebar diukur di peramban, jadi
+   tabel yang muat tidak bertanda. Tanpa JavaScript tabel tetap bisa digeser. */
+(function () {
+  "use strict";
+  var wraps = document.querySelectorAll(".artikel-isi .table-wrap");
+  if (!wraps.length) return;
+  var hints = Array.prototype.map.call(wraps, function (wrap) {
+    var p = document.createElement("p");
+    p.className = "tabel-geser";
+    p.textContent = "Geser tabel ke samping \u2192";
+    p.hidden = true;
+    wrap.parentNode.insertBefore(p, wrap);
+    return p;
+  });
+  function periksa() {
+    Array.prototype.forEach.call(wraps, function (wrap, i) {
+      hints[i].hidden = wrap.scrollWidth <= wrap.clientWidth + 1;
+    });
+  }
+  periksa();
+  window.addEventListener("resize", periksa);
+  window.addEventListener("load", periksa);   // lebar huruf bisa berubah sesudah font dimuat
+})();
+
 /* Halaman satu artikel (pemilik 2026-11-22, A3): baris "Bagikan".
    Markup dari build_page_artikel._share_html: .bagikan[data-judul][data-url]
    berisi tautan WhatsApp (selalu tampil) dan dua tombol yang hidden sampai
