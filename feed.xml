@@ -6,7 +6,15 @@
     <description>Tulisan HESLab tentang data hujan satelit, pemodelan hidrologi, dan pengolahan data.</description>
     <language>id</language>
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0700</pubDate>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0700</pubDate>
+    <item>
+      <title>Hujan harian 22 Desember 2026: banjir Pesisir Selatan dan Sidoarjo, hujan lebat di Bangka Barat</title>
+      <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-22/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-harian-2026-12-22/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Banjir merendam Sutera di Pesisir Selatan, Sidoarjo, Banjarbaru, Bima, dan Pamekasan. Hujan besar turun di Bangka Barat, 151 mm menurut GSMaP NRT v9 dan 85 mm menurut GSMaP NRT v8.</description>
+      <category>Hujan harian</category>
+    </item>
     <item>
       <title>Hujan harian 21 Desember 2026: banjir Purwakarta, Dayeuhkolot, dan Jakarta Timur</title>
       <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-21/</link>
@@ -157,14 +165,6 @@
       <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-jambi/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0700</pubDate>
       <description>Hujan satelit GSMaP di Jambi selama 142 bulan dibandingkan dengan fase El Niño, La Niña, dan IOD: El Niño membuat Juni–November jauh lebih kering dan memicu kabut asap, sedangkan banjir besar datang dari hulu Batanghari.</description>
-      <category>Iklim &amp; ENSO</category>
-    </item>
-    <item>
-      <title>El Niño melewati rekor 2015/16, IOD netral: Jawa masih kering, Kalimantan selatan berbalik basah</title>
-      <link>https://heslab-uper.com/artikel/el-nino-iod-desember-2026/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-iod-desember-2026/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Kajian HESLab atas ECMWF SEAS5 run Desember 2026: Niño3.4, DMI, dan anomali suhu muka laut sampai Mei 2027, dibaca bersama ONI September–November yang tertinggi sejak 1950 dan hujan satelit GSMaP dasarian I November.</description>
       <category>Iklim &amp; ENSO</category>
     </item>
   </channel>
