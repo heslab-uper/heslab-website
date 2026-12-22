@@ -302,7 +302,7 @@
   </url>
   <url>
     <loc>https://heslab-uper.com/data/hujan-satelit/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://heslab-uper.com/data/hujan-satelit/format-berkas-gsmap/</loc>
@@ -327,6 +327,10 @@
   <url>
     <loc>https://heslab-uper.com/data/hujan-satelit/gsmap-standard-gauged/</loc>
     <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://heslab-uper.com/data/hujan-satelit/membaca-hujan-kejadian/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://heslab-uper.com/data/hujan-satelit/memilih-produk-gsmap/</loc>
