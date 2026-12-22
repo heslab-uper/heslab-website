@@ -6,7 +6,15 @@
     <description>Tulisan HESLab tentang data hujan satelit, pemodelan hidrologi, dan pengolahan data.</description>
     <language>id</language>
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 +0700</pubDate>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
+    <item>
+      <title>Banjir Aceh Jaya Juli 2020: hujannya tidak ekstrem, tetapi datang setelah sebulan yang basah</title>
+      <link>https://heslab-uper.com/artikel/banjir-aceh-jaya-juli-2020/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-aceh-jaya-juli-2020/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Banjir 27-29 Juli 2020 membuat 1.514 warga Aceh Jaya mengungsi. Satelit GSMaP mencatat hujan lebat, bukan ekstrem, yang turun setelah sebulan yang lebih basah dari biasanya.</description>
+      <category>Kejadian banjir</category>
+    </item>
     <item>
       <title>Hujan harian 22 Desember 2026: banjir Pesisir Selatan dan Sidoarjo, hujan lebat di Bangka Barat</title>
       <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-22/</link>
@@ -22,6 +30,14 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0700</pubDate>
       <description>Sungai Cikao meluap di Purwakarta; banjir juga merendam Dayeuhkolot, Jakarta Timur, dan Pandeglang. Hujan terbesar turun di Purwakarta, 334 mm menurut GSMaP NRT v9 dan 247 mm menurut GSMaP NRT v8.</description>
       <category>Hujan harian</category>
+    </item>
+    <item>
+      <title>El Niño, La Niña, IOD, dan hujan Kepulauan Riau 2015–2026</title>
+      <link>https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-kepulauan-riau/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-kepulauan-riau/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Hujan satelit GSMaP di Kepulauan Riau selama 142 bulan dibandingkan dengan fase El Niño, La Niña, dan IOD: pengaruhnya lemah, musim rawan kering jatuh pada awal tahun, dan krisis air Batam dan Bintan bisa terjadi tanpa El Niño.</description>
+      <category>Iklim &amp; ENSO</category>
     </item>
     <item>
       <title>Banjir Palangka Raya Desember 2026: hujan di atas normal yang berulang menurut GSMaP</title>
@@ -150,22 +166,6 @@
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0700</pubDate>
       <description>Unduhan GSMaP dari JAXA terhenti 20 November sampai 11 Desember 2026. GSMaP NRT hilang 20 hari dan tidak akan kembali; GSMaP Standard 17–28 November masih mungkin terbit. Ini dampaknya bagi HESLab Portal, FEWS, dan data unduhan.</description>
       <category>Hujan harian</category>
-    </item>
-    <item>
-      <title>Hujan harian Indonesia, 12 Desember 2026: hujan es di Kota Bandung, hujan lebat di Palopo dan Palangkaraya</title>
-      <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-12/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-harian-2026-12-12/</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Hujan 11–12 Desember 2026 di 516 kabupaten/kota menurut satelit GSMaP: hujan lebat di Sulawesi Selatan dan Kalimantan Tengah, beberapa hari setelah banjir Palangka Raya meluas ke 10 kelurahan, serta hujan es di Kota Bandung yang hampir tak terlihat satelit.</description>
-      <category>Hujan harian</category>
-    </item>
-    <item>
-      <title>El Niño, La Niña, IOD, dan hujan Jambi 2015–2026</title>
-      <link>https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-jambi/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-jambi/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Hujan satelit GSMaP di Jambi selama 142 bulan dibandingkan dengan fase El Niño, La Niña, dan IOD: El Niño membuat Juni–November jauh lebih kering dan memicu kabut asap, sedangkan banjir besar datang dari hulu Batanghari.</description>
-      <category>Iklim &amp; ENSO</category>
     </item>
   </channel>
 </rss>
