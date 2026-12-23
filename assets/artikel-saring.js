@@ -48,11 +48,18 @@
   var years = Array.prototype.slice.call(document.querySelectorAll("details.artikel-tahun"));
   var empty = document.querySelector(".artikel-kosong");
   var emptyTopik = empty ? empty.textContent : "";
-  // Batas awal (pemilik 2026-11-29, ARTICLE_LIST_INITIAL): tanpa topik/kata kunci hanya `awal` kartu terbaru
-  // (urutan halaman = terbaru dulu) sampai tombol .artikel-lainnya ditekan.
-  var lainnya = document.querySelector(".artikel-lainnya");
-  var awal = lainnya ? parseInt(lainnya.getAttribute("data-awal"), 10) || 0 : 0;
-  var semua = !lainnya || awal <= 0 || cards.length <= awal;
+  // Batas awal per kelompok (pemilik 2026-12-23; sebelumnya satu batas untuk seluruh daftar): tanpa
+  // topik/kata kunci hanya `awal` kartu pertama tiap section.artikel-kelompok sampai tombolnya ditekan.
+  // Halaman tanpa kelompok diperlakukan sebagai satu kelompok.
+  var sections = Array.prototype.slice.call(document.querySelectorAll("section.artikel-kelompok"));
+  var nav = document.querySelector(".artikel-kelompok-nav");
+  var groups = (sections.length ? sections : [document]).map(function (root) {
+    var tombol = root.querySelector(".artikel-lainnya");
+    var awal = tombol ? parseInt(tombol.getAttribute("data-awal"), 10) || 0 : 0;
+    var isi = cards.filter(function (c) { return root.contains(c); });
+    return { root: root, tombol: tombol, awal: awal, cards: isi,
+             semua: !tombol || awal <= 0 || isi.length <= awal };
+  });
 
   function normal(s) {
     s = String(s || "").toLowerCase();
@@ -71,16 +78,22 @@
     buttons.forEach(function (b) {
       b.setAttribute("aria-pressed", b.getAttribute("data-topik") === topikNow ? "true" : "false");
     });
-    var batasi = !semua && topikNow === "" && !kataNow.length;
-    var tampil = 0;
-    cards.forEach(function (c, i) {
-      var okTopik = topikNow === "" || c.getAttribute("data-topik") === topikNow;
-      var okKata = kataNow.every(function (k) { return teks[i].indexOf(k) >= 0; });
-      var ok = okTopik && okKata && (!batasi || tampil < awal);
-      if (ok) tampil += 1;
-      c.hidden = !ok;
+    var disaring = topikNow !== "" || kataNow.length > 0;
+    groups.forEach(function (g) {
+      var batasi = !g.semua && !disaring;
+      var tampil = 0;
+      g.cards.forEach(function (c) {
+        var i = cards.indexOf(c);
+        var okTopik = topikNow === "" || c.getAttribute("data-topik") === topikNow;
+        var okKata = kataNow.every(function (k) { return teks[i].indexOf(k) >= 0; });
+        var ok = okTopik && okKata && (!batasi || tampil < g.awal);
+        if (ok) tampil += 1;
+        c.hidden = !ok;
+      });
+      if (g.tombol) g.tombol.hidden = !batasi;
+      if (g.root !== document) g.root.hidden = tampil === 0;
     });
-    if (lainnya) lainnya.hidden = !batasi;
+    if (nav) nav.hidden = disaring;                // tautan lompat bisa menuju kelompok yang kosong
     months.forEach(function (s) { s.hidden = visibleCards(s) === 0; });
     years.forEach(function (d) {
       var n = visibleCards(d);
@@ -112,9 +125,9 @@
     });
   });
   window.addEventListener("hashchange", function () { topikNow = fromHash(); apply(); });
-  if (lainnya) {
-    lainnya.addEventListener("click", function () { semua = true; apply(); });
-  }
+  groups.forEach(function (g) {
+    if (g.tombol) g.tombol.addEventListener("click", function () { g.semua = true; apply(); });
+  });
 
   if (cariInput) {
     cariInput.addEventListener("input", function () {
@@ -126,4 +139,7 @@
   if (bar) bar.hidden = false;
   topikNow = fromHash();
   apply();
+  // Alamat #napak-tilas: browser sudah menggulir sebelum kartu disembunyikan, jadi gulir ulang.
+  var tujuan = sections.filter(function (s) { return "#" + s.id === window.location.hash; })[0];
+  if (tujuan) tujuan.scrollIntoView();
 })();

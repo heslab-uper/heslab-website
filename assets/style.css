@@ -255,6 +255,22 @@ details.member-group .card-grid { margin-top: 8px; }
 .artikel-lainnya:hover { background: var(--river-700); color: #fff; }
 .artikel-lainnya:focus-visible { outline: 2px solid var(--river-500); outline-offset: 2px; }
 @media (max-width: 600px) { .artikel-lainnya { width: 100%; } }
+/* Kelompok daftar artikel (pemilik 2026-12-23): terkini, penjelasan, napak tilas */
+.artikel-kelompok-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+.artikel-kelompok-nav[hidden], .artikel-kelompok[hidden] { display: none; }
+.artikel-kelompok-nav a {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px;
+  border: 1px solid var(--river-700); border-radius: var(--radius);
+  background: var(--surface); color: var(--river-800); text-decoration: none;
+}
+.artikel-kelompok-nav a:hover { background: var(--river-700); color: #fff; }
+.artikel-kelompok-nav .count { font-family: var(--font-mono); font-size: 0.74rem; }
+.artikel-kelompok { margin-top: 36px; scroll-margin-top: 12px; }
+.artikel-kelompok > h2 { margin: 0; }
+.artikel-kelompok-ket { margin: 4px 0 0; color: var(--muted); }
+.artikel-kelompok .artikel-bulan, .artikel-kelompok > .card-grid { margin-top: 18px; }
+/* Tanggal kejadian di atas tanggal terbit (kartu) */
+.tanggal-kejadian { display: block; font-weight: 700; color: var(--ink-900); }
 .artikel-bulan { margin-top: 28px; }
 .artikel-bulan-judul {
   font-size: 1.15rem; margin: 0; padding-bottom: 6px; border-bottom: 1px solid var(--line);
@@ -760,7 +776,7 @@ html.lightbox-buka { overflow: hidden; }
 .artikel-jenis { margin: 1.8em 0 0; font-size: 0.9rem; color: var(--muted); }
 .artikel-jenis + .artikel-lokasi { margin-top: 0.6em; }
 .artikel-jenis a.badge { margin-left: 4px; }
-.artikel-jenis-tautan { margin: 0 0 14px; }
+.artikel-jenis-tautan { margin: 28px 0 14px; }
 .artikel-jenis-daftar { line-height: 1.6; }
 .artikel-jenis-daftar li { margin-bottom: 0.8em; }
 .pembaruan {
