@@ -2,6 +2,8 @@
    Markup dan alamat data: build_page_beranda._conditions_html. Tanpa skrip ini, atau bila data portal
    gagal dimuat, kotak tetap tautan ke portal dan sisa beranda tidak terpengaruh.
    - Gagal atau terlalu lama: hujan "Tidak diketahui", FEWS "Status tidak tersedia"; tidak pernah 0 atau "normal".
+   - Hujan ditulis dari kedua produk utama portal, GSMaP NRT v9 lalu v8 (pemilik 2026-12-23): v9 di tingkat atas
+     ringkasan, sisanya di "others". Ringkasan tanpa "others" = satu produk saja.
    - Data lebih tua dari batas umurnya (jam pengunjung): ditandai "Data belum diperbarui".
    - Status FEWS bukan jaminan aman (pemilik 2026-12-23): tingkat "normal" ditulis data-fews-normal dengan huruf
      biasa, data terlambat tanpa status terakhir; catatan dan tautan resmi sudah ada di HTML.
@@ -20,6 +22,17 @@
     return {
       set: function (k, v) { el.querySelector('[data-k="' + k + '"]').textContent = v; },
       kelas: function (k, ya) { el.classList.toggle(k, ya); },
+      /* Produk lain di bawah angka pertama: [{nilai, teks}]; [] mengosongkan. */
+      lain: function (daftar) {
+        var wadah = el.querySelector('[data-k="lain"]');
+        if (!wadah) return;
+        wadah.textContent = "";
+        daftar.forEach(function (x) {
+          [["kondisi-nilai", x.nilai], ["", x.teks]].forEach(function (b) {
+            var s = document.createElement("span"); s.className = b[0]; s.textContent = b[1]; wadah.appendChild(s);
+          });
+        });
+      },
       warna: function (w) { el.querySelector('[data-k="nilai"]').style.color = w; }
     };
   }
@@ -30,7 +43,7 @@
   function muat(url, k, isi, judul, pesan) {
     function gagal() {
       k.kelas("is-gagal", true); k.kelas("is-tinggi", false); k.warna("");
-      k.set("nilai", judul); k.set("teks", pesan); k.set("waktu", "");
+      k.set("nilai", judul); k.set("teks", pesan); k.set("waktu", ""); k.lain([]);
     }
     var tunggu = setTimeout(gagal, batas);
     fetch(url).then(function (r) {
@@ -47,15 +60,17 @@
   muat(panel.getAttribute("data-ringkasan"), hujan, function (d) {
     var r = d.rainfall, akhir = new Date(r && r.end_iso);
     if (!r || !r.date_label || isNaN(akhir)) throw new Error("ringkasan hujan kosong");
-    if (r.v_max === null || !r.n_total) {
-      hujan.set("nilai", "Tidak ada data"); hujan.set("teks", "Laporan hari ini belum berisi angka hujan.");
-    } else {
-      hujan.set("nilai", r.v_max + " mm");
-      hujan.set("teks", "Tertinggi, di " + r.kab_max + "; " + r.n_rain + " dari " + r.n_total + " kabupaten/kota berhujan.");
+    function isi(x) {
+      var tanggal = x.date_label === r.date_label ? "" : " (laporan " + x.date_label + ")";
+      if (x.v_max === null || !x.n_total) return { nilai: "Tidak ada data", teks: "Laporan " + x.product + " belum berisi angka hujan" + tanggal + "." };
+      return { nilai: x.v_max + " mm", teks: "Tertinggi, di " + x.kab_max + " · " + x.product + "; " + x.n_rain + " dari " +
+        x.n_total + " kabupaten/kota berhujan" + tanggal + "." };
     }
+    var utama = isi(r);
+    hujan.set("nilai", utama.nilai); hujan.set("teks", utama.teks); hujan.lain((r.others || []).map(isi));
     var lama = lewat(akhir, r.max_age_hours);
     hujan.kelas("is-lama", lama);
-    hujan.set("waktu", (lama ? "Data belum diperbarui. " : "") + "Laporan " + r.date_label + " · " + r.product);
+    hujan.set("waktu", (lama ? "Data belum diperbarui. " : "") + "Laporan " + r.date_label);
   }, "Tidak diketahui", "Data hujan tidak dapat dimuat. Buka laporan di HESLab Portal.");
 
   var fews = kotak("fews");
