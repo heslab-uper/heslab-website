@@ -122,7 +122,7 @@
   </url>
   <url>
     <loc>https://heslab-uper.com/artikel/hujan-dan-banjir-kota-pontianak-2014-2026/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heslab-uper.com/artikel/hujan-harian-2026-11-17/</loc>
@@ -154,15 +154,15 @@
   </url>
   <url>
     <loc>https://heslab-uper.com/artikel/hujan-harian-2026-12-18/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heslab-uper.com/artikel/hujan-harian-2026-12-21/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heslab-uper.com/artikel/hujan-harian-2026-12-22/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heslab-uper.com/artikel/hujan-harian-2026-12-23/</loc>
@@ -178,10 +178,6 @@
   </url>
   <url>
     <loc>https://heslab-uper.com/artikel/hujan-siang-tangerang-jabodetabek-17-november-2026/</loc>
-    <lastmod>2026-12-23</lastmod>
-  </url>
-  <url>
-    <loc>https://heslab-uper.com/artikel/jenis/</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
@@ -205,10 +201,6 @@
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
-    <loc>https://heslab-uper.com/artikel/lokasi/</loc>
-    <lastmod>2026-12-23</lastmod>
-  </url>
-  <url>
     <loc>https://heslab-uper.com/artikel/lokasi/aceh/</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
@@ -225,23 +217,7 @@
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
-    <loc>https://heslab-uper.com/artikel/lokasi/jambi/</loc>
-    <lastmod>2026-12-23</lastmod>
-  </url>
-  <url>
     <loc>https://heslab-uper.com/artikel/lokasi/jawa-barat/</loc>
-    <lastmod>2026-12-23</lastmod>
-  </url>
-  <url>
-    <loc>https://heslab-uper.com/artikel/lokasi/jawa-tengah/</loc>
-    <lastmod>2026-12-23</lastmod>
-  </url>
-  <url>
-    <loc>https://heslab-uper.com/artikel/lokasi/jawa-timur/</loc>
-    <lastmod>2026-12-23</lastmod>
-  </url>
-  <url>
-    <loc>https://heslab-uper.com/artikel/lokasi/kalimantan-tengah/</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
@@ -250,14 +226,6 @@
   </url>
   <url>
     <loc>https://heslab-uper.com/artikel/lokasi/sumatera-barat/</loc>
-    <lastmod>2026-12-22</lastmod>
-  </url>
-  <url>
-    <loc>https://heslab-uper.com/artikel/lokasi/sumatera-selatan/</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
-    <loc>https://heslab-uper.com/artikel/lokasi/sumatera-utara/</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
@@ -274,7 +242,7 @@
   </url>
   <url>
     <loc>https://heslab-uper.com/artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heslab-uper.com/artikel/napak-tilas-banjir-maret-2025/</loc>
@@ -318,7 +286,7 @@
   </url>
   <url>
     <loc>https://heslab-uper.com/data/hujan-satelit/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heslab-uper.com/data/hujan-satelit/format-berkas-gsmap/</loc>
@@ -347,6 +315,10 @@
   <url>
     <loc>https://heslab-uper.com/data/hujan-satelit/membaca-hujan-kejadian/</loc>
     <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://heslab-uper.com/data/hujan-satelit/membaca-laporan-hujan-harian/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://heslab-uper.com/data/hujan-satelit/memilih-produk-gsmap/</loc>
