@@ -59,6 +59,12 @@
   }, "Tidak diketahui", "Data hujan tidak dapat dimuat. Buka laporan di HESLab Portal.");
 
   var fews = kotak("fews");
+  /* "WS Citarum: 146 ruas awas, 98 ruas siaga, 141 ruas waspada." Satu baris per wilayah sungai (pemilik 2026-12-23):
+     jumlah gabungan membuat wilayah yang hanya waspada terbaca awas. */
+  function rincian(b) {
+    return b.label + ": " + LEVELS.slice(1).reverse().filter(function (k) { return (b.levels || {})[k] > 0; })
+      .map(function (k) { return angka(b.levels[k]) + " ruas " + k; }).join(", ") + ".";
+  }
   function t0(b) { return new Date(String(b.t0_wib).slice(0, 13) + ":00:00+07:00"); }
   muat(panel.getAttribute("data-fews"), fews, function (d) {
     var semua = (d.basins || []).filter(function (b) { return !isNaN(t0(b)) && LEVELS.indexOf(b.highest) >= 0; });
@@ -79,13 +85,12 @@
       teks = angka(baru.reduce(function (s, b) { return s + (b.reaches || 0); }, 0)) + " ruas sungai dihitung di " +
         baru.map(nama).join(", ") + ".";
     } else {
-      teks = LEVELS.slice(1).map(function (k) {
-        return [baru.reduce(function (s, b) { return s + ((b.levels || {})[k] || 0); }, 0), k];
-      }).filter(function (x) { return x[0] > 0; }).map(function (x) { return angka(x[0]) + " ruas " + x[1]; }).join(", ") +
-        " di " + baru.filter(function (b) { return LEVELS.indexOf(b.highest) > 0; }).map(nama).join(", ") + ".";
+      var tingkat = function (b) { return LEVELS.indexOf(b.highest); };
+      teks = baru.filter(function (b) { return tingkat(b) > 0; })
+        .sort(function (a, b) { return tingkat(b) - tingkat(a); }).map(rincian).join("\n");
     }
     if (baru.length < semua.length) {
-      teks += " Status tidak tersedia untuk " + semua.filter(function (b) { return baru.indexOf(b) < 0; }).map(nama).join(", ") + ".";
+      teks += (top > 0 ? "\n" : " ") + "Status tidak tersedia untuk " + semua.filter(function (b) { return baru.indexOf(b) < 0; }).map(nama).join(", ") + ".";
     }
     fews.set("teks", teks);
     fews.set("waktu", "Awal prediksi " + akhir.slice(8, 10) + "/" + akhir.slice(5, 7) + " " + akhir.slice(11, 13) + ".00 WIB");

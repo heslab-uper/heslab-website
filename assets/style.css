@@ -894,6 +894,7 @@ a.kondisi-kotak:focus-visible { outline: 2px solid var(--river-500); outline-off
 .kondisi-fews .kondisi-nilai { font-family: var(--font-body); font-size: 0.95rem; font-weight: 500; color: var(--ink-900); }
 .kondisi-fews.is-tinggi .kondisi-nilai { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; }
 .kondisi-catatan { margin: 4px 0; padding-left: 10px; border-left: 3px solid #b4541a; font-size: 0.95rem; font-weight: 600; line-height: 1.45; }
+.kondisi-fews [data-k="teks"] { white-space: pre-line; }   /* satu baris per wilayah sungai */
 .kondisi-resmi { list-style: none; margin: 4px 0; padding: 0; display: grid; gap: 6px; font-size: 0.88rem; }
 .kondisi-resmi li { margin: 0; }
 .kondisi-buka { font-weight: 600; }
