@@ -875,3 +875,37 @@ a.istilah:hover { color: var(--river-700); text-decoration-style: solid; }
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
   overflow-wrap: anywhere;
 }
+
+/* ---------------- Beranda: kondisi terkini, daftar ringkas, profil (pemilik 2026-12-23) ---------------- */
+.kondisi { display: grid; gap: 12px; margin-top: 18px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.kondisi-kotak {
+  display: flex; flex-direction: column; gap: 3px; padding: 12px 16px;
+  background: var(--surface); color: var(--ink-900); text-decoration: none; font-size: 0.92rem;
+  border: 1px solid var(--line); border-left: 4px solid var(--river-700); border-radius: var(--radius);
+}
+a.kondisi-kotak:hover { border-color: var(--river-700); }
+a.kondisi-kotak:focus-visible { outline: 2px solid var(--river-500); outline-offset: 2px; }
+.kondisi-label, .kondisi-waktu { font-family: var(--font-mono); font-size: 0.74rem; color: var(--muted); }
+.kondisi-label { text-transform: uppercase; letter-spacing: 0.05em; }
+.kondisi-nilai { font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; line-height: 1.25; }
+.kondisi-waktu:empty, .kondisi-kotak [data-k="teks"]:empty { display: none; }
+/* Status FEWS bukan jaminan aman (pemilik 2026-12-23): hanya waspada, siaga, awas yang besar dan berwarna. */
+.kondisi-fews { border-left-color: #64798c; }
+.kondisi-fews .kondisi-nilai { font-family: var(--font-body); font-size: 0.95rem; font-weight: 500; color: var(--ink-900); }
+.kondisi-fews.is-tinggi .kondisi-nilai { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; }
+.kondisi-catatan { margin: 4px 0; padding-left: 10px; border-left: 3px solid #b4541a; font-size: 0.95rem; font-weight: 600; line-height: 1.45; }
+.kondisi-resmi { list-style: none; margin: 4px 0; padding: 0; display: grid; gap: 6px; font-size: 0.88rem; }
+.kondisi-resmi li { margin: 0; }
+.kondisi-buka { font-weight: 600; }
+.kondisi-kotak.is-lama { border-left-color: #b4541a; }
+.kondisi-kotak.is-lama .kondisi-nilai, .kondisi-kotak.is-gagal .kondisi-nilai { color: var(--muted); }
+.kondisi-kotak.is-lama .kondisi-waktu { color: #9a4312; font-weight: 700; }
+.beranda-daftar { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; }
+.beranda-daftar li {
+  margin: 0; padding: 12px 16px; background: var(--surface);
+  border: 1px solid var(--line); border-radius: var(--radius);
+}
+.beranda-daftar a { font-weight: 600; }
+.beranda-daftar small { display: block; margin-top: 3px; font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); }
+.beranda-lab { margin: 10px 0 0; font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; }
+.beranda-lab span { display: block; font-family: var(--font-body); font-size: 0.9rem; font-weight: 400; color: var(--muted); }
