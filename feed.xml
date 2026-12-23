@@ -8,6 +8,14 @@
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
     <item>
+      <title>Hujan harian 23 Desember 2026: longsor Jember, banjir Pamekasan dan Sidoarjo</title>
+      <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-23/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-harian-2026-12-23/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Longsor merusak tiga rumah di Bintoro, Jember; banjir merendam Pamekasan, Sidoarjo, dan Bima. Hujan besar turun di Kota Kupang, 144 mm menurut GSMaP NRT v9 dan 94 mm menurut GSMaP NRT v8.</description>
+      <category>Hujan harian</category>
+    </item>
+    <item>
       <title>Banjir Aceh Jaya Juli 2020: hujannya tidak ekstrem, tetapi datang setelah sebulan yang basah</title>
       <link>https://heslab-uper.com/artikel/banjir-aceh-jaya-juli-2020/</link>
       <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-aceh-jaya-juli-2020/</guid>
@@ -158,14 +166,6 @@
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0700</pubDate>
       <description>Kamis malam 10 Desember 2026, hujan deras tiga jam turun di Kota Purwodadi menurut GSMaP NRT, sementara GSMaP NOW hampir tidak mencatatnya.</description>
       <category>Kejadian banjir</category>
-    </item>
-    <item>
-      <title>Data hujan satelit GSMaP sempat terputus tiga minggu: apa yang hilang dan apa dampaknya</title>
-      <link>https://heslab-uper.com/artikel/gangguan-data-gsmap-jaxa-november-2026/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/gangguan-data-gsmap-jaxa-november-2026/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Unduhan GSMaP dari JAXA terhenti 20 November sampai 11 Desember 2026. GSMaP NRT hilang 20 hari dan tidak akan kembali; GSMaP Standard 17–28 November masih mungkin terbit. Ini dampaknya bagi HESLab Portal, FEWS, dan data unduhan.</description>
-      <category>Hujan harian</category>
     </item>
   </channel>
 </rss>
