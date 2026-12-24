@@ -6,7 +6,15 @@
     <description>Tulisan HESLab tentang data hujan satelit, pemodelan hidrologi, dan pengolahan data.</description>
     <language>id</language>
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0700</pubDate>
+    <item>
+      <title>El Niño, La Niña, IOD, dan hujan Kepulauan Bangka Belitung 2015–2026</title>
+      <link>https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-kepulauan-bangka-belitung/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-kepulauan-bangka-belitung/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Hujan satelit GSMaP di Kepulauan Bangka Belitung selama 142 bulan dibandingkan dengan fase El Niño, La Niña, dan IOD: El Niño membuat Juni–Agustus sangat kering, El Niño dan IOD+ bersama menentukan September–November, dan 2026 paling kering.</description>
+      <category>Iklim &amp; ENSO</category>
+    </item>
     <item>
       <title>Hujan harian 23 Desember 2026: longsor Jember, banjir Pamekasan dan Sidoarjo</title>
       <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-23/</link>
@@ -157,14 +165,6 @@
       <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-parungpanjang-desember-2026/</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0700</pubDate>
       <description>Kali Cibunar meluap dua kali dalam empat hari. Satelit mencatat hujan sedang pada 10 Desember, tetapi hujan satu jam terbesar sejak 1998 pada 7 Desember.</description>
-      <category>Kejadian banjir</category>
-    </item>
-    <item>
-      <title>Hujan lebat di Grobogan 10 Desember 2026 menurut satelit GSMaP</title>
-      <link>https://heslab-uper.com/artikel/hujan-lebat-grobogan-2026-12-10/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-lebat-grobogan-2026-12-10/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Kamis malam 10 Desember 2026, hujan deras tiga jam turun di Kota Purwodadi menurut GSMaP NRT, sementara GSMaP NOW hampir tidak mencatatnya.</description>
       <category>Kejadian banjir</category>
     </item>
   </channel>
