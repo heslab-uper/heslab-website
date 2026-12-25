@@ -6,7 +6,15 @@
     <description>Tulisan HESLab tentang data hujan satelit, pemodelan hidrologi, dan pengolahan data.</description>
     <language>id</language>
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 +0700</pubDate>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 +0700</pubDate>
+    <item>
+      <title>Hujan Hari Natal 2026: 17 Provinsi Siaga Hujan Lebat</title>
+      <link>https://heslab-uper.com/artikel/hujan-hari-natal-2026/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-hari-natal-2026/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0700</pubDate>
+      <description>BMKG menempatkan 17 provinsi dalam kategori siaga hujan lebat untuk 25–27 Desember 2026, tetapi banyak ibu kotanya diprakirakan hujan ringan. Ini penjelasannya, beserta perbandingan dengan prakiraan ECMWF.</description>
+      <category>Hujan harian</category>
+    </item>
     <item>
       <title>Hujan harian 24 Desember 2026: longsor Kuningan, banjir Cepu dan Polewali Mandar</title>
       <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-24/</link>
@@ -158,14 +166,6 @@
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0700</pubDate>
       <description>Hujan lebat di pesisir barat Sumatera dan Jawa Barat bagian timur. Banjir Padang Pariaman cocok dengan waktu hujan satelit; banjir Bima hampir tidak terlihat oleh satelit.</description>
       <category>Hujan harian</category>
-    </item>
-    <item>
-      <title>Hujan sangat lebat di Kendal 11 Desember 2026 menurut satelit GSMaP</title>
-      <link>https://heslab-uper.com/artikel/hujan-lebat-kendal-2026-12-11/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-lebat-kendal-2026-12-11/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Jumat sore 11 Desember 2026, Kendal mendapat hujan terbesar di Indonesia menurut GSMaP NOW, tetapi produk GSMaP berbeda sampai tiga kali lipat.</description>
-      <category>Kejadian banjir</category>
     </item>
   </channel>
 </rss>
