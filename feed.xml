@@ -6,7 +6,15 @@
     <description>Tulisan HESLab tentang data hujan satelit, pemodelan hidrologi, dan pengolahan data.</description>
     <language>id</language>
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 +0700</pubDate>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0700</pubDate>
+    <item>
+      <title>Banjir bandang Pidie Jaya November 2025: 638 mm hujan dalam tiga hari</title>
+      <link>https://heslab-uper.com/artikel/banjir-pidie-jaya-november-2025/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-pidie-jaya-november-2025/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Banjir bandang Krueng Meureudu 26-27 November 2025 menewaskan 29 orang di Pidie Jaya. Satelit GSMaP mencatat 638 mm dalam 72 jam saat Siklon Tropis Senyar di Selat Malaka.</description>
+      <category>Kejadian banjir</category>
+    </item>
     <item>
       <title>Hujan harian 25 Desember 2026: banjir Balikpapan, hujan lebat di Toraja Utara dan Palopo</title>
       <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-25/</link>
@@ -158,14 +166,6 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0700</pubDate>
       <description>Hujan satelit GSMaP di Sumatera Selatan selama 142 bulan dibandingkan dengan fase El Niño, La Niña, dan IOD: El Niño dan IOD+ membuat Juni–November hanya sekitar sepertiga normal dan memicu kebakaran rawa gambut serta kabut asap.</description>
       <category>Iklim &amp; ENSO</category>
-    </item>
-    <item>
-      <title>Banjir Jakarta Selatan 13 Desember 2026: hujan Jabodetabek menurut GSMaP NRT dan NOW</title>
-      <link>https://heslab-uper.com/artikel/banjir-jakarta-selatan-2026-12-13/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-jakarta-selatan-2026-12-13/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Hujan deras Minggu siang merendam 32 RT di Jakarta Selatan. Pada jam yang sama GSMaP NOW mencatat jauh lebih kecil dari NRT, dan FEWS baru menangkap kejadian setelah NRT terbit.</description>
-      <category>Kejadian banjir</category>
     </item>
   </channel>
 </rss>
