@@ -8,6 +8,14 @@
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
     <pubDate>Fri, 25 Dec 2026 00:00:00 +0700</pubDate>
     <item>
+      <title>Hujan harian 25 Desember 2026: banjir Balikpapan, hujan lebat di Toraja Utara dan Palopo</title>
+      <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-25/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-harian-2026-12-25/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Banjir merendam Batu Ampar di Balikpapan dan Kota Mempawah; longsor merusak rumah di Bandar Lampung. Hujan terbesar turun di Toraja Utara, 212 mm menurut GSMaP NRT v9 dan 207 mm menurut GSMaP NRT v8.</description>
+      <category>Hujan harian</category>
+    </item>
+    <item>
       <title>Hujan Hari Natal 2026: 17 Provinsi Siaga Hujan Lebat</title>
       <link>https://heslab-uper.com/artikel/hujan-hari-natal-2026/</link>
       <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-hari-natal-2026/</guid>
@@ -158,14 +166,6 @@
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0700</pubDate>
       <description>Hujan deras Minggu siang merendam 32 RT di Jakarta Selatan. Pada jam yang sama GSMaP NOW mencatat jauh lebih kecil dari NRT, dan FEWS baru menangkap kejadian setelah NRT terbit.</description>
       <category>Kejadian banjir</category>
-    </item>
-    <item>
-      <title>Hujan harian 13 Desember 2026: banjir Padang Pariaman dan Bima</title>
-      <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-13/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-harian-2026-12-13/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Hujan lebat di pesisir barat Sumatera dan Jawa Barat bagian timur. Banjir Padang Pariaman cocok dengan waktu hujan satelit; banjir Bima hampir tidak terlihat oleh satelit.</description>
-      <category>Hujan harian</category>
     </item>
   </channel>
 </rss>
