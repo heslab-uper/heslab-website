@@ -5,7 +5,7 @@
      #005990, hitam #231F20, abu-cokelat #73675A, abu terang #F2F2F2;
      tanpa warna aksen dekoratif. Nilai identik dengan portal.css.
    - Radius kecil 3px, font IBM Plex
-   - Logo: assets/img/uper-lambang.png (file yang sama dengan portal)
+   - Logo: assets/img/uper-lambang-kecil.webp (tinggi 120 px, dari uper-lambang.png; PageSpeed 2026-12-27)
 
    Kontras WCAG AA (minimal 4,5:1), dihitung 2026-10-22:
      --muted #73675A / putih 5,50:1 (dulu #6E848F 3,92:1, gagal);
@@ -60,6 +60,12 @@ a { color: var(--river-800); text-decoration: none; }   /* L3: kontras di latar 
    height:auto agar tinggi mengikuti lebar tampil dan aspect-ratio kelas, bukan
    piksel asli. Kelas bertinggi tetap (.brand-logo, .avatar) tetap menang. */
 img { height: auto; }
+/* Tautan di dalam kalimat bergaris bawah, tidak hanya beda warna (PageSpeed, pemilik 2026-12-27). Menu, tombol, kartu,
+   dan daftar tautan tidak. */
+main p:not(.more-link, .backlink, .artikel-jenis-tautan, .artikel-lokasi-tautan) a:not([class]),
+main td a:not([class]), .artikel-isi li a:not([class]) {
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
+}
 a:hover { text-decoration: underline; color: var(--river-600); }
 a:focus-visible { outline: 2px solid var(--river-500); outline-offset: 2px; }
 
