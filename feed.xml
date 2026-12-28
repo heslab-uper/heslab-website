@@ -6,7 +6,15 @@
     <description>Tulisan HESLab tentang data hujan satelit, pemodelan hidrologi, dan pengolahan data.</description>
     <language>id</language>
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 +0700</pubDate>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0700</pubDate>
+    <item>
+      <title>Banjir Landak Desember 2026: dua gelombang hujan, di hulu lalu di Ngabang</title>
+      <link>https://heslab-uper.com/artikel/banjir-landak-desember-2026/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-landak-desember-2026/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0700</pubDate>
+      <description>Hujan lebat lebih dulu jatuh di hulu Sungai Landak, lalu dua hari kemudian di hulu dan di Kota Ngabang. Di antaranya, sebuah jalan di Ngabang tergenang saat hujan sudah berhenti.</description>
+      <category>Kejadian banjir</category>
+    </item>
     <item>
       <title>Hujan harian 27 Desember 2026: banjir Kudus, longsor Rembang dan Malang</title>
       <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-27/</link>
@@ -44,7 +52,7 @@
       <link>https://heslab-uper.com/artikel/longsor-pandan-view-mandeh-desember-2026/</link>
       <guid isPermaLink="true">https://heslab-uper.com/artikel/longsor-pandan-view-mandeh-desember-2026/</guid>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Longsor di kawasan wisata Pandan View, Pesisir Selatan, menimbun sekitar 25 kendaraan tanpa korban jiwa, setelah longsor lain memutus jalan beberapa hari sebelumnya. Penyebabnya belum diperiksa secara resmi.</description>
+      <description>Longsor di kawasan wisata Pandan View, Pesisir Selatan, menimbun sekitar 25 kendaraan tanpa korban jiwa, setelah longsor lain memutus jalan beberapa hari sebelumnya. BPBD menyebut penyebabnya curah hujan tinggi.</description>
       <category>Kejadian banjir</category>
     </item>
     <item>
@@ -158,14 +166,6 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0700</pubDate>
       <description>Longsor di Parungkuda, Sukabumi, menewaskan dua orang sekitar satu jam setelah hujan lebat mulai. Hujan terbesar hari ini turun di Lubuk Linggau dan sekitarnya, 205 mm menurut GSMaP NRT v9 dan 127 mm menurut NRT v8.</description>
       <category>Hujan harian</category>
-    </item>
-    <item>
-      <title>Banjir Jakarta dan Bekasi 16–17 Desember 2026: sungai meluap, satelit hanya mencatat sedikit hujan</title>
-      <link>https://heslab-uper.com/artikel/banjir-jakarta-bekasi-2026-12-17/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-jakarta-bekasi-2026-12-17/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Sebanyak 79 RT di Jakarta tergenang dan Kali Bekasi mencapai 690 cm. GSMaP NRT hanya mencatat sekitar 1 mm di Jakarta Selatan dan 16–19 mm di Bogor, sehingga FEWS HESLab tidak memberi peringatan.</description>
-      <category>Kejadian banjir</category>
     </item>
   </channel>
 </rss>
