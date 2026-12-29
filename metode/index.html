@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metode dan Ketepatan Data Hujan dan FEWS · HESLab</title>
+<meta name="description" content="Cara HESLab menghitung hujan satelit dan debit FEWS, perbandingannya dengan pos hujan, catatan kejadian banjir, dan batas pemakaiannya.">
+<link rel="canonical" href="https://heslab-uper.com/metode/">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HESLab · Hydro-Environmental System Lab">
+<meta property="og:title" content="Metode dan Ketepatan Data Hujan dan FEWS · HESLab">
+<meta property="og:description" content="Cara HESLab menghitung hujan satelit dan debit FEWS, perbandingannya dengan pos hujan, catatan kejadian banjir, dan batas pemakaiannya.">
+<meta property="og:url" content="https://heslab-uper.com/metode/">
+<meta property="og:image" content="https://heslab-uper.com/assets/img/uper-lambang.png">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css?v=1937c368">
+<link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/img/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Artikel HESLab" href="https://heslab-uper.com/feed.xml">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8857637749916805" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z0TXGDFW5L"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-Z0TXGDFW5L');
+</script>
+</head>
+<body>
+<a class="skip-link" href="#konten">Langsung ke konten</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../">
+      <img class="brand-logo" src="../assets/img/uper-lambang-kecil.webp" alt="Lambang Universitas Pertamina" width="117" height="120">
+      <span class="brand-text">
+        <span class="brand-name">HESLab</span>
+        <span class="brand-sub">Hydro-Environmental System Lab</span>
+      </span>
+    </a>
+    <button class="nav-tombol" type="button" aria-expanded="false" aria-controls="menu-utama" aria-label="Buka menu" hidden>☰</button>
+    <nav class="site-nav" id="menu-utama" aria-label="Navigasi utama">
+      <a href="../tentang/">Tentang</a>
+      <a href="../riset/">Riset</a>
+      <a href="../artikel/">Artikel</a>
+      <a href="../publikasi/">Publikasi</a>
+      <a href="../data/">Data</a>
+      <a href="../kegiatan/">Kegiatan</a>
+      <a href="../kontak/">Kontak</a>
+      <a href="../lapor-banjir/">Lapor Banjir</a>
+      <a class="portal-link" href="https://portal.heslab-uper.com/" target="_blank" rel="noopener">HESLab Portal ↗</a>
+    </nav>
+  </div>
+  <!-- Garis hidrograf: motif air, satu keluarga dengan motif ombak portal -->
+  <svg class="hydrograph" viewBox="0 0 1200 26" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,22 L120,22 L180,20 L260,8 L310,3 L360,10 L430,18 L560,21 L640,14 L700,6 L760,12 L860,20 L1000,22 L1200,22"
+          fill="none" stroke="var(--river-700)" stroke-width="2.5"/>
+  </svg>
+</header>
+
+<main class="wrap" id="konten" tabindex="-1">
+<div class="eyebrow">Referensi</div>
+<h1>Metode dan ketepatan</h1>
+<p class="lead">Cara HESLab menghitung hujan dan debit, seberapa cocok hasilnya dengan data lain,
+dan batas pemakaiannya.</p>
+<details class="daftar-isi"><summary>Daftar isi</summary><ol><li><a href="#ringkasan">Ringkasan</a></li><li><a href="#cara-menghitung-hujan">Cara menghitung hujan</a></li><li><a href="#cara-kerja-fews">Cara kerja FEWS</a></li><li><a href="#perbandingan-hujan">Perbandingan hujan</a></li><li><a href="#catatan-kejadian-fews">Catatan kejadian FEWS</a></li><li><a href="#batasan">Batasan</a></li><li><a href="#riwayat-perubahan-dan-koreksi">Riwayat perubahan dan koreksi</a></li></ol></details>
+<div class="artikel-isi">
+<h2 id="ringkasan">Ringkasan</h2>
+<p>HESLab memperkirakan hujan dari satelit dan debit sungai dari model. Halaman ini menjelaskan cara menghitungnya, membandingkan hasilnya dengan data lain, dan mencatat kejadian banjir yang tertangkap maupun yang terlewat.</p>
+<div class="table-wrap"><table class="data">
+<thead>
+<tr>
+<th>Dapat dipakai untuk</th>
+<th>Jangan dipakai untuk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>melihat sebaran hujan antarwilayah</td>
+<td>menentukan hujan di satu titik, misalnya satu kelurahan</td>
+</tr>
+<tr>
+<td>membandingkan kejadian hujan dan banjir</td>
+<td>memutuskan evakuasi atau operasi pintu air</td>
+</tr>
+<tr>
+<td>belajar dan riset hidrologi</td>
+<td>menyimpulkan bahwa suatu tempat aman</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Status di FEWS HESLab bukan peringatan resmi, dan status normal tidak berarti aman.</strong> Untuk keselamatan, ikuti BMKG, BNPB dan BPBD setempat, serta balai wilayah sungai.</p>
+<h2 id="cara-menghitung-hujan">Cara menghitung hujan</h2>
+<p>Data hujan berasal dari GSMaP milik JAXA, yaitu perkiraan hujan per jam dari satelit dengan sel sekitar 11 km. Produk yang dipakai di FEWS dan di artikel yang dirujuk halaman ini tidak dikoreksi dengan pos hujan. Halaman <a href="../data/">Data</a> juga menyediakan versi yang dikoreksi (<em>gauged</em>).</p>
+<div class="table-wrap"><table class="data">
+<thead>
+<tr>
+<th>Produk</th>
+<th>Tersedia setelah hujan</th>
+<th>Cara kerja singkat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GSMaP NOW</td>
+<td>0 jam menurut JAXA</td>
+<td>ekstrapolasi citra satelit terkini</td>
+</tr>
+<tr>
+<td>GSMaP NRT v8 dan v9</td>
+<td>sekitar 4 jam</td>
+<td>pemrosesan cepat data multi-satelit</td>
+</tr>
+<tr>
+<td>GSMaP Standard v8 dan v9</td>
+<td>sekitar 3 hari</td>
+<td>pemrosesan penuh</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Hujan harian</strong> dihitung dari pukul 08.00 sampai 07.00 WIB hari berikutnya.</li>
+<li><strong>Hujan kabupaten/kota</strong> adalah rata-rata luas wilayahnya. Hujan di satu titik bisa jauh lebih besar.</li>
+<li><strong>v8 dan v9</strong> adalah versi algoritma. JAXA merilis v9 pada 19 Oktober 2026.</li>
+</ul>
+<p>Sumber: <a href="../artikel/satu-kabupaten-lima-angka-hujan/">Satu kabupaten, lima angka hujan</a>.</p>
+<h2 id="cara-kerja-fews">Cara kerja FEWS</h2>
+<p>FEWS HESLab menghitung debit setiap ruas sungai tiap jam, antara lain untuk 1.641 ruas di Wilayah Sungai (WS) Ciliwung-Cisadane dan 3.372 ruas di WS Citarum.</p>
+<ol>
+<li><strong>Hujan masukan.</strong> FEWS memakai GSMaP NRT. Untuk jam-jam terakhir yang NRT-nya belum terbit, FEWS memakai GSMaP NOW. Sesudah jam terakhir itu, FEWS menganggap tidak ada hujan. Keadaan awal model dihitung dengan GSMaP Standard v9 bila datanya sudah tersedia.</li>
+<li><strong>Model.</strong> UPerRRM, model hujan-limpasan HESLab, mengubah hujan menjadi debit dan mengalirkannya dari hulu ke hilir.</li>
+<li><strong>Status.</strong> Debit tiap ruas dibandingkan dengan ambang waspada, siaga, dan awas. Ambang bawaan dihitung dari intensitas hujan, koefisien limpasan, dan luas daerah tangkapan di hulu ruas.</li>
+</ol>
+<p><strong>Versi yang berjalan per 29 Desember 2026:</strong> FEWS 0.4.0 dan UPerRRM 0.5.0.</p>
+<p><strong>Model dan ambangnya belum dikalibrasi</strong> dengan debit atau tinggi muka air terukur. Ambang FEWS juga tidak sama dengan Siaga 1–4 di pintu air.</p>
+<p>Pada 17 Desember 2026 pukul 10.31 WIB, nilai kekasaran alur sungai untuk WS Ciliwung-Cisadane diubah. Semua kejadian operasional di WS itu yang dicatat di halaman ini dihitung sebelum perubahan tersebut, jadi hasilnya tidak mewakili model yang sekarang.</p>
+<h2 id="perbandingan-hujan">Perbandingan hujan</h2>
+<h3>Antarproduk satelit</h3>
+<p>Tabel ini menunjukkan <strong>kesesuaian</strong> antarproduk, bukan ketepatan. Dua produk satelit bisa sama-sama keliru.</p>
+<div class="table-wrap"><table class="data">
+<thead>
+<tr>
+<th>Perbandingan dengan Standard v8</th>
+<th>NRT v8</th>
+<th>NOW</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Korelasi</td>
+<td class="angka">0,89</td>
+<td class="angka">0,58</td>
+</tr>
+<tr>
+<td>Kelas hujan sama</td>
+<td class="angka">78 %</td>
+<td class="angka">58 %</td>
+</tr>
+<tr>
+<td>Hujan lebat yang juga tercatat lebat</td>
+<td>17 dari 31</td>
+<td>7 dari 31</td>
+</tr>
+</tbody>
+</table></div>
+<p>Periode 13–17 November 2026, 516 kabupaten/kota, 2.580 pasangan nilai harian. Sumber: <a href="../artikel/satu-kabupaten-lima-angka-hujan/">Satu kabupaten, lima angka hujan</a>.</p>
+<p>Pada satu kejadian, selisihnya bisa besar:</p>
+<div class="table-wrap"><table class="data">
+<thead>
+<tr>
+<th>Produk</th>
+<th>Hujan rata-rata Jabodetabek</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NOW</td>
+<td class="angka">32,2 mm</td>
+</tr>
+<tr>
+<td>NRT v8</td>
+<td class="angka">52,0 mm</td>
+</tr>
+<tr>
+<td>NRT v9</td>
+<td class="angka">73,3 mm</td>
+</tr>
+<tr>
+<td>Standard v8</td>
+<td class="angka">67,1 mm</td>
+</tr>
+<tr>
+<td>Standard v9</td>
+<td class="angka">63,9 mm</td>
+</tr>
+</tbody>
+</table></div>
+<p>Periode 13 Desember 2026 pukul 12.00–19.00 WIB, satu kejadian, 13 kabupaten/kota. Sumber: <a href="../artikel/banjir-jakarta-selatan-2026-12-13/">Banjir Jakarta Selatan 13 Desember 2026</a>.</p>
+<h3>Satelit dengan pos hujan</h3>
+<p>Data yang dapat ditampilkan baru <strong>tiga kejadian di satu lokasi</strong>, Kota Pontianak. Jumlah ini terlalu sedikit untuk menyimpulkan ketepatan satelit di Indonesia.</p>
+<div class="table-wrap"><table class="data">
+<thead>
+<tr>
+<th>Tanggal</th>
+<th>Pos BMKG</th>
+<th>Standard v8</th>
+<th>NRT v8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>22–23 Desember 2022</td>
+<td class="angka">101 mm</td>
+<td class="angka">50 mm</td>
+<td class="angka">58 mm</td>
+</tr>
+<tr>
+<td>27 Maret 2024</td>
+<td class="angka">154 mm</td>
+<td class="angka">61 mm</td>
+<td class="angka">86 mm</td>
+</tr>
+<tr>
+<td>2 Agustus 2025</td>
+<td class="angka">113 mm</td>
+<td class="angka">126 mm</td>
+<td class="angka">100 mm</td>
+</tr>
+</tbody>
+</table></div>
+<p>Angka pos adalah hujan satu hari pengamatan dari publikasi BMKG. Angka satelit adalah hujan 24 jam terbesar di sekitar tanggal itu. Sumber: <a href="../artikel/hujan-dan-banjir-kota-pontianak-2014-2026/">Hujan dan banjir Kota Pontianak 2014–2026</a>.</p>
+<h2 id="catatan-kejadian-fews">Catatan kejadian FEWS</h2>
+<p>Tabel berikut memuat kejadian yang pernah dibahas di artikel HESLab, termasuk yang terlewat. Daftar ini <strong>tidak lengkap</strong>: peringatan yang tidak pernah ditulis di artikel tidak ada di sini. Karena itu, jumlah baris tidak dapat dipakai untuk menghitung tingkat keberhasilan.</p>
+<p><strong>"Tidak ditemukan beritanya" bukan berarti tidak ada banjir.</strong> Artinya hanya kami tidak menemukan laporannya.</p>
+<div class="table-wrap"><table class="data">
+<thead>
+<tr>
+<th>Kategori</th>
+<th>Arti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tertangkap</td>
+<td>model melewati ambang dan ada laporan banjir yang sesuai</td>
+</tr>
+<tr>
+<td>Tertangkap, terlambat</td>
+<td>status baru terbit setelah banjir terjadi atau dilaporkan</td>
+</tr>
+<tr>
+<td>Terlewat</td>
+<td>ada laporan banjir, tetapi model tidak menunjukkannya</td>
+</tr>
+<tr>
+<td>Peringatan tanpa laporan banjir</td>
+<td>model melewati ambang, tetapi laporan banjir tidak ditemukan</td>
+</tr>
+<tr>
+<td>Di luar cakupan</td>
+<td>penyebabnya tidak dihitung model, misalnya tanggul jebol atau saluran tersumbat</td>
+</tr>
+<tr>
+<td>Belum dapat dinilai</td>
+<td>datanya belum cukup untuk memilih kategori lain</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Operasional</h3>
+<p>Status yang dihitung FEWS pada saat kejadian atau beberapa jam sesudahnya. Jam status pertama adalah jam siklus terbit, bukan jam debit di model. "Tidak tercatat" berarti artikel yang dirujuk tidak menyebutkan nilainya.</p>
+<details class="rincian"><summary>Buka tabel: 20 kejadian</summary>
+<table class="data tabel-kejadian"><thead><tr><th scope="col">Kejadian</th><th scope="col">Status model</th><th scope="col">Kategori</th><th scope="col">Keterangan</th></tr></thead>
+<tbody>
+<tr><td data-label="Kejadian"><strong>Tanggal belum dipastikan</strong><br>Cibiru Hilir, Cileunyi<br><small>WS Citarum</small></td><td data-label="Status model"><strong>Waspada</strong><br>Pertama terbit: tidak tercatat<br><small>GSMaP NRT + NOW<br>Versi model: sebelum rilis 0.1.0</small></td><td data-label="Kategori"><strong>Belum dapat dinilai</strong></td><td data-label="Keterangan">Tanggul Sungai Cipariuk jebol sekitar 20 m pada malam hari; tanggal kejadian di berita belum dipastikan. Run 15 Desember pukul 10.00 mencatat 9 dari 42 ruas di perbatasan Cibiru dan Cileunyi melewati ambang waspada sekitar pukul 21.00, 15–32 % di atasnya.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tanggul jebol.<br><small><a href="https://www.koranmanado.co.id/banjir-aspol-cibiru-hilir" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-cimahi-cileunyi-2026-12-14/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-12-16">16 Desember 2026</time>–<time datetime="2026-12-17">17 Desember 2026</time></strong><br>Kali Krukut, Pela Mampang (Cipete Utara, Cilandak Timur, Pondok Labu)<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Normal</strong><br><small>GSMaP NRT v9 + NOW<br>Versi model: sebelum rilis 0.1.0</small></td><td data-label="Kategori"><strong>Terlewat</strong></td><td data-label="Keterangan">6 RT tergenang menurut data Rabu 18.00. Puncak model Kamis 01.00, 2 m³/s, 5 % dari ambang waspada.<br>Banjir dilaporkan: <time datetime="2026-12-16">16 Desember 2026</time> pukul 18.00 WIB.<br>Dugaan penyebab: hujan masukan satelit terlalu kecil.<br><small><a href="https://www.antaranews.com/berita/5924510/bpbd-dki-catat-enam-rt-di-jakarta-selatan-banjir-hingga-130-cm" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-jakarta-bekasi-2026-12-17/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-12-16">16 Desember 2026</time>–<time datetime="2026-12-17">17 Desember 2026</time></strong><br>Ciliwung, Kampung Melayu<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Normal</strong><br><small>GSMaP NRT v9 + NOW<br>Versi model: sebelum rilis 0.1.0</small></td><td data-label="Kategori"><strong>Terlewat</strong></td><td data-label="Keterangan">51 dari 79 RT yang tergenang Kamis 06.00 berada di kelurahan yang dilalui Ciliwung. Puncak model Kamis 00.00, 141 m³/s, 55 % dari ambang waspada.<br>Banjir dilaporkan: <time datetime="2026-12-17">17 Desember 2026</time> pukul 06.00 WIB.<br>Dugaan penyebab: hujan masukan, kondisi tanah, parameter, atau ambang; belum dipisahkan.<br><small><a href="https://www.viva.co.id/berita/metro/1951211-diguyur-hujan-sejak-kemarin-79-rt-di-jakarta-terendam-banjir-pagi-ini" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-jakarta-bekasi-2026-12-17/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-12-16">16 Desember 2026</time>–<time datetime="2026-12-17">17 Desember 2026</time></strong><br>Kali Bekasi, sekitar Bendung Bekasi<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Normal</strong><br><small>GSMaP NRT v9 + NOW<br>Versi model: sebelum rilis 0.1.0</small></td><td data-label="Kategori"><strong>Terlewat</strong></td><td data-label="Keterangan">Tinggi muka air 690 cm pukul 21.40 dan warga diminta mengungsi. Puncak model Kamis 03.00, 69 m³/s, 23 % dari ambang waspada.<br>Banjir dilaporkan: <time datetime="2026-12-16">16 Desember 2026</time> pukul 21.40 WIB.<br>Dugaan penyebab: hujan masukan satelit kemungkinan besar terlalu kecil.<br><small><a href="https://rri.co.id/regional/2986601/kali-bekasi-capai-top-level-warga-di-tiga-lokasi-ini-diimbau-mengungsi" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-jakarta-bekasi-2026-12-17/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-12-14">14 Desember 2026</time>–<time datetime="2026-12-15">15 Desember 2026</time></strong><br>Kali Krukut, Pela Mampang<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Siaga</strong><br>Pertama terbit: <time datetime="2026-12-14">14 Desember 2026</time> pukul 23.34 WIB<br><small>GSMaP NRT v9 + NOW<br>Versi model: sebelum rilis 0.1.0</small></td><td data-label="Kategori"><strong>Peringatan tanpa laporan banjir</strong></td><td data-label="Keterangan">Puncak model Senin 22.00, 79 m³/s. Laporan banjir tidak ditemukan.<br>Banjir dilaporkan: tidak ditemukan.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://heslab-uper.com/artikel/banjir-jakarta-bekasi-2026-12-17/" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-jakarta-bekasi-2026-12-17/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-12-14">14 Desember 2026</time>–<time datetime="2026-12-15">15 Desember 2026</time></strong><br>Ciliwung, Kampung Melayu<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Siaga</strong><br>Pertama terbit: <time datetime="2026-12-14">14 Desember 2026</time> pukul 21.34 WIB<br><small>GSMaP NRT v9 + NOW<br>Versi model: sebelum rilis 0.1.0</small></td><td data-label="Kategori"><strong>Tertangkap</strong></td><td data-label="Keterangan">35 RT di bantaran Ciliwung tergenang menurut data Selasa 09.00. Puncak model Senin 23.00, 619 m³/s. Pos Depok Siaga 3 pukul 21.00.<br>Banjir dilaporkan: <time datetime="2026-12-15">15 Desember 2026</time> pukul 09.00 WIB.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://news.detik.com/berita/d-8798562/banjir-rendam-35-rt-di-jakarta-pagi-ini-ketinggian-air-capai-140-cm" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-jakarta-bekasi-2026-12-17/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-12-14">14 Desember 2026</time>–<time datetime="2026-12-15">15 Desember 2026</time></strong><br>Kali Bekasi, sekitar Bendung Bekasi<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Siaga</strong><br>Pertama terbit: <time datetime="2026-12-14">14 Desember 2026</time> pukul 21.34 WIB<br><small>GSMaP NRT v9 + NOW<br>Versi model: sebelum rilis 0.1.0</small></td><td data-label="Kategori"><strong>Peringatan tanpa laporan banjir</strong></td><td data-label="Keterangan">Puncak model Selasa 00.00, 622 m³/s. Laporan banjir tidak ditemukan.<br>Banjir dilaporkan: tidak ditemukan.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://heslab-uper.com/artikel/banjir-jakarta-bekasi-2026-12-17/" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-jakarta-bekasi-2026-12-17/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-12-14">14 Desember 2026</time></strong><br>Padasuka, Kota Cimahi<br><small>WS Citarum</small></td><td data-label="Status model"><strong>Normal</strong><br><small>GSMaP NRT + NOW<br>Versi model: sebelum rilis 0.1.0</small></td><td data-label="Kategori"><strong>Di luar cakupan</strong></td><td data-label="Keterangan">26 rumah terendam menurut BPBD. Debit model memuncak 3,7 m³/s, ambang waspada 29,2 m³/s.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: longsoran kirmir menutup saluran air.<br><small><a href="https://www.pikiran-rakyat.com/news/pr-0110612297/kirmir-longsor-tutup-saluran-air-26-rumah-terendam-banjir-3-rumah-rusak-di-padasuka-cimahi" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-cimahi-cileunyi-2026-12-14/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-12-14">14 Desember 2026</time></strong><br>Jalan Anggaraja, Kota Cimahi<br><small>WS Citarum</small></td><td data-label="Status model"><strong>Normal</strong><br><small>GSMaP NRT + NOW<br>Versi model: sebelum rilis 0.1.0</small></td><td data-label="Kategori"><strong>Di luar cakupan</strong></td><td data-label="Keterangan">Air setinggi sekitar 1 m merendam jalan. Debit model memuncak 1,6 m³/s, ambang waspada 6,6 m³/s.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tanggul jebol.<br><small><a href="https://www.pikiran-rakyat.com/news/pr-0110611899/tanggul-jebol-picu-banjir-rendam-jalan-anggaraja-arus-lalin-terputus" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-cimahi-cileunyi-2026-12-14/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-12-14">14 Desember 2026</time></strong><br>Cinunuk, Cileunyi<br><small>WS Citarum</small></td><td data-label="Status model"><strong>Waspada</strong><br>Pertama terbit: <time datetime="2026-12-14">14 Desember 2026</time> pukul 20.34 WIB<br><small>GSMaP NRT + NOW<br>Versi model: sebelum rilis 0.1.0</small></td><td data-label="Kategori"><strong>Tertangkap, terlambat</strong></td><td data-label="Keterangan">Kawasan perumahan tergenang Senin sore. Run 15 Desember pukul 10.00 mencatat 9 dari 42 ruas di perbatasan Cibiru dan Cileunyi melewati ambang waspada sekitar pukul 21.00, 15–32 % di atasnya.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://lintaspriangan.com/berita-jabar/berita-bandung/banjir-di-cinunuk-berita-bandung-141226/" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-cimahi-cileunyi-2026-12-14/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-12-14">14 Desember 2026</time></strong><br>Sekitar Jatiluhur, Kabupaten Purwakarta<br><small>WS Citarum</small></td><td data-label="Status model"><strong>Tidak tercatat</strong><br>Pertama terbit: tidak tercatat<br><small>GSMaP NRT + NOW<br>Versi model: sebelum rilis 0.1.0</small></td><td data-label="Kategori"><strong>Peringatan tanpa laporan banjir</strong></td><td data-label="Keterangan">Anak-anak sungai kecil memuncak pukul 19.00–20.00, 4–8 kali ambang waspada. Berita banjir tidak ditemukan.<br>Banjir dilaporkan: tidak ditemukan.<br>Dugaan penyebab: hujan sangat lebat menurut NRT v9 tidak didukung Standard.<br><small><a href="https://heslab-uper.com/artikel/banjir-cimahi-cileunyi-2026-12-14/" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-cimahi-cileunyi-2026-12-14/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-12-13">13 Desember 2026</time></strong><br>Kali Krukut, Pela Mampang (Petogogan, Cipete Utara, Pondok Labu)<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br>Pertama terbit: <time datetime="2026-12-13">13 Desember 2026</time> pukul 16.04 WIB<br><small>GSMaP NRT v9 + NOW<br>Versi model: sebelum rilis 0.1.0</small></td><td data-label="Kategori"><strong>Tertangkap, terlambat</strong></td><td data-label="Keterangan">32 RT tergenang menurut data BPBD pukul 16.00. Debit model melewati ambang awas sekitar 15.00 dan memuncak 359 m³/s sekitar 17.00 (siklus 23.00). Di seluruh WS, ruas waspada pertama muncul pada siklus 15.00 dan ruas awas pertama pada siklus 16.00.<br>Banjir dilaporkan: <time datetime="2026-12-13">13 Desember 2026</time> pukul 16.00 WIB.<br>Dugaan penyebab: hujan NRT belum terbit dan NOW mencatat hujan kecil pada jam awal.<br><small><a href="https://news.okezone.com/read/2026/12/13/338/3259672/hujan-deras-rendam-32-rt-di-jakarta-selatan-ketinggian-air-capai-105-cm" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-jakarta-selatan-2026-12-13/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-12-13">13 Desember 2026</time></strong><br>Ciliwung, Kampung Melayu<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br>Pertama terbit: <time datetime="2026-12-13">13 Desember 2026</time> pukul 18.04 WIB<br><small>GSMaP NRT v9 + NOW<br>Versi model: sebelum rilis 0.1.0</small></td><td data-label="Kategori"><strong>Peringatan tanpa laporan banjir</strong></td><td data-label="Keterangan">Puncak model Minggu 18.00, 800 m³/s. Pos Depok dan Manggarai masih normal pada sore harinya; data malam harinya belum ditemukan.<br>Banjir dilaporkan: tidak ditemukan.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://www.beritasatu.com/dki-jakarta/3047999/hujan-guyurjakarta-mampang-hingga-pondok-labu-banjir" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-jakarta-bekasi-2026-12-17/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-12-13">13 Desember 2026</time></strong><br>Kali Bekasi, sekitar Bendung Bekasi<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br>Pertama terbit: <time datetime="2026-12-13">13 Desember 2026</time> pukul 18.04 WIB<br><small>GSMaP NRT v9 + NOW<br>Versi model: sebelum rilis 0.1.0</small></td><td data-label="Kategori"><strong>Peringatan tanpa laporan banjir</strong></td><td data-label="Keterangan">Puncak model Minggu 18.00, 1.126 m³/s. Laporan banjir tidak ditemukan.<br>Banjir dilaporkan: tidak ditemukan.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://heslab-uper.com/artikel/banjir-jakarta-bekasi-2026-12-17/" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-jakarta-bekasi-2026-12-17/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-11-18">18 November 2026</time></strong><br>Cipageran, Cimahi Utara<br><small>WS Citarum</small></td><td data-label="Status model"><strong>Normal</strong><br><small>GSMaP NRT + NOW<br>Versi model: sebelum rilis 0.1.0</small></td><td data-label="Kategori"><strong>Di luar cakupan</strong></td><td data-label="Keterangan">Rumah yang sama kebanjiran lagi pada Rabu sore. Ruas FEWS di Cimahi tetap normal, debit 1 sampai 4 m³/s.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: galian tembok penahan tanah dan gorong-gorong jebol (dugaan camat).<br><small><a href="https://www.mediakompeten.co.id/banjir-jebol-tembok-rumah-cipageran" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-cimahi-kertasari-november-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-11-18">18 November 2026</time></strong><br>Kertasari, Kabupaten Bandung<br><small>WS Citarum</small></td><td data-label="Status model"><strong>Tidak tercatat</strong><br>Pertama terbit: tidak tercatat<br><small>GSMaP NRT + NOW<br>Versi model: sebelum rilis 0.1.0</small></td><td data-label="Kategori"><strong>Di luar cakupan</strong></td><td data-label="Keterangan">Banjir lumpur setebal 20 sampai 40 cm menutup Jalan Raya Cibeureum sekitar pukul 16.30. Status ruas Kertasari tidak disebut di artikel.<br>Banjir dilaporkan: <time datetime="2026-11-18">18 November 2026</time> pukul 16.30 WIB.<br>Dugaan penyebab: potongan kayu tersangkut di bawah jembatan.<br><small><a href="https://www.koran-gala.id/news/58717921461/banjir-lumpur-terjang-jalan-raya-cibeureum-kertasari-jalur-lumpuh-hingga-puluhan-sentimeter" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-cimahi-kertasari-november-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-11-18">18 November 2026</time></strong><br>Kabupaten Purwakarta<br><small>WS Citarum</small></td><td data-label="Status model"><strong>Awas</strong><br>Pertama terbit: tidak tercatat<br><small>GSMaP NRT + NOW<br>Versi model: sebelum rilis 0.1.0</small></td><td data-label="Kategori"><strong>Peringatan tanpa laporan banjir</strong></td><td data-label="Keterangan">Run pukul 19.00 menandai 2 ruas awas dan 33 ruas siaga di Purwakarta; sejak run pukul 21.00 semua ruas normal. Berita banjir tidak ditemukan.<br>Banjir dilaporkan: tidak ditemukan.<br>Dugaan penyebab: hujan lebat hanya menurut NOW, tidak didukung NRT.<br><small><a href="https://heslab-uper.com/artikel/banjir-cimahi-kertasari-november-2026/" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-cimahi-kertasari-november-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-11-17">17 November 2026</time></strong><br>Cipageran, Cimahi Utara<br><small>WS Citarum</small></td><td data-label="Status model"><strong>Tidak tercatat</strong><br>Pertama terbit: tidak tercatat<br><small>GSMaP NRT + NOW<br>Versi model: sebelum rilis 0.1.0</small></td><td data-label="Kategori"><strong>Di luar cakupan</strong></td><td data-label="Keterangan">Tembok dapur sebuah rumah jebol dan air masuk sekitar pukul 16.45. Sampai run pukul 20.00 FEWS tidak menandai ruas mana pun; status ruas Cipageran sesudahnya tidak disebut di artikel.<br>Banjir dilaporkan: <time datetime="2026-11-17">17 November 2026</time> pukul 16.45 WIB.<br>Dugaan penyebab: galian tembok penahan tanah dan gorong-gorong jebol (dugaan camat).<br><small><a href="https://www.mediakompeten.co.id/banjir-jebol-tembok-rumah-cipageran" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-cimahi-kertasari-november-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-11-17">17 November 2026</time></strong><br>Kopo dan Situsaeur, Kota Bandung<br><small>WS Citarum</small></td><td data-label="Status model"><strong>Tidak tercatat</strong><br>Pertama terbit: tidak tercatat<br><small>GSMaP NRT + NOW<br>Versi model: sebelum rilis 0.1.0</small></td><td data-label="Kategori"><strong>Di luar cakupan</strong></td><td data-label="Keterangan">Tanggul di Jalan Madesa jebol dan air masuk ke rumah warga; genangan di Situsaeur. Sampai run pukul 20.00 FEWS tidak menandai ruas mana pun; status ruas Kopo sesudahnya tidak disebut di artikel.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tanggul jebol.<br><small><a href="https://mediaindonesia.com/jabar/berita/957666/hujan-deras-dan-angin-kencang-terjang-bandung-8-pohon-tumbang-dan-banjir-terjadi" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-cimahi-kertasari-november-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-11-17">17 November 2026</time></strong><br>Purwakarta bagian utara<br><small>WS Citarum</small></td><td data-label="Status model"><strong>Siaga</strong><br>Pertama terbit: <time datetime="2026-11-17">17 November 2026</time> pukul 21.00 WIB<br><small>GSMaP NRT + NOW<br>Versi model: sebelum rilis 0.1.0</small></td><td data-label="Kategori"><strong>Peringatan tanpa laporan banjir</strong></td><td data-label="Keterangan">Run pukul 21.00 sampai 23.00 menandai 3 sampai 4 ruas, dua di antaranya siaga di Purwakarta bagian utara. Berita banjir tidak ditemukan.<br>Banjir dilaporkan: tidak ditemukan.<br>Dugaan penyebab: hujan sangat lebat hanya menurut NRT v9.<br><small><a href="https://heslab-uper.com/artikel/banjir-cimahi-kertasari-november-2026/" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-cimahi-kertasari-november-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+</tbody></table>
+</details>
+<h3>Simulasi historis</h3>
+<p>Debit masa lalu yang dihitung ulang dengan GSMaP Standard v8. <strong>Tidak ada peringatan yang pernah terbit</strong> untuk kejadian ini; kategorinya hanya menunjukkan apakah banjirnya tampak di model. Untuk WS Ciliwung-Cisadane, "awas" berarti ada ruas yang mencapai awas di wilayah sungai itu, belum tentu di lokasi banjir.</p>
+<details class="rincian"><summary>Buka tabel: 50 kejadian</summary>
+<table class="data tabel-kejadian"><thead><tr><th scope="col">Kejadian</th><th scope="col">Status model</th><th scope="col">Kategori</th><th scope="col">Keterangan</th></tr></thead>
+<tbody>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-02-20">20 Februari 2026</time></strong><br>Kab. Bekasi, Kab. Tangerang, Kab. Bogor<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Tertangkap</strong></td><td data-label="Keterangan">858 ruas awas. Berita: Jakarta 127 RT (Kali Angke, Pesanggrahan, Ciliwung); Kota Bekasi 6 kecamatan; Jakarta sampai 150 cm; Kota Bekasi sampai 2 m. Kecocokan di artikel: cocok.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://www.asia-pacific-solidarity.net/news/2026-02-20/floods-still-inundate-127-neighborhoods-and-6-roads-jakarta.html" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-02-11">11 Februari 2026</time></strong><br>Sentul, Kabupaten Bogor<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Tidak tercatat</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Di luar cakupan</strong></td><td data-label="Keterangan">Banjir menurut berita (banjir bandang). 0 ruas awas pada hari terbanyak.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: banjir bandang.<br><small><a href="https://www.metrotvnews.com/read/kj2CDL5Z-mobil-terseret-banjir-bandang-di-bogor-bpbd-langsung-evakuasi" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-01-30">30 Januari 2026</time></strong><br>Kab. Tangerang, Kab. Bekasi, Jakarta Utara<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Belum dapat dinilai</strong></td><td data-label="Keterangan">473 ruas awas. Berita: Kab. Bekasi 16 kecamatan, 49 desa; 51.289 KK (29 Jan). Kecocokan di artikel: sebagian.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://www.cnnindonesia.com/nasional/20260129175353-20-1322493/banjir-kabupaten-bekasi-meluas-sore-ini-berikut-titik-lokasinya" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-01-22">22 Januari 2026</time>–<time datetime="2026-01-23">23 Januari 2026</time></strong><br>Kab. Bogor, Kab. Bekasi, Jakarta Timur<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Tertangkap</strong></td><td data-label="Keterangan">569 ruas awas. Berita: Jakarta 132 RT, 22 ruas jalan; 15-150 cm. Kecocokan di artikel: cocok.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://rri.co.id/daerah/2124748/kamis-malam-banjir-jakarta-meluas-hingga-132-rt" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2026-01-18">18 Januari 2026</time></strong><br>Kota Bekasi<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Belum dapat dinilai</strong></td><td data-label="Keterangan">Banjir menurut berita (12 titik). 131 ruas awas pada hari terbanyak, peringkat 235 dari 4.315 hari.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://news.republika.co.id/berita/t926vr370/hujan-deras-banjir-rendam-12-titik-di-kota-bekasi" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2025-07-06">6 Juli 2025</time>–<time datetime="2025-07-08">8 Juli 2025</time></strong><br>Jabodetabek<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Belum dapat dinilai</strong></td><td data-label="Keterangan">Banjir menurut berita. 187 ruas awas pada hari terbanyak, peringkat 174 dari 4.315 hari.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://www.cnnindonesia.com/nasional/20250708192811-20-1248396/banjir-kepung-wilayah-jabodetabek" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2025-03-08">8 Maret 2025</time></strong><br>Kab. Bogor, Kab. Tangerang, Kab. Bekasi<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Peringatan tanpa laporan banjir</strong></td><td data-label="Keterangan">889 ruas awas. Berita banjir tidak ditemukan. Kecocokan di artikel: tidak ditemukan.<br>Banjir dilaporkan: tidak ditemukan.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://heslab-uper.com/artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2025-03-02">2 Maret 2025</time>–<time datetime="2025-03-04">4 Maret 2025</time></strong><br>Kab. Bogor, Kab. Bekasi, Kab. Tangerang<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Tertangkap</strong></td><td data-label="Keterangan">1.173 ruas awas. Berita: Kota Bekasi 7 kecamatan; Kab. Bekasi 6 kecamatan; sampai 3 m (Kota Bekasi). Kecocokan di artikel: cocok.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://katadata.co.id/berita/nasional/67c6bb79e6d91/bnpb-ketinggian-banjir-di-bekasi-capai-tiga-meter" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2025-01-28">28 Januari 2025</time>–<time datetime="2025-01-29">29 Januari 2025</time></strong><br>Kab. Bekasi, Kab. Tangerang, Kab. Bogor<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Tertangkap</strong></td><td data-label="Keterangan">901 ruas awas. Berita: Kab. Tangerang 5 kecamatan (Pasar Kemis, Rajeg, Sepatan, Teluknaga, Kosambi); ±680 KK dievakuasi, 30-100 cm. Kecocokan di artikel: cocok.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://www.thejakartapost.com/indonesia/2025/01/29/tangerang-evacuates-hundreds-as-flooding-hits-homes-soekarno-hatta" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2024-11-23">23 November 2024</time>–<time datetime="2024-11-24">24 November 2024</time></strong><br>Periuk, Kota Tangerang<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Di luar cakupan</strong></td><td data-label="Keterangan">Banjir menurut berita (tanggul jebol). 10 ruas awas pada hari terbanyak, peringkat 549 dari 4.315 hari.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tanggul jebol.<br><small><a href="https://metrotvnews.com/read/KRXC580w-tanggul-jebol-banjir-dua-meter-menghantui-warga-priuk-tangerang" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2024-11-10">10 November 2024</time>–<time datetime="2024-11-11">11 November 2024</time></strong><br>Kab. Bogor, Kab. Tangerang, Jakarta Timur<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Belum dapat dinilai</strong></td><td data-label="Keterangan">814 ruas awas. Berita: Jakarta Selatan 4 RT (Kali Krukut, Grogol); Tangerang Selatan (Pamulang, Serpong Utara); 30-80 cm. Kecocokan di artikel: sebagian.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://www.cnnindonesia.com/nasional/20241111184817-20-1165450/hujan-deras-guyur-jakarta-hingga-tangsel-sejumlah-titik-banjir" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2024-07-06">6 Juli 2024</time></strong><br>Kab. Bekasi, Kab. Bogor, Kab. Tangerang<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Tertangkap</strong></td><td data-label="Keterangan">1.032 ruas awas. Berita: Tangerang Selatan 7 kelurahan; Jakarta 42 RT (Barat, Timur, Selatan); 673 KK, sampai 80 cm; Jakarta sampai 70 cm. Kecocokan di artikel: cocok.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://www.cnnindonesia.com/nasional/20240707102701-20-1118457/banjir-di-tangsel-rendam-7-kecamatan-673-kk-terdampak" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2024-01-07">7 Januari 2024</time>–<time datetime="2024-01-09">9 Januari 2024</time></strong><br>Kab. Bogor, Kab. Tangerang, Kab. Bekasi<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Peringatan tanpa laporan banjir</strong></td><td data-label="Keterangan">759 ruas awas. Berita banjir tidak ditemukan. Kecocokan di artikel: tidak ditemukan.<br>Banjir dilaporkan: tidak ditemukan.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://heslab-uper.com/artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2023-12-31">31 Desember 2023</time></strong><br>Kab. Bogor, Kab. Bekasi, Kota Depok<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Belum dapat dinilai</strong></td><td data-label="Keterangan">667 ruas awas. Berita: Sasak Panjang, Tajurhalang, Kab. Bogor; 660 KK. Kecocokan di artikel: sebagian.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://adinet.ahacentre.org/report/indonesia-flooding-in-bogor-west-java-20231231" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2023-11-30">30 November 2023</time></strong><br>Kab. Bogor, Kab. Bekasi, Jakarta Timur<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Belum dapat dinilai</strong></td><td data-label="Keterangan">459 ruas awas. Berita: Jakarta (Kampung Melayu, Cawang, Pejaten Timur); Katulampa Siaga 2; 45 RT. Kecocokan di artikel: sebagian.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://m.beritajakarta.id/en/read/52895/heavy-rain-45-neighborhoods-in-jakarta-inundated" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2023-02-25">25 Februari 2023</time>–<time datetime="2023-02-26">26 Februari 2023</time></strong><br>Kab. Bogor, Kab. Bekasi, Kota Tangerang<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Tertangkap</strong></td><td data-label="Keterangan">428 ruas awas. Berita: Kab. Bekasi 11 kecamatan, 73 titik; 38.146 jiwa. Kecocokan di artikel: cocok.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://www.merahputih.com/post/read/banjir-landa-kabupaten-bekasi-38-146-warga-terdampak" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2022-12-12">12 Desember 2022</time></strong><br>Kab. Bogor, Jakarta Timur, Kab. Bekasi<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Peringatan tanpa laporan banjir</strong></td><td data-label="Keterangan">482 ruas awas. Berita banjir tidak ditemukan. Kecocokan di artikel: tidak ditemukan.<br>Banjir dilaporkan: tidak ditemukan.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://heslab-uper.com/artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2022-11-28">28 November 2022</time></strong><br>Kab. Bogor, Kab. Bekasi, Jakarta Timur<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Tertangkap</strong></td><td data-label="Keterangan">599 ruas awas. Berita: Jakarta (Bintaro, Pesanggrahan); pos Sunter Hulu Siaga 2; 19 RT, 6 ruas jalan, 1 meninggal. Kecocokan di artikel: cocok.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://www.asia-pacific-solidarity.net/news/2022-11-29/bpbd-jakarta-19-neighborhoods-6-roads-flooded-after-heavy-rain.html" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2022-10-04">4 Oktober 2022</time>–<time datetime="2022-10-06">6 Oktober 2022</time></strong><br>Jakarta<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Terlewat</strong></td><td data-label="Keterangan">Banjir menurut berita (sampai 90 RT). 2 ruas awas pada hari terbanyak, peringkat 647 dari 4.315 hari.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://cnnindonesia.com/nasional/20221007004637-20-857418/90-rt-di-jakarta-masih-terendam-banjir" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2022-07-16">16 Juli 2022</time></strong><br>Jakarta<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Terlewat</strong></td><td data-label="Keterangan">Banjir menurut berita (92 RT). 29 ruas awas pada hari terbanyak, peringkat 448 dari 4.315 hari.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://news.detik.com/berita/d-6182115/bpbd-ungkap-penyebab-banjir-rendam-92-rt-di-dki-jakarta" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2022-04-22">22 April 2022</time></strong><br>Kab. Bogor, Kab. Tangerang, Kab. Bekasi<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Peringatan tanpa laporan banjir</strong></td><td data-label="Keterangan">574 ruas awas. Berita banjir tidak ditemukan. Kecocokan di artikel: tidak ditemukan.<br>Banjir dilaporkan: tidak ditemukan.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://heslab-uper.com/artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2021-11-27">27 November 2021</time></strong><br>Sungai Cikeruh, Kabupaten Bandung (Cimekar–Rancaekek)<br><small>WS Citarum</small></td><td data-label="Status model"><strong>Tidak tercatat</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Belum dapat dinilai</strong></td><td data-label="Keterangan">Jalur kereta ditutup sejak pukul 16.07. Debit model memuncak 179 m³/s pukul 23.00.<br>Banjir dilaporkan: <time datetime="2021-11-27">27 November 2021</time> pukul 16.07 WIB.<br>Dugaan penyebab: hujan sore tercatat kecil oleh GSMaP; tanggul jebol.<br><small><a href="https://www.jpnn.com/news/sungai-cikeruh-meluap-jalur-lintas-kereta-api-terendam-air" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-cikeruh-citarum-hulu-november-2021/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2021-11-26">26 November 2021</time></strong><br>Sungai Cikeruh, Kabupaten Bandung<br><small>WS Citarum</small></td><td data-label="Status model"><strong>Tidak tercatat</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Belum dapat dinilai</strong></td><td data-label="Keterangan">Debit model memuncak 155 m³/s pukul 17.00. Laporan banjir di hulu Citarum untuk sore itu tidak ditemukan.<br>Banjir dilaporkan: tidak ditemukan.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://heslab-uper.com/artikel/banjir-cikeruh-citarum-hulu-november-2021/" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-cikeruh-citarum-hulu-november-2021/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2021-11-25">25 November 2021</time></strong><br>Sungai Cikeruh, Kabupaten Bandung<br><small>WS Citarum</small></td><td data-label="Status model"><strong>Tidak tercatat</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Belum dapat dinilai</strong></td><td data-label="Keterangan">Cikeruh meluap sekitar pukul 19.00. Debit model naik mulai pukul 19.00–20.00 dan memuncak 56 m³/s pukul 23.00.<br>Banjir dilaporkan: <time datetime="2021-11-25">25 November 2021</time> pukul 19.00 WIB.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://adinet.ahacentre.org/report/indonesia-flooding-in-bandung-regency-west-java-20211125" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/banjir-cikeruh-citarum-hulu-november-2021/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2021-04-03">3 April 2021</time></strong><br>Kab. Bekasi, Kab. Bogor, Kab. Tangerang<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Peringatan tanpa laporan banjir</strong></td><td data-label="Keterangan">963 ruas awas. Berita banjir tidak ditemukan. Kecocokan di artikel: tidak ditemukan.<br>Banjir dilaporkan: tidak ditemukan.<br>Dugaan penyebab: kemungkinan kelebihan model atau hujan satelit (artikel).<br><small><a href="https://heslab-uper.com/artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2021-02-20">20 Februari 2021</time></strong><br>Kab. Bogor, Kab. Tangerang, Kab. Bekasi<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Tertangkap</strong></td><td data-label="Keterangan">865 ruas awas. Berita: Kota Bekasi 94 titik di 12 kecamatan (Pondok Gede); sampai 1-2 m. Kecocokan di artikel: cocok.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://www.kompas.tv/article/148951/banjir-rendam-94-titik-di-12-kecamatan-kota-bekasi" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2021-02-07">7 Februari 2021</time>–<time datetime="2021-02-08">8 Februari 2021</time></strong><br>Kab. Bekasi, Kab. Bogor, Jakarta Timur<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Tertangkap</strong></td><td data-label="Keterangan">611 ruas awas. Berita: Kab. Bekasi 12 kecamatan; 30-150 cm, 13.021 KK. Kecocokan di artikel: cocok.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://tirto.id/banjir-rendam-12-kecamatan-di-kabupaten-bekasi-f95M" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2020-03-19">19 Maret 2020</time></strong><br>Kab. Bogor, Kab. Bekasi, Kota Bekasi<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Peringatan tanpa laporan banjir</strong></td><td data-label="Keterangan">500 ruas awas. Berita banjir tidak ditemukan. Kecocokan di artikel: tidak ditemukan.<br>Banjir dilaporkan: tidak ditemukan.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://heslab-uper.com/artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2020-03-14">14 Maret 2020</time>–<time datetime="2020-03-16">16 Maret 2020</time></strong><br>Kab. Bogor, Kab. Tangerang, Jakarta Timur<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Peringatan tanpa laporan banjir</strong></td><td data-label="Keterangan">729 ruas awas. Berita banjir tidak ditemukan. Kecocokan di artikel: tidak ditemukan.<br>Banjir dilaporkan: tidak ditemukan.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://heslab-uper.com/artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2020-02-29">29 Februari 2020</time>–<time datetime="2020-03-01">1 Maret 2020</time></strong><br>Kab. Bekasi, Kab. Bogor, Jakarta Utara<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Belum dapat dinilai</strong></td><td data-label="Keterangan">573 ruas awas. Berita: Kab. Bekasi 20 dari 23 kecamatan (tanggap darurat 25 Feb-2 Mar); ekor banjir 25 Feb. Kecocokan di artikel: sebagian.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://www.jpnn.com/news/banjir-jilid-kedua-surut-status-tanggap-darurat-dicabut" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2020-02-25">25 Februari 2020</time></strong><br>Jakarta dan Bekasi<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Belum dapat dinilai</strong></td><td data-label="Keterangan">Banjir menurut berita. 322 ruas awas pada hari terbanyak, peringkat 92 dari 4.315 hari.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://www.medcom.id/nasional/peristiwa/3NOGy5zN-bmkg-hujan-ekstrem-landa-jakarta" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2020-02-03">3 Februari 2020</time>–<time datetime="2020-02-05">5 Februari 2020</time></strong><br>Periuk, Kota Tangerang<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Di luar cakupan</strong></td><td data-label="Keterangan">Banjir menurut berita (tanggul jebol, hujan sejak 1 Februari). 438 ruas awas pada hari terbanyak, peringkat 47 dari 4.315 hari.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tanggul jebol.<br><small><a href="https://www.thejakartapost.com/news/2020/02/05/floods-still-deluge-tangerang-four-days-after-heavy-rains.html" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2019-12-31">31 Desember 2019</time>–<time datetime="2020-01-01">1 Januari 2020</time></strong><br>Kab. Bogor, Kab. Bekasi, Kab. Tangerang<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Tertangkap</strong></td><td data-label="Keterangan">874 ruas awas. Berita: Jabodetabek: Jakarta, Bogor, Depok, Tangerang, Bekasi; 67 meninggal, 173.040 pengungsi (BNPB 6 Jan). Kecocokan di artikel: cocok.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://berkas.dpr.go.id/pusaka/files/info_singkat/Info%20Singkat-XII-12-I-P3DI-Januari-2020-224.pdf" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2019-04-26">26 April 2019</time></strong><br>Ciliwung di Jakarta<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Tertangkap</strong></td><td data-label="Keterangan">Banjir menurut berita (2 meninggal, 2.258 mengungsi). 431 ruas awas pada hari terbanyak, peringkat 48 dari 4.315 hari.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://adinet.ahacentre.org/report/indonesia-flooding-in-jakarta-20190426" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2019-03-05">5 Maret 2019</time></strong><br>Kab. Bogor, Jakarta Timur, Jakarta Utara<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Tertangkap</strong></td><td data-label="Keterangan">462 ruas awas. Berita: Jakarta Barat dan Utara (Jelambar, Kedoya, Pluit, Angke); 20-40 cm. Kecocokan di artikel: cocok.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://www.cnnindonesia.com/nasional/20190305141453-20-374646/anies-soal-banjir-sensasi-tak-sebanding-dengan-kondisinya" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2019-01-30">30 Januari 2019</time></strong><br>Kab. Bekasi, Jakarta Timur, Jakarta Utara<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Peringatan tanpa laporan banjir</strong></td><td data-label="Keterangan">665 ruas awas. Berita banjir tidak ditemukan. Kecocokan di artikel: tidak ditemukan.<br>Banjir dilaporkan: tidak ditemukan.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://heslab-uper.com/artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2018-12-12">12 Desember 2018</time></strong><br>Kab. Bekasi, Jakarta Timur, Jakarta Utara<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Belum dapat dinilai</strong></td><td data-label="Keterangan">487 ruas awas. Berita: Jatikramat, Jatiasih, Kota Bekasi (tanggul jebol); sampai 70 cm. Kecocokan di artikel: sebagian.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tanggul jebol.<br><small><a href="https://www.thejakartapost.com/news/2018/12/14/floods-hit-bekasi-housing-complex-as-embankment-collapses" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2018-12-03">3 Desember 2018</time></strong><br>Kab. Bogor, Kab. Tangerang, Kota Bogor<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Peringatan tanpa laporan banjir</strong></td><td data-label="Keterangan">505 ruas awas. Berita banjir tidak ditemukan. Kecocokan di artikel: tidak ditemukan.<br>Banjir dilaporkan: tidak ditemukan.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://heslab-uper.com/artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2018-06-24">24 Juni 2018</time>–<time datetime="2018-06-25">25 Juni 2018</time></strong><br>Kab. Bogor, Kab. Bekasi, Jakarta Timur<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Belum dapat dinilai</strong></td><td data-label="Keterangan">801 ruas awas. Berita: Pejaten Timur, Kampung Melayu (Ciliwung); Pamulang; Margonda Depok; ≥5 RT, sampai 80 cm. Kecocokan di artikel: sebagian.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://www.thejakartapost.com/news/2018/06/25/jakarta-inundated-as-rain-hits-city" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2018-02-05">5 Februari 2018</time>–<time datetime="2018-02-06">6 Februari 2018</time></strong><br>Ciliwung<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Belum dapat dinilai</strong></td><td data-label="Keterangan">Banjir menurut berita (Katulampa Siaga 1). 125 ruas awas pada hari terbanyak, peringkat 238 dari 4.315 hari.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://news.republika.co.id/berita/p3noxj328/masyarakat-di-pinggiran-ciliwung-diminta-waspada" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2017-06-06">6 Juni 2017</time></strong><br>Kab. Bekasi, Jakarta Timur, Jakarta Utara<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Tertangkap</strong></td><td data-label="Keterangan">402 ruas awas. Berita: Kampung Melayu, Jatinegara (Jakarta Timur); sampai 1 m, 242 KK. Kecocokan di artikel: cocok.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://m.beritajakarta.id/en/read/21714/residential-in-kampung-melayu-inundated" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2017-05-02">2 Mei 2017</time>–<time datetime="2017-05-03">3 Mei 2017</time></strong><br>Kab. Bogor, Kota Depok, Jakarta Selatan<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Peringatan tanpa laporan banjir</strong></td><td data-label="Keterangan">425 ruas awas. Berita banjir tidak ditemukan. Kecocokan di artikel: tidak ditemukan.<br>Banjir dilaporkan: tidak ditemukan.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://heslab-uper.com/artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2017-02-21">21 Februari 2017</time></strong><br>Kab. Tangerang, Kab. Bogor, Kab. Bekasi<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Tertangkap</strong></td><td data-label="Keterangan">912 ruas awas. Berita: Jakarta 54 titik; Kota Tangerang 5 kecamatan (Ciledug Indah); Bekasi; 10-150 cm, ribuan rumah. Kecocokan di artikel: cocok.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://penanggulangankrisis.kemkes.go.id/flood-in-tangerang-banten-on-21-february-2017" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2016-06-18">18 Juni 2016</time></strong><br>Kab. Bogor, Kab. Bekasi, Jakarta Timur<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Tertangkap</strong></td><td data-label="Keterangan">584 ruas awas. Berita: Cipinang Melayu, Makasar (Jakarta Timur); sampai ±1 m, 31 pengungsi. Kecocokan di artikel: cocok.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://m.beritajakarta.id/en/read/15459/settlements-in-three-urban-villages-inundated" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2016-04-20">20 April 2016</time>–<time datetime="2016-04-21">21 April 2016</time></strong><br>Kab. Bogor, Kab. Tangerang, Kota Tangerang<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Tertangkap</strong></td><td data-label="Keterangan">581 ruas awas. Berita: Kota Bekasi 5 kecamatan (Pondok Gede Permai); Kab. Bogor (Gunung Putri, Cileungsi, Citeureup); ≥5.000 rumah, 3-4 m di Pondok Gede Permai. Kecocokan di artikel: cocok.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://www.cnnindonesia.com/nasional/20160422031659-20-125757/5000-rumah-di-bekasi-terendam-banjir" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2016-02-26">26 Februari 2016</time></strong><br>Kab. Bekasi, Jakarta Timur, Jakarta Utara<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Belum dapat dinilai</strong></td><td data-label="Keterangan">481 ruas awas. Berita: Jakarta Barat 27 lokasi (Cengkareng), Jakarta Selatan (Kali Grogol); Bogor, Depok, Bekasi; ±250 mengungsi, 1 balita meninggal, sampai ±1 m. Kecocokan di artikel: sebagian.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://www.thejakartapost.com/news/2016/02/29/hundreds-evacuate-one-toddler-dies-after-heavy-rain-jakarta" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2015-12-05">5 Desember 2015</time>–<time datetime="2015-12-06">6 Desember 2015</time></strong><br>Kab. Bogor, Kab. Bekasi, Jakarta Timur<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Peringatan tanpa laporan banjir</strong></td><td data-label="Keterangan">716 ruas awas. Berita banjir tidak ditemukan. Kecocokan di artikel: tidak ditemukan.<br>Banjir dilaporkan: tidak ditemukan.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://heslab-uper.com/artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2015-04-14">14 April 2015</time></strong><br>Kab. Bekasi, Kab. Bogor, Jakarta Timur<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Peringatan tanpa laporan banjir</strong></td><td data-label="Keterangan">673 ruas awas. Berita banjir tidak ditemukan. Kecocokan di artikel: tidak ditemukan.<br>Banjir dilaporkan: tidak ditemukan.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://heslab-uper.com/artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2015-02-09">9 Februari 2015</time>–<time datetime="2015-02-13">13 Februari 2015</time></strong><br>Jakarta<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Belum dapat dinilai</strong></td><td data-label="Keterangan">Banjir menurut berita (6.569 jiwa terdampak). 321 ruas awas pada hari terbanyak, peringkat 93 dari 4.315 hari.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://www.cnnindonesia.com/nasional/20150213130333-20-31888/korban-terdampak-banjir-jakarta-6569-jiwa" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+<tr><td data-label="Kejadian"><strong><time datetime="2015-01-23">23 Januari 2015</time></strong><br>Kab. Bekasi, Kab. Tangerang, Jakarta Utara<br><small>WS Ciliwung-Cisadane</small></td><td data-label="Status model"><strong>Awas</strong><br><small>GSMaP Standard v8<br>Versi model: tidak dicatat</small></td><td data-label="Kategori"><strong>Tertangkap</strong></td><td data-label="Keterangan">601 ruas awas. Berita: DKI 5 wilayah, terbanyak Jakarta Utara (Kelapa Gading); 36 titik (BPBD DKI). Kecocokan di artikel: cocok.<br>Banjir dilaporkan: jam tidak disebut.<br>Dugaan penyebab: tidak disebut di artikel.<br><small><a href="https://m.jpnn.com/news/ibukota-banjir-ahok-salahkan-warga" target="_blank" rel="noopener">Sumber</a> · <a href="../artikel/napak-tilas-banjir-ciliwung-cisadane-2015-2026/">Artikel</a> · diperiksa <time datetime="2026-12-29">29 Desember 2026</time></small></td></tr>
+</tbody></table>
+</details>
+<p>Sebagian besar kejadian historis (36 dari 50) dipilih karena termasuk tiga kejadian terbesar tiap tahun menurut model. Karena itu, banjir yang terlewat lebih jarang muncul di daftar ini daripada yang sebenarnya.</p>
+<h2 id="batasan">Batasan</h2>
+<ul>
+<li><strong>Hujan lokal.</strong> Hujan lebat yang sempit atau singkat dapat tercatat jauh lebih kecil, bahkan tidak terdeteksi, dalam sel satelit 11 km.</li>
+<li><strong>Jeda data.</strong> NRT terbit sekitar 4 jam setelah hujan, dan NOW sering berbeda dari NRT. Peringatan untuk hujan yang cepat dapat terlambat.</li>
+<li><strong>Ambang umum.</strong> Ambang bawaan belum disesuaikan dengan kapasitas tiap sungai.</li>
+<li><strong>Genangan drainase.</strong> Model menghitung debit sungai, bukan genangan karena saluran kota tidak mampu atau tersumbat.</li>
+<li><strong>Tanggul jebol dan rob.</strong> Keduanya tidak dihitung.</li>
+<li><strong>Celah data 20 November–9 Desember 2026.</strong> Data GSMaP NRT untuk masa ini tidak diterima karena layanan data JAXA terhenti. FEWS baru berjalan lagi pada 11 Desember. Jam yang kosong diisi GSMaP Standard bila ada, dan nol bila tidak ada, sehingga keadaan awal model sesudahnya mungkin lebih kering daripada yang sebenarnya.</li>
+</ul>
+<h2 id="riwayat-perubahan-dan-koreksi">Riwayat perubahan dan koreksi</h2>
+<div class="table-wrap"><table class="data">
+<thead>
+<tr>
+<th>Tanggal</th>
+<th>Perubahan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30 Desember 2026</td>
+<td>Halaman pertama kali terbit.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Menemukan kesalahan, atau punya data tinggi muka air dan pos hujan yang boleh dipakai? Kirim lewat halaman <a href="../kontak/">Kontak</a>. Sebutkan tanggal, lokasi, dan sumbernya. Untuk melaporkan banjir, pakai <a href="../lapor-banjir/">formulir lapor banjir</a>.</p>
+</div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <div class="footer-title">HESLab · Hydro-Environmental System Lab</div>
+      <div class="footer-line">Program Studi Teknik Sipil · Universitas Pertamina</div>
+      <div class="footer-line">Universitas Pertamina, Jl. Teuku Nyak Arief, Simprug, Kebayoran Lama, Jakarta Selatan, Indonesia</div>
+      <div class="footer-line"><a href="mailto:heslab.uper@gmail.com">heslab.uper@gmail.com</a></div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-links">
+        <a href="../tentang/">Tentang</a>
+        <a href="../kontak/">Kontak</a>
+        <a href="../lapor-banjir/">Lapor Banjir</a>
+        <a href="../glosarium/">Glosarium</a>
+        <a href="../kebijakan-privasi/">Kebijakan Privasi</a>
+      </div>
+      <a href="https://portal.heslab-uper.com/" target="_blank" rel="noopener">HESLab Portal</a>
+      <div class="footer-line">Diperbarui 2026-12-29</div>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="ke-atas" aria-label="Kembali ke atas" title="Kembali ke atas" hidden>↑</a>
+
+<script>
+/* Menu lipat di ponsel (pemilik 2026-11-19); tanpa JavaScript menu tetap terbuka. */
+(function () {
+  var header = document.querySelector('.site-header');
+  var tombol = document.querySelector('.nav-tombol');
+  if (!header || !tombol) return;
+  header.classList.add('nav-lipat');
+  tombol.hidden = false;
+  tombol.addEventListener('click', function () {
+    var buka = header.classList.toggle('terbuka');
+    tombol.setAttribute('aria-expanded', buka ? 'true' : 'false');
+    tombol.textContent = buka ? '✕' : '☰';
+    tombol.setAttribute('aria-label', buka ? 'Tutup menu' : 'Buka menu');
+  });
+})();
+/* Tombol kembali ke atas (pemilik 2026-11-22, A2): muncul setelah halaman
+   digulir lebih dari dua tinggi layar; tanpa JavaScript tidak tampil. */
+(function () {
+  var atas = document.querySelector('.ke-atas');
+  if (!atas) return;
+  var tampil = function () { atas.hidden = window.scrollY < 2 * window.innerHeight; };
+  window.addEventListener('scroll', tampil, { passive: true });
+  tampil();
+  atas.addEventListener('click', function (e) {
+    e.preventDefault();
+    var halus = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: halus ? 'smooth' : 'auto' });
+  });
+})();
+/* Gambar diperbesar sebagai pop-up di atas halaman (pemilik 2026-11-22):
+   klik gambar (a.perbesar dari markdown_utils) -> <dialog> berisi gambar dan
+   keterangannya; klik di mana pun selain gambar, tombol ✕, atau Esc menutupnya
+   dan halaman tetap di tempatnya. Tanpa JavaScript atau tanpa dukungan
+   <dialog>, tautan tetap membuka gambar di tab baru. */
+(function () {
+  var links = document.querySelectorAll('a.perbesar');
+  if (!links.length || typeof HTMLDialogElement !== 'function') return;
+  var dlg = document.createElement('dialog');
+  dlg.className = 'lightbox';
+  dlg.setAttribute('aria-label', 'Gambar diperbesar');
+  dlg.innerHTML = '<button type="button" class="lightbox-tutup" aria-label="Tutup gambar">✕</button>' +
+                  '<figure><img alt=""><figcaption></figcaption></figure>';
+  document.body.appendChild(dlg);
+  var img = dlg.querySelector('img');
+  var cap = dlg.querySelector('figcaption');
+  Array.prototype.forEach.call(links, function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var kecil = a.querySelector('img');
+      var fig = a.closest('figure');
+      var teks = fig && fig.querySelector('figcaption') ? fig.querySelector('figcaption').textContent : '';
+      img.src = a.getAttribute('href');
+      img.alt = kecil ? kecil.alt : '';
+      cap.textContent = teks;
+      cap.hidden = !teks;
+      document.documentElement.classList.add('lightbox-buka');   // halaman di belakang tidak ikut bergulir
+      dlg.showModal();
+    });
+  });
+  // Kunci gulir dilepas langsung di sini, tidak hanya lewat event 'close'
+  // (event itu tidak selalu terpicu: teruji di pratinjau 2026-11-22, halaman
+  // tetap tidak bisa digulir setelah pop-up ditutup).
+  function tutup() {
+    if (dlg.open) dlg.close();
+    document.documentElement.classList.remove('lightbox-buka');
+    img.removeAttribute('src');
+  }
+  dlg.addEventListener('click', function (e) { if (e.target !== img) tutup(); });
+  dlg.addEventListener('cancel', function (e) { e.preventDefault(); tutup(); });   // Esc
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && dlg.open) tutup(); });
+  dlg.addEventListener('close', tutup);
+})();
+</script>
+</body>
+</html>
