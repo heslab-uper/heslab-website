@@ -43,7 +43,7 @@
   function muat(url, k, isi, judul, pesan) {
     function gagal() {
       k.kelas("is-gagal", true); k.kelas("is-tinggi", false); k.warna("");
-      k.set("nilai", judul); k.set("teks", pesan); k.set("waktu", ""); k.lain([]);
+      k.set("nilai", judul); k.set("teks", pesan); k.set("waktu", ""); k.set("kering", ""); k.lain([]);
     }
     var tunggu = setTimeout(gagal, batas);
     fetch(url).then(function (r) {
@@ -87,7 +87,7 @@
     var baru = semua.filter(function (b) { return !lewat(t0(b), umurFews); });
     if (!baru.length) {
       fews.kelas("is-tinggi", false); fews.warna(""); fews.set("nilai", "Status tidak tersedia");
-      fews.set("teks", "Data model terlambat diperbarui. Ini tidak berarti aman."); fews.set("waktu", "");
+      fews.set("teks", "Data model terlambat diperbarui. Ini tidak berarti aman."); fews.set("waktu", ""); fews.set("kering", "");
       return;
     }
     var akhir = String(baru.map(function (b) { return b.t0_wib; }).sort().pop()), nama = function (b) { return b.label; };
@@ -108,6 +108,7 @@
       teks += (top > 0 ? "\n" : " ") + "Status tidak tersedia untuk " + semua.filter(function (b) { return baru.indexOf(b) < 0; }).map(nama).join(", ") + ".";
     }
     fews.set("teks", teks);
+    fews.set("kering", "Model menganggap tidak ada hujan sesudah pukul " + akhir.slice(11, 13) + ".00 WIB.");
     fews.set("waktu", "Awal prediksi " + akhir.slice(8, 10) + "/" + akhir.slice(5, 7) + " " + akhir.slice(11, 13) + ".00 WIB");
   }, "Status tidak tersedia", "Data model tidak dapat dimuat. Ini tidak berarti aman.");
 })();

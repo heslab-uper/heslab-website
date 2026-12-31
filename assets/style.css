@@ -790,23 +790,19 @@ html.lightbox-buka { overflow: hidden; }
 .lapor-ajakan p { margin: 0 0 10px; }
 .lapor-ajakan p:last-child { margin-bottom: 0; }
 
-/* Jenis artikel dan kotak Pembaruan (build_page_artikel, pemilik 2026-12-15) */
+/* Jenis artikel; catatan pembaruan: baris di atas isi, riwayat sebelum Rujukan (pemilik 2026-12-31) */
 .artikel-jenis { margin: 1.8em 0 0; font-size: 0.9rem; color: var(--muted); }
 .artikel-jenis + .artikel-lokasi { margin-top: 0.6em; }
 .artikel-jenis a.badge { margin-left: 4px; }
 .artikel-jenis-tautan { margin: 28px 0 14px; }
 .artikel-jenis-daftar { line-height: 1.6; }
 .artikel-jenis-daftar li { margin-bottom: 0.8em; }
-.pembaruan {
-  max-width: 72ch; margin: 0.6em 0 1.4em; padding: 10px 14px;
-  background: var(--river-100); border-left: 3px solid var(--river-600);
-  border-radius: 0 6px 6px 0; font-size: 0.92rem;
-}
-.pembaruan-judul { font-family: var(--font-mono); font-size: 0.78rem; text-transform: uppercase;
-  letter-spacing: 0.06em; color: var(--muted); margin: 0 0 4px; }
-.pembaruan p { margin: 0 0 6px; }
-.pembaruan p:last-child { margin-bottom: 0; }
-.pembaruan ul { margin: 0; padding-left: 1.2em; }
+.pembaruan-baris, .pembaruan-catatan { max-width: 72ch; margin: 0 0 8px; font-size: 0.875rem; line-height: 1.5; }
+.pembaruan-catatan { color: var(--muted); margin-bottom: 1.2em; }
+.pembaruan-baris a { display: inline-block; padding: 12px 0; }
+.pembaruan-koreksi { max-width: 72ch; margin: 0 0 1.2em; padding: 12px 14px; border: 1px solid #e2c3ad; border-radius: 6px; background: #fdf5ef; }
+.riwayat-pembaruan ul { padding-left: 1.2em; }
+.riwayat-pembaruan li { margin-bottom: 0.5em; }
 
 /* Video artikel (kolom video_id, build_page_artikel._video_html): sebaris tombol; sesudah
    diklik assets/artikel-video.js menggantinya dengan pemutar tegak 9:16. */
@@ -906,7 +902,7 @@ a.kondisi-kotak:focus-visible { outline: 2px solid var(--river-500); outline-off
 .kondisi-label, .kondisi-waktu { font-family: var(--font-mono); font-size: 0.74rem; color: var(--muted); }
 .kondisi-label { text-transform: uppercase; letter-spacing: 0.05em; }
 .kondisi-nilai { font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; line-height: 1.25; }
-.kondisi-waktu:empty, .kondisi-kotak [data-k="teks"]:empty { display: none; }
+.kondisi-waktu:empty, .kondisi-tanpa-hujan:empty, .kondisi-kotak [data-k="teks"]:empty { display: none; }
 /* Status FEWS bukan jaminan aman (pemilik 2026-12-23): hanya waspada, siaga, awas yang besar dan berwarna. */
 .kondisi-lain { display: contents; }      /* angka produk kedua mengikuti susunan kotak */
 .kondisi-fews { border-left-color: #64798c; }
