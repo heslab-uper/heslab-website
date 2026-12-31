@@ -6,7 +6,23 @@
     <description>Tulisan HESLab tentang data hujan satelit, pemodelan hidrologi, dan pengolahan data.</description>
     <language>id</language>
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 +0700</pubDate>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0700</pubDate>
+    <item>
+      <title>Banjir Kota Batu 31 Desember 2026 dan luapan Brantas di Malang: satu daerah tangkapan</title>
+      <link>https://heslab-uper.com/artikel/banjir-kota-batu-brantas-malang-desember-2026/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-kota-batu-brantas-malang-desember-2026/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0700</pubDate>
+      <description>Banjir dan longsor melanda 16 titik di Kota Batu, dan Sungai Brantas merendam delapan titik di Kota Malang. Hampir seluruh Kota Batu mengalirkan airnya ke sungai itu, dan tanahnya sudah basah oleh hujan dua hari sebelumnya.</description>
+      <category>Kejadian banjir</category>
+    </item>
+    <item>
+      <title>Banjir Aceh Utara November 2025: hujan di daerah tangkapan Krueng Jambo Aye</title>
+      <link>https://heslab-uper.com/artikel/banjir-aceh-utara-november-2025-analisis-rinci/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-aceh-utara-november-2025-analisis-rinci/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0700</pubDate>
+      <description>Hujan 48 jam di daerah tangkapan Krueng Jambo Aye 755 mm, hampir lima kali rekor sejak 1998. Analisis hulu dan hilir serta garis waktu banjir Aceh Utara.</description>
+      <category>Kejadian banjir</category>
+    </item>
     <item>
       <title>Hujan harian 30 Desember 2026: banjir Pekalongan, longsor Ciamis</title>
       <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-30/</link>
@@ -149,22 +165,6 @@
       <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-harian-2026-12-23/</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
       <description>Longsor merusak tiga rumah di Bintoro, Jember; banjir merendam Pamekasan, Sidoarjo, dan Bima. Hujan besar turun di Kota Kupang, 144 mm menurut GSMaP NRT v9 dan 94 mm menurut GSMaP NRT v8.</description>
-      <category>Hujan harian</category>
-    </item>
-    <item>
-      <title>Banjir Aceh Jaya Juli 2020: hujannya tidak ekstrem, tetapi datang setelah sebulan yang basah</title>
-      <link>https://heslab-uper.com/artikel/banjir-aceh-jaya-juli-2020/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-aceh-jaya-juli-2020/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Banjir 27-29 Juli 2020 membuat 1.514 warga Aceh Jaya mengungsi. Satelit GSMaP mencatat hujan lebat, bukan ekstrem, yang turun setelah sebulan yang lebih basah dari biasanya.</description>
-      <category>Kejadian banjir</category>
-    </item>
-    <item>
-      <title>Hujan harian 22 Desember 2026: banjir Pesisir Selatan dan Sidoarjo, hujan lebat di Bangka Barat</title>
-      <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-22/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-harian-2026-12-22/</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Banjir merendam Sutera di Pesisir Selatan, Sidoarjo, Banjarbaru, Bima, dan Pamekasan. Hujan besar turun di Bangka Barat, 151 mm menurut GSMaP NRT v9 dan 85 mm menurut GSMaP NRT v8.</description>
       <category>Hujan harian</category>
     </item>
   </channel>
