@@ -6,7 +6,23 @@
     <description>Tulisan HESLab tentang data hujan satelit, pemodelan hidrologi, dan pengolahan data.</description>
     <language>id</language>
     <atom:link href="https://heslab-uper.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Fri, 01 Jan 2027 00:00:00 +0700</pubDate>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 +0700</pubDate>
+    <item>
+      <title>Banjir Siak Kecil, Bengkalis, Desember 2026: mengapa airnya lama surut?</title>
+      <link>https://heslab-uper.com/artikel/banjir-siak-kecil-bengkalis-desember-2026/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/banjir-siak-kecil-bengkalis-desember-2026/</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0700</pubDate>
+      <description>Banjir di Siak Kecil tercatat sejak 1 Desember dan belum surut pada 30 Desember 2026. Hujan terus kembali, dan dua ruas sungai di hilir Desa Sungai Nibung hampir tidak terlihat airnya pada citra satelit 2026. Penyebabnya belum dapat dipastikan.</description>
+      <category>Kejadian banjir</category>
+    </item>
+    <item>
+      <title>Prakiraan debit Ciliwung-Cisadane: berbalik basah, dengan jeda di awal Januari</title>
+      <link>https://heslab-uper.com/artikel/prakiraan-debit-ciliwung-cisadane-2026-12/</link>
+      <guid isPermaLink="true">https://heslab-uper.com/artikel/prakiraan-debit-ciliwung-cisadane-2026-12/</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0700</pubDate>
+      <description>Hujan 11–20 Desember 2026 di sekitar Jakarta 168–340% dari rerata. Run SEAS5 Desember memprakirakan debit sebagian besar ruas sungai di atas normal, dengan jeda pada awal Januari dan awal Februari.</description>
+      <category>Prakiraan debit</category>
+    </item>
     <item>
       <title>Hujan harian 1 Januari 2027: banjir bandang Parigi Moutong, longsor Tanah Datar</title>
       <link>https://heslab-uper.com/artikel/hujan-harian-2027-01-01/</link>
@@ -150,22 +166,6 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0700</pubDate>
       <description>BMKG menempatkan 17 provinsi dalam kategori siaga hujan lebat untuk 25–27 Desember 2026, tetapi banyak ibu kotanya diprakirakan hujan ringan. Ini penjelasannya, beserta perbandingan dengan prakiraan ECMWF.</description>
       <category>Hujan harian</category>
-    </item>
-    <item>
-      <title>Hujan harian 24 Desember 2026: longsor Kuningan, banjir Cepu dan Polewali Mandar</title>
-      <link>https://heslab-uper.com/artikel/hujan-harian-2026-12-24/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/hujan-harian-2026-12-24/</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Longsor merusak rumah di Bungurberes dan Cilebak, Kuningan; banjir merendam Cepu dan Binuang di Polewali Mandar. Hujan terbesar turun di Indramayu, 421 mm menurut GSMaP NRT v9 dan 354 mm menurut GSMaP NRT v8.</description>
-      <category>Hujan harian</category>
-    </item>
-    <item>
-      <title>El Niño, La Niña, IOD, dan hujan Kepulauan Bangka Belitung 2015–2026</title>
-      <link>https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-kepulauan-bangka-belitung/</link>
-      <guid isPermaLink="true">https://heslab-uper.com/artikel/el-nino-la-nina-iod-dan-hujan-kepulauan-bangka-belitung/</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0700</pubDate>
-      <description>Hujan satelit GSMaP di Kepulauan Bangka Belitung selama 142 bulan dibandingkan dengan fase El Niño, La Niña, dan IOD: El Niño membuat Juni–Agustus sangat kering, El Niño dan IOD+ bersama menentukan September–November, dan 2026 paling kering.</description>
-      <category>Iklim &amp; ENSO</category>
     </item>
   </channel>
 </rss>
